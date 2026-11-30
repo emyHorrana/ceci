@@ -1,0 +1,61 @@
+/* fonts.css
+   Fontes hospedadas pelo próprio CECI (em /public/fonts), em vez de carregadas do
+   Google Fonts: assim nenhum dado (nem o IP da pessoa) vai para o Google só por
+   abrir o site. Subconjunto "latin" (cobre português). Licença: SIL OFL 1.1
+   (arquivos LICENSE-*.txt na mesma pasta). */
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('/fonts/archivo-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('/fonts/archivo-latin-500-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('/fonts/archivo-latin-600-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('/fonts/archivo-latin-700-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Archivo';
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('/fonts/archivo-latin-900-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('/fonts/merriweather-latin-700-normal.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Merriweather';
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('/fonts/merriweather-latin-900-normal.woff2') format('woff2');
+}

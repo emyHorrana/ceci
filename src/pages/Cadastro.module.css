@@ -85,3 +85,25 @@
 @media (max-width: 900px) {
   .illustrationText { display: none; }
 }
+
+/* Aviso de privacidade logo abaixo do botão: texto legível, calmo, sem
+   caixa de aceite. */
+.avisoPrivacidade {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.avisoPrivacidadeLink {
+  color: var(--color-text-secondary);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.avisoPrivacidadeLink:hover {
+  color: var(--color-border-focus);
+}

@@ -6,11 +6,12 @@ import { TextInput } from '../components/Forms/TextInput';
 import { useLocalStorage } from '../hooks/useLocalStorage';
 import { flushOnboardingSignals } from '../services/onboardingSync';
 import { criarUsuario } from '../services/usuarioService';
-import { validarSenha } from '../utils/senha';
+import { validarSenha, SENHA_MIN_CARACTERES } from '../utils/senha';
 import { salvarConquista } from '../services/progressService';
 import { salvarModoDesbloqueadoLocal, marcarModoNotificadoLocal } from '../services/laboratorioService';
 import { AuthLayout } from '../components/Layout/AuthLayout';
 import { Footer } from '../components/Footer/Footer';
+import { AVISO_CURTO } from '../config/privacidade';
 import authStyles from '../components/Layout/AuthLayout.module.css';
 import styles from './Cadastro.module.css';
 
@@ -212,7 +213,7 @@ export default function Cadastro() {
                       type="password"
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
-                      placeholder="Mínimo 6 caracteres"
+                      placeholder={`Mínimo ${SENHA_MIN_CARACTERES} caracteres`}
                       required
                       disabled={loading}
                   />
@@ -241,6 +242,19 @@ export default function Cadastro() {
                   >
                     {loading ? '⏳ Criando conta...' : 'Criar conta grátis'}
                   </ButtonPrimary>
+
+                  {/* Aviso informativo, sem caixa de aceite: o uso dos dados é
+                  necessário para o serviço (ver /privacidade). */}
+                  <p className={styles.avisoPrivacidade}>
+                    {AVISO_CURTO}{' '}
+                    <Link to="/privacidade" className={styles.avisoPrivacidadeLink}>
+                      Política de Privacidade
+                    </Link>
+                    {' · '}
+                    <Link to="/termos" className={styles.avisoPrivacidadeLink}>
+                      Termos de Uso
+                    </Link>
+                  </p>
                 </form>
             )}
 

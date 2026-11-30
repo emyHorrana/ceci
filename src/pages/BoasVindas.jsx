@@ -181,7 +181,7 @@
 // antes - essa exceção não muda nada pra eles.
 
 import { useState, useContext, useEffect, useRef, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { UserContext } from '../context/UserContext';
 import { isAdmin } from '../utils/roles';
 import { GameMoment } from '../components/Game/GameMoment';
@@ -619,12 +619,18 @@ export default function BoasVindas() {
                     <p className={styles.textoSecundario}>
                       Já tem uma conta no CECI?{' '}
                       <button
-                        type="button"
-                        className={styles.linkLoginInline}
-                        onClick={() => navigate('/login')}
+                          type="button"
+                          className={styles.linkLoginInline}
+                          onClick={() => navigate('/login')}
                       >
                         Fazer login
                       </button>
+                    </p>
+                    <p className={styles.avisoPrivacidade}>
+                      O CECI guarda apenas o seu progresso para funcionar, sem câmera nem microfone.{' '}
+                      <Link to="/privacidade" className={styles.avisoPrivacidadeLink}>
+                        Saiba mais
+                      </Link>
                     </p>
                   </div>
                 </RetroWindow>
@@ -831,9 +837,9 @@ export default function BoasVindas() {
                   <p className={styles.textoSecundario}>
                     Já tem uma conta existente?{' '}
                     <button
-                      type="button"
-                      className={styles.linkLoginInline}
-                      onClick={() => navigate('/login')}
+                        type="button"
+                        className={styles.linkLoginInline}
+                        onClick={() => navigate('/login')}
                     >
                       Fazer login
                     </button>

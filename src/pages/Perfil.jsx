@@ -20,6 +20,7 @@ import { TextInput } from '../components/Forms/TextInput';
 import { ButtonPrimary } from '../components/Buttons/ButtonPrimary';
 import { ButtonOutline } from '../components/Buttons/ButtonOutline';
 import { RetroWindow } from '../components/Window/RetroWindow';
+import { MeusDados } from '../components/Privacidade/MeusDados';
 import { getUsuario, atualizarUsuario } from '../services/usuarioService';
 import { getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
@@ -299,6 +300,9 @@ export default function Perfil() {
                 </div>
               </RetroWindow>
           )}
+
+          {/* MEUS DADOS: baixar cópia e excluir conta (LGPD) */}
+          <MeusDados />
         </div>
       </AppLayout>
   );

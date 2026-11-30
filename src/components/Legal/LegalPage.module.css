@@ -1,0 +1,143 @@
+/* LegalPage.module.css
+   Foco em leitura confortável (público adulto/idoso): texto grande,
+   bom contraste (usa text-primary/secondary, nunca text-muted) e
+   coluna estreita. */
+
+.page {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    background: var(--gradient-hero);
+    font-family: var(--font-body);
+}
+
+.header {
+    padding: 1.25rem 2rem;
+}
+
+.voltar {
+    background: none;
+    border: none;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.voltar:hover {
+    background: var(--color-yellow-pale);
+    color: var(--color-border-focus);
+}
+
+.main {
+    flex: 1;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1.25rem 3rem;
+}
+
+.titulo {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    color: var(--color-text-primary);
+    margin: 0 0 0.25rem;
+}
+
+.atualizado {
+    margin: 0 0 1.5rem;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.resumo {
+    margin-bottom: 1.75rem;
+}
+
+.resumoTitulo {
+    margin: 0 0 0.5rem;
+    font-size: 1.15rem;
+    color: var(--color-text-primary);
+}
+
+.resumoLista {
+    margin: 0;
+    padding-left: 1.25rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: var(--color-text-primary);
+}
+
+.resumoLista li + li {
+    margin-top: 0.4rem;
+}
+
+.indice {
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.indiceTitulo {
+    margin: 0 0 0.4rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.indice ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    line-height: 1.9;
+}
+
+.indice a,
+.link {
+    color: var(--color-text-primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.indice a:hover,
+.link:hover {
+    color: var(--color-border-focus);
+}
+
+.secao {
+    margin-bottom: 2rem;
+    scroll-margin-top: 1rem;
+}
+
+.secaoTitulo {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: var(--color-text-primary);
+    margin: 0 0 0.6rem;
+}
+
+.texto,
+.lista {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--color-text-primary);
+}
+
+.texto {
+    margin: 0 0 0.75rem;
+}
+
+.lista {
+    margin: 0 0 0.75rem;
+    padding-left: 1.25rem;
+}
+
+.lista li + li {
+    margin-top: 0.5rem;
+}
+
+.relacionado {
+    margin-top: 2rem;
+    font-size: 1.05rem;
+}

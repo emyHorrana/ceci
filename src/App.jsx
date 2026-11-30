@@ -17,6 +17,8 @@ import MiniModulo from './pages/MiniModulo';
 import UnidadeCheckpoint from './pages/UnidadeCheckpoint';
 import BoasVindas from './pages/BoasVindas';
 import SobreNos from './pages/SobreNos';
+import Privacidade from './pages/Privacidade';
+import Termos from './pages/Termos';
 import { UserProvider }     from './context/UserContext';
 import { ProgressProvider } from './context/ProgressContext';
 import { useContext } from 'react';
@@ -104,6 +106,10 @@ function App() {
                 <Route path="/mini-modulo/:miniModuloId" element={<MiniModulo />} />
 
                 <Route path="/sobre-nos" element={<SobreNos />} />
+
+                {/* Páginas legais: públicas, sem login e sem "aceito". */}
+                <Route path="/privacidade" element={<Privacidade />} />
+                <Route path="/termos" element={<Termos />} />
 
                 {/* Desafio de fim de Unidade: jogo mais difícil
                   (associação/quiz) que dá o veredito de domínio da

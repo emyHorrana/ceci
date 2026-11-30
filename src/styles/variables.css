@@ -2,7 +2,8 @@
    Paleta oficial do site: Amarelo (acolhedor, neutro, não associado a nenhum gênero)
    Rosa/Roxo reservadas para momentos de interação direta com a mascote Cecília */
 
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Archivo:wght@400;500;600;700;900&display=swap');
+/* Fontes locais (sem Google Fonts) - ver fonts.css */
+@import 'fonts.css';
 
 :root {
     /* Marca do site: Amarelo */

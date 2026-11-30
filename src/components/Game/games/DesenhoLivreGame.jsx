@@ -290,7 +290,7 @@ export function DesenhoLivreGame({ reportResult, figura = 'circulo', tamanho = 2
                 </div>
 
                 <img
-                    src="/ceci-round-6.png"
+                    src="/imagens/ceci-round-6.png"
                     alt=""
                     aria-hidden="true"
                     draggable={false}

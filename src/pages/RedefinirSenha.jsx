@@ -146,7 +146,7 @@ export default function RedefinirSenha() {
                 }
             >
                 <div className={styles.logo}>
-                    <img src="/logo-ceci.png" alt="CECI" className={styles.logoImg} />
+                    <img src="/imagens/logo-ceci.png" alt="CECI" className={styles.logoImg} />
                 </div>
 
                 <div className={styles.header}>

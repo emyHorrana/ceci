@@ -170,7 +170,7 @@ export function ScrollAteUmPontoGame({
             }}
           >
             <span className={styles.zonaAlvoLabel}>
-              <img src="/alvo.png" alt="" className={styles.zonaAlvoIcone} draggable={false} />
+              <img src="/imagens/alvo.png" alt="" className={styles.zonaAlvoIcone} draggable={false} />
               {rotuloAlvo}
             </span>
           </div>

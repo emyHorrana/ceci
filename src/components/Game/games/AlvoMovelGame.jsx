@@ -143,7 +143,7 @@ export function AlvoMovelGame({
             {...propsClique}
         >
           {rotulo ?? (
-              <img src="/alvo.png" alt="" className={styles.alvoImg} draggable={false} />
+              <img src="/imagens/alvo.png" alt="" className={styles.alvoImg} draggable={false} />
           )}
         </button>
       </div>

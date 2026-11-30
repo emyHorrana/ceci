@@ -69,7 +69,7 @@ export function AchievementNotification({ conquista, onClose }) {
         <div className={styles.body}>
           <div className={styles.mascoteSlot}>
             <img
-              src="/ceci-acerto.png"
+              src="/imagens/ceci-acerto.png"
               alt="Ceci celebrando"
               className={styles.mascoteImg}
             />

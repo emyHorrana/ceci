@@ -26,7 +26,7 @@
 
 .voltar:hover {
   background: var(--color-yellow-pale);
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
 }
 
 .secaoHomenageados {
@@ -236,7 +236,7 @@
 .equipeGithub {
   font-size: 0.8rem;
   font-weight: 700;
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
   text-decoration: none;
 }
 

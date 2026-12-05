@@ -33,7 +33,7 @@
 
 .backBtn:hover {
   background: var(--color-yellow-pale);
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
 }
 
 .breadcrumb {
@@ -59,7 +59,7 @@
 }
 
 .breadcrumbMini {
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -79,7 +79,7 @@
 .badge {
   font-size: 0.8125rem;
   font-weight: 700;
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   background: var(--color-yellow-bg);
   padding: 6px 16px;
   border-radius: var(--radius-pill);
@@ -152,7 +152,7 @@
 }
 
 .trackerText strong {
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
 }
 
 .trackerScore {

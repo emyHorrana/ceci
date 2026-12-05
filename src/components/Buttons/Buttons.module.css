@@ -58,7 +58,7 @@
   gap: 0.5rem;
   padding: 11px 28px;
   background: transparent;
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   border: 2px solid var(--color-yellow-deep);
   border-radius: var(--radius-pill);
   font-family: var(--font-body);

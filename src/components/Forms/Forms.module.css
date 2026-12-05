@@ -14,7 +14,7 @@
 }
 
 .required {
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   margin-left: 3px;
 }
 

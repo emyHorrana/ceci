@@ -27,7 +27,7 @@
   font-size: 0.875rem;
   font-weight: 700;
   background: var(--color-yellow-bg);
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   border: 1.5px solid var(--color-yellow-pale);
   white-space: nowrap;
 }
@@ -68,7 +68,7 @@
 .grupoChip {
   font-size: 0.8125rem;
   font-weight: 700;
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   background: var(--color-yellow-bg);
   padding: 4px 12px;
   border-radius: var(--radius-pill);

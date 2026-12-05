@@ -1,159 +1,217 @@
-/* CECI - Design Tokens
-   Paleta oficial do site: Amarelo (acolhedor, neutro, não associado a nenhum gênero)
-   Rosa/Roxo reservadas para momentos de interação direta com a mascote Cecília */
+/* CECI - Dashboard (área do aluno)
+   Sidebar, .main e o esqueleto do topbar/pageContent vivem no AppLayout
+   (components/Layout/AppLayout) - usado por esta página via <AppLayout>.
+   Aqui só o conteúdo específico do Dashboard. */
 
-/* Fontes locais (sem Google Fonts) - ver fonts.css */
-@import 'fonts.css';
+.adminBanner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: var(--radius-lg);
+    background: var(--color-yellow-bg);
+    border: 1.5px solid var(--color-yellow-pale);
+    color: var(--color-text-primary);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
 
-:root {
-    /* Marca do site: Amarelo */
-    /* Escala completa da paleta oficial (5 tons, do mais claro ao mais forte) */
-    /* Todos no mesmo matiz (~48°), só variando saturação/luminosidade -
-       o #FFFFCC antigo tinha matiz 60° (esverdeado) e era o que deixava o
-       conjunto "apagado". Amarelo-sol, sem puxar pro mostarda (que é
-       menos saturado/mais escuro). */
-    --color-yellow-bg:    #FFF8D6;
-    --color-yellow-pale:  #FFF1AD;
-    --color-yellow-soft:  #FFE985;
-    --color-yellow-light: #FFE061;
-    --color-yellow:       #FFD42E;
-    --color-yellow-deep:  #FFC400;
-    --color-yellow-dark:  #E5A800; /* bordas de tecla/botão pressionado */
+.greeting {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
 
-    /* Mesmos tons em R, G, B soltos - pra usar em rgba() com transparência
-       sem repetir número mágico: rgba(var(--color-yellow-deep-rgb), 0.3) */
-    --color-yellow-rgb:       255, 212, 46;
-    --color-yellow-deep-rgb:  255, 196, 0;
+.greetingHello {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
 
-    /* Gradientes (marca do site) */
-    --gradient-hero:
-            linear-gradient(
-                    135deg,
-                    #FFF9DC 0%,
-                    #FFF4C2 50%,
-                    #FFEEA6 100%
-            );
+.greetingName {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+}
 
-    --gradient-card:
-            linear-gradient(
-                    135deg,
-                    #FFFEFB 0%,
-                    #FFFCF0 100%
-            );
+.topbarStats {
+    display: flex;
+    gap: 10px;
+}
 
-    --gradient-btn-primary:
-            linear-gradient(
-                    135deg,
-                    #FFD42E 0%,
-                    #FFC400 100%
-            );
+.statBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: var(--radius-pill);
+    font-size: 0.875rem;
+    font-weight: 700;
+    background: var(--color-yellow-bg);
+    color: var(--color-text-accent);
+    border: 1.5px solid var(--color-yellow-pale);
+}
 
-    --gradient-sidebar:
-            linear-gradient(
-                    180deg,
-                    #FFEFA8 0%,
-                    #FFE27A 100%
-            );
+.statBadge.streak {
+    background: #FFF3F3;
+    color: var(--color-streak-text);
+    border-color: #FFCACA;
+}
 
-    /* Neutros */
-    --color-white:         #FFFFFF;
-    --color-bg:            #FFF9DE;
-    --color-surface:       #FFFFFF;
-    --color-border:        #F0E0AE;
-    --color-border-focus:  #E0A100;
+.statBadge.points {
+    background: #FFF8E8;
+    color: var(--color-xp-text);
+    border-color: #FFE0A0;
+}
 
-    /* Texto */
-    --color-text-primary:   #2B2140;
-    --color-text-secondary: #73658E;
-    --color-text-muted:     #AA9FBE;
-    --color-text-on-dark:   #FFFFFF;
+/* Conteúdo da página - base (padding, flex) vem de AppLayout.pageContent;
+   aqui só o que o Dashboard precisa a mais (empilhar os blocos com gap) */
 
-    /* Feedback */
-    --color-success:       #22C55E;
-    --color-success-bg:    #DCFCE7;
+.pageContentDashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
 
-    --color-error:         #EF4444;
-    --color-error-bg:      #FEE2E2;
+/* Bloco da Cecília / boas-vindas.
+   Moldura (borda, raio, sombra) agora vem do FrameCard por fora - aqui
+   só o miolo: fundo com o padrão de setas + gradiente e o layout
+   interno (mascote + texto). */
 
-    --color-warning:       #F59E0B;
-    --color-warning-bg:    #FEF3C7;
+.welcomeCard {
+    background-color: transparent;
+    background-image: url('/arrows-pattern.svg'), var(--gradient-hero);
+    background-repeat: repeat, no-repeat;
+    background-size: 160px 160px, cover;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+}
 
-    /* Gamificação */
-    --color-xp:            #FFB366;
-    --color-streak:        #FF8A8A;
-    --color-coin:          #FFD966;
+/* Arte da Cecília no dashboard - tamanho ajustado para o card */
+.mascoteSlotSmall {
+    flex-shrink: 0;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
 
-    /* Tipografia */
-    --font-display: 'Merriweather', serif;
-    --font-body: 'Archivo', sans-serif;
+.welcomeText {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
 
-    /* Espaçamentos */
-    --radius-sm:           8px;
-    --radius-md:           14px;
-    --radius-lg:           20px;
-    --radius-xl:           28px;
-    --radius-pill:         999px;
+.welcomeText h1 {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
 
-    /* Sombras */
-    --shadow-sm:
-            0 2px 8px rgba(230, 180, 60, 0.12);
+.welcomeMessage {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 1rem;
+}
 
-    --shadow-md:
-            0 4px 20px rgba(230, 180, 60, 0.16);
+.welcomeActions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
 
-    --shadow-lg:
-            0 8px 40px rgba(230, 180, 60, 0.20);
+.verNaTrilhaLink {
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--color-text-accent);
+    cursor: pointer;
+    text-decoration: underline;
+}
 
-    --shadow-yellow:
-            0 4px 20px rgba(255, 196, 0, 0.40);
+/* Meta diária - moldura vem do FrameCard; aqui só o miolo (branco,
+   padrão do site - nada aqui é específico da Ceci). */
 
-    /* Transições */
-    --transition-fast:     0.15s ease;
-    --transition-base:     0.25s ease;
-    --transition-slow:     0.40s ease;
+.dailyGoalCard {
+    background: var(--color-white);
+    padding: 1.5rem;
+}
 
-    /* Acessibilidade */
-    /* Altura da barra fixa de tamanho de texto (TextSizeControl) - usada
-       tanto pra reservar espaço no topo da página (#root) quanto pelos
-       headers sticky internos (AppLayout .topbar, MiniModulo .header),
-       que precisam "começar" abaixo dela em vez de embaixo/atrás. */
-    --a11y-bar-height:     44px;
+.sectionLabel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
 
-    /* Cores da Cecília (mascote) - interação direta com a personagem (avatar,
-      falas, futuras seções dedicadas a ela). Nunca no restante do site. */
-    --color-ceci-pink:          #F48AB8;
-    --color-ceci-pink-light:    #F9BCD7;
-    --color-ceci-pink-pale:     #FDE8F1;
-    --color-ceci-pink-bg:       #FFF8FB;
+.sectionLabel h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
 
-    --color-ceci-purple:        #AA8BF5;
-    --color-ceci-purple-light: #eab1fa;
-    --color-ceci-purple-pale:   #EEE7FF;
-    --color-ceci-purple-bg:     #FBF9FF;
+.progressChip {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--color-text-accent);
+    background: var(--color-yellow-bg);
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+}
 
-    --color-ceci-lavender:      #D0C2FF;
-    --color-ceci-lavender-pale: #F4F1FF;
+.progressTrack {
+    height: 12px;
+    background: var(--color-yellow-bg);
+    border-radius: var(--radius-pill);
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+}
 
-    /* Barra de tarefas simulada (jogos de mouse com fundo "área de
-       trabalho") - mesmo lilás que já existia na arte de fundo.png. */
-    --color-taskbar: #DFCEE6;
+.progressFill {
+    height: 100%;
+    background: var(--gradient-btn-primary);
+    border-radius: var(--radius-pill);
+    transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
 
-    --gradient-ceci:
-            linear-gradient(
-                    135deg,
-                    #F48AB8 0%,
-                    #AA8BF5 100%
-            );
+.progressHint {
+    font-size: 0.8125rem;
+    color: var(--color-text-muted);
+}
 
-    --shadow-ceci:
-            0 4px 20px rgba(183, 154, 247, 0.25);
+/* Grade de módulos */
 
-    /* Moldura "retrô" (borda grossa + sombra dura, sem blur, sem cor de
-       apoio) - o mesmo peso visual da RetroWindow (components/Window),
-       só que sem barra de título. Pra cards menores/repetidos onde um
-       "nome de programa" em cada um poluiria (ModuleCard, AchievementCard
-       etc.) - ver Cards.module.css. */
-    --border-frame:        2px solid var(--color-text-primary);
-    --shadow-frame:        6px 6px 0 rgba(43, 33, 64, 0.16);
-    --shadow-frame-hover:  8px 8px 0 rgba(43, 33, 64, 0.20);
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.25rem;
+}
+
+.sectionHeader h2 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+    .welcomeCard {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .topbarStats {
+        display: none;
+    }
 }

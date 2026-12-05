@@ -40,7 +40,7 @@
 }
 
 .link:hover {
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
   background: var(--color-yellow-pale);
 }
 

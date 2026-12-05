@@ -157,8 +157,8 @@
   font-weight: 600;
 }
 
-.statStreak .statValue { color: var(--color-streak); }
-.statXp .statValue { color: var(--color-xp); }
+.statStreak .statValue { color: var(--color-streak-text); }
+.statXp .statValue { color: var(--color-xp-text); }
 .statCoin .statValue { color: #C99A2E; }
 
 /* Domínio por Unidade - moldura vem do RetroWindow; aqui só espaçamento

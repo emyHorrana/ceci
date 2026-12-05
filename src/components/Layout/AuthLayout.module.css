@@ -107,12 +107,12 @@
 
 .link {
   font-weight: 700;
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
   margin-left: 4px;
 }
 
 .link:hover {
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
 }
 
 /* Responsivo */

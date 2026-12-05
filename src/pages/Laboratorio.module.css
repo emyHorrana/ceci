@@ -140,7 +140,7 @@
     border-style: dashed;
     background: #fdfdfd;
     color: var(--color-text-muted, #777777);
-    opacity: 0.85;
+    /* sem opacity: ela derrubava o contraste do texto abaixo de 4,5:1 */
 }
 
 .tabLockIcon {

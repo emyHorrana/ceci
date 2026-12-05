@@ -44,7 +44,7 @@
 
 .backBtn:hover {
   background: var(--color-yellow-pale);
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
 }
 
 .breadcrumb {
@@ -70,7 +70,11 @@
 }
 
 .breadcrumbMini {
-  color: var(--color-border-focus);
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: var(--color-text-accent);
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -204,12 +208,12 @@
 }
 
 .etapaConteudo strong {
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
   font-weight: 700;
 }
 
 .etapaConteudo em {
-  color: var(--color-yellow-deep);
+  color: var(--color-text-accent);
 }
 
 /* Coluna da Cecília */

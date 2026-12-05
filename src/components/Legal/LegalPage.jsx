@@ -27,7 +27,7 @@ export function LegalPage({ titulo, resumo, secoes, mostrarContato = true, linkR
                 </button>
             </header>
 
-            <main className={styles.main}>
+            <main id="conteudo" tabIndex={-1} className={styles.main}>
                 <h1 className={styles.titulo}>{titulo}</h1>
                 <p className={styles.atualizado}>Atualizado em {ATUALIZADO_EM}</p>
 

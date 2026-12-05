@@ -568,7 +568,7 @@ export default function BoasVindas() {
 
   return (
       <div className={styles.page}>
-        <main className={styles.main} data-modo={ehFaseDeJogo ? 'jogo' : 'conteudo'}>
+        <main id="conteudo" tabIndex={-1} className={styles.main} data-modo={ehFaseDeJogo ? 'jogo' : 'conteudo'}>
           {/* key força remontar a coluna a cada troca de card (fase, ou
           item dentro da mesma fase - pergunta de domínio, passo do
           diagnóstico, item de verificação), reiniciando a animação de
@@ -589,7 +589,7 @@ export default function BoasVindas() {
                     bodyClassName={`${styles.card} ${styles.introCard}`}
                 >
                   <img
-                      src="/imagens/banner.png"
+                      src="/banner.png"
                       alt="Ceci - tecnologia para todas as idades"
                       className={styles.banner}
                   />

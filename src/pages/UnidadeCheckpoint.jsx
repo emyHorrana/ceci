@@ -212,7 +212,7 @@ export default function UnidadeCheckpoint() {
           />
         </div>
 
-        <main className={styles.main}>
+        <main id="conteudo" tabIndex={-1} className={styles.main}>
           {!resultado && (
               <div className={styles.card}>
                 <div className={styles.cardHeader}>

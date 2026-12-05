@@ -175,14 +175,14 @@ export default function Cadastro() {
         >
           <div className={styles.card}>
             <div className={styles.cardHeader}>
-              <img src="/imagens/logo-ceci.png" alt="CECI" className={styles.logoMini} />
+              <img src="/logo-ceci.png" alt="CECI" className={styles.logoMini} />
               <h1 className={authStyles.title}>Criar conta</h1>
               <p className={authStyles.subtitle}>Comece a aprender hoje, de graça</p>
             </div>
 
             {success ? (
                 <div className={styles.successBox}>
-                  <h3>Conta criada com sucesso!</h3>
+                  <h2>Conta criada com sucesso!</h2>
                   <p>Redirecionando para o dashboard...</p>
                 </div>
             ) : (

@@ -168,9 +168,9 @@ export default function Dashboard() {
               reserva a barra "nome de programa" pra cards
               maiores/únicos, como cada módulo da trilha abaixo. */}
           <FrameCard bodyClassName={styles.welcomeCard}>
-            <img src="/imagens/ceci-acerto.png" alt="Ceci" className={styles.mascoteSlotSmall} />
+            <img src="/ceci-acerto.png" alt="Ceci" className={styles.mascoteSlotSmall} />
             <div className={styles.welcomeText}>
-              <h2>Olá, {userName}!</h2>
+              <h1>Olá, {userName}!</h1>
               {/* curriculoConcluido é o único momento em que a mensagem
                   motivacional dá lugar ao parabéns - o botão de baixo
                   cai no fallback fixo nesse caso (não tem "próxima" de
@@ -210,7 +210,7 @@ export default function Dashboard() {
           {/* Meta diária - moldura simples, mesmo motivo do bloco acima */}
           <FrameCard bodyClassName={styles.dailyGoalCard}>
             <div className={styles.sectionLabel}>
-              <h3>Meta diária</h3>
+              <h2>Meta diária</h2>
               <span className={styles.progressChip}>
                 {progress?.dailyProgress || 0} / 10 exercícios
               </span>

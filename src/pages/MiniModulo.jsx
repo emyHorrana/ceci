@@ -230,8 +230,8 @@ export default function MiniModulo() {
     if (etapasTeoricas.length === 0) return;
 
     const indicesTeoria = etapas
-      .map((e, idx) => (e.tipo !== 'jogo' ? idx : -1))
-      .filter((idx) => idx !== -1);
+        .map((e, idx) => (e.tipo !== 'jogo' ? idx : -1))
+        .filter((idx) => idx !== -1);
     const ultimoIndiceTeoria = Math.max(...indicesTeoria);
 
     // Considera a teoria concluída se:
@@ -239,8 +239,8 @@ export default function MiniModulo() {
     // 2) A última etapa teórica já está em etapasCompletas; OU
     // 3) É a última etapa da aula e ela é teórica
     const passouPelaTeoria =
-      indiceSeguro > ultimoIndiceTeoria ||
-      (ultimoIndiceTeoria !== -1 && etapasCompletas.has(ultimoIndiceTeoria));
+        indiceSeguro > ultimoIndiceTeoria ||
+        (ultimoIndiceTeoria !== -1 && etapasCompletas.has(ultimoIndiceTeoria));
 
     if (passouPelaTeoria) {
       registrarConclusaoTeoria(user.id, miniModuloId, user, checkAchievements);
@@ -452,7 +452,7 @@ export default function MiniModulo() {
             {modulo.emoji} {modulo.titulo}
           </span>
             <span className={styles.breadcrumbSep}>›</span>
-            <span className={styles.breadcrumbMini}>{miniModulo.titulo}</span>
+            <h1 className={styles.breadcrumbMini}>{miniModulo.titulo}</h1>
           </div>
 
           {/* progresso por etapas */}
@@ -478,7 +478,7 @@ export default function MiniModulo() {
         </div>
 
         {/* CONTEÚDO PRINCIPAL */}
-        <main className={styles.main} data-modo={ehJogo ? 'jogo' : 'teoria'}>
+        <main id="conteudo" tabIndex={-1} className={styles.main} data-modo={ehJogo ? 'jogo' : 'teoria'}>
           <div className={styles.conteudoCol}>
             {ehJogo ? (
                 Jogo ? (
@@ -506,7 +506,7 @@ export default function MiniModulo() {
                     className={styles.contentFrame}
                     bodyClassName={styles.card}
                 >
-                    {mostrarExplicacaoIA[indiceSeguro] ? (
+                  {mostrarExplicacaoIA[indiceSeguro] ? (
                       <div className={styles.aiCard}>
                         <div className={styles.aiCardHeader}>
                           <img

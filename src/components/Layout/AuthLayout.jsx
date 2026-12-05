@@ -15,19 +15,19 @@
 import styles from './AuthLayout.module.css';
 
 export function AuthLayout({
-  formPosition = 'left',
-  illustrationMobileMinHeight = '240px',
-  illustration,
-  children,
-}) {
+                             formPosition = 'left',
+                             illustrationMobileMinHeight = '240px',
+                             illustration,
+                             children,
+                           }) {
   return (
-    <div
-      className={styles.container}
-      data-form-position={formPosition}
-      style={{ '--auth-illustration-min-height': illustrationMobileMinHeight }}
-    >
-      <div className={styles.formSide}>{children}</div>
-      <div className={styles.illustrationSide}>{illustration}</div>
-    </div>
+      <div
+          className={styles.container}
+          data-form-position={formPosition}
+          style={{ '--auth-illustration-min-height': illustrationMobileMinHeight }}
+      >
+        <main id="conteudo" tabIndex={-1} className={styles.formSide}>{children}</main>
+        <aside className={styles.illustrationSide}>{illustration}</aside>
+      </div>
   );
 }

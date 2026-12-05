@@ -62,9 +62,9 @@ export default function Modulos() {
 
   if (initializing || !user) {
     return (
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100svh' }}>
-        Carregando...
-      </div>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100svh' }}>
+          Carregando...
+        </div>
     );
   }
 
@@ -122,6 +122,7 @@ export default function Modulos() {
                       progress={0}
                       lessonCount={modulo.miniModulos.length}
                       status={index === 0 ? 'featured' : 'inprogress'}
+                      headingLevel={2}
                       onClick={() => irParaModulo(modulo)}
                       onContinueClick={() => irParaModulo(modulo)}
                       note={note}
@@ -137,6 +138,7 @@ export default function Modulos() {
                     progress={0}
                     lessonCount={0}
                     status="locked"
+                    headingLevel={2}
                 />
             ))}
           </div>

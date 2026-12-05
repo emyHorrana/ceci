@@ -146,7 +146,7 @@ export default function RedefinirSenha() {
                 }
             >
                 <div className={styles.logo}>
-                    <img src="/imagens/logo-ceci.png" alt="CECI" className={styles.logoImg} />
+                    <img src="/logo-ceci.png" alt="CECI" className={styles.logoImg} />
                 </div>
 
                 <div className={styles.header}>
@@ -164,9 +164,9 @@ export default function RedefinirSenha() {
 
                     {estado === 'invalido' && (
                         <div className={styles.successBox} role="alert">
-                            <h3 className={styles.successTitle}>
+                            <h2 className={styles.successTitle}>
                                 <span>⚠️</span> Link inválido ou expirado
-                            </h3>
+                            </h2>
                             <p className={styles.successText}>
                                 Por segurança, cada link de recuperação funciona uma vez só e por pouco tempo.
                             </p>
@@ -223,9 +223,9 @@ export default function RedefinirSenha() {
 
                     {estado === 'concluido' && (
                         <div className={styles.successBox} role="status">
-                            <h3 className={styles.successTitle}>
+                            <h2 className={styles.successTitle}>
                                 <span>✅</span> Senha alterada!
-                            </h3>
+                            </h2>
                             <p className={styles.successText}>
                                 Por segurança, você foi desconectado de todos os aparelhos. Entre de novo com a nova senha.
                             </p>

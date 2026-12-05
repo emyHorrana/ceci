@@ -1,0 +1,31 @@
+#!/bin/sh
+
+# Ignora a verificacao quando o push for apenas remocao de branch ou tag
+zero="0000000000000000000000000000000000000000"
+has_update=0
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [ "$local_sha" != "$zero" ]; then
+    has_update=1
+    break
+  fi
+done
+
+if [ "$has_update" -eq 0 ]; then
+  exit 0
+fi
+
+if ! command -v npm >/dev/null 2>&1; then
+  echo "Erro no hook pre-push: npm nao encontrado no PATH."
+  exit 1
+fi
+
+echo "Verificando vulnerabilidades nas dependencias de producao (npm audit)..."
+if ! npm audit --omit=dev --audit-level=high; then
+  echo ""
+  echo "Push bloqueado: existem vulnerabilidades altas ou criticas nas dependencias de producao."
+  echo "O passo 4 do deploy falharia no GitHub Actions."
+  echo "Para corrigir, rode: npm audit fix"
+  echo "(Para ignorar esta verificacao em emergencias, use: git push --no-verify)"
+  exit 1
+fi

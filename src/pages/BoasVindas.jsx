@@ -589,7 +589,7 @@ export default function BoasVindas() {
                     bodyClassName={`${styles.card} ${styles.introCard}`}
                 >
                   <img
-                      src="/banner.png"
+                      src="/imagens/banner.png"
                       alt="Ceci - tecnologia para todas as idades"
                       className={styles.banner}
                   />

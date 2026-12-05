@@ -59,7 +59,7 @@ export function AppLayout({ children, hideFooter = false }) {
         {/* SIDEBAR */}
         <aside className={styles.sidebar}>
           <div className={styles.sidebarLogo}>
-            <img src="/logo-ceci.png" alt="CECI" className={styles.sidebarLogoImg} />
+            <img src="/imagens/logo-ceci.png" alt="CECI" className={styles.sidebarLogoImg} />
           </div>
 
           <nav className={styles.sidebarNav} aria-label="Menu principal">

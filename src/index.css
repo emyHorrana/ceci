@@ -64,13 +64,15 @@ h3 { font-size: 1.125rem; }
 p { margin: 0; }
 
 a {
-  color: var(--color-border-focus);
+  color: var(--color-text-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
 a:hover {
-  color: var(--color-yellow-deep);
+  color: var(--color-text-primary);
 }
 
 /* === Scrollbar personalizada === */
@@ -90,4 +92,58 @@ a:hover {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
+}
+
+/* === Acessibilidade === */
+
+/* Link "Pular para o conteúdo": só aparece ao receber foco pelo teclado
+   (primeiro Tab da página). Quem usa leitor de tela ou só teclado evita
+   passar por todo o menu a cada página. */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2000;
+  padding: 10px 16px;
+  background: var(--color-text-primary);
+  color: var(--color-text-on-dark);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  color: var(--color-text-on-dark);
+}
+
+/* O <main> recebe foco por código ao trocar de página (ver
+   RouteAcessibilidade em App.jsx); não precisa de contorno, pois não é
+   um controle. */
+main:focus {
+  outline: none;
+}
+
+/* Foco visível para quem navega pelo teclado: contorno escuro e grosso
+   (contraste alto sobre os fundos amarelos), só no teclado. */
+:focus-visible {
+  outline: 3px solid var(--color-text-primary);
+  outline-offset: 2px;
+}
+
+/* Quem pede "reduzir movimento" no sistema operacional (comum entre
+   pessoas com labirintite/enxaqueca ou sensíveis a animação) não
+   recebe animações longas nem rolagem suave. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -24,27 +24,27 @@ import { TextSizeContext } from '../../context/TextSizeContext';
 import styles from './TextSizeControl.module.css';
 
 export function TextSizeControl() {
-  const { textSize, setTextSize, niveis, rotulos } = useContext(TextSizeContext);
+    const { textSize, setTextSize, niveis, rotulos } = useContext(TextSizeContext);
 
-  return (
-    <div className={styles.barra} role="group" aria-label="Tamanho do texto">
-      <span className={styles.rotulo} aria-hidden>Tamanho do texto</span>
-      <div className={styles.botoes}>
-        {niveis.map((nivel) => (
-          <button
-            key={nivel}
-            type="button"
-            className={styles.botao}
-            data-nivel={nivel}
-            data-ativo={textSize === nivel}
-            aria-pressed={textSize === nivel}
-            aria-label={rotulos[nivel]}
-            onClick={() => setTextSize(nivel)}
-          >
-            A
-          </button>
-        ))}
-      </div>
-    </div>
-  );
+    return (
+        <div className={styles.barra} role="region" aria-label="Tamanho do texto">
+            <span className={styles.rotulo} aria-hidden>Tamanho do texto</span>
+            <div className={styles.botoes}>
+                {niveis.map((nivel) => (
+                    <button
+                        key={nivel}
+                        type="button"
+                        className={styles.botao}
+                        data-nivel={nivel}
+                        data-ativo={textSize === nivel}
+                        aria-pressed={textSize === nivel}
+                        aria-label={rotulos[nivel]}
+                        onClick={() => setTextSize(nivel)}
+                    >
+                        A
+                    </button>
+                ))}
+            </div>
+        </div>
+    );
 }

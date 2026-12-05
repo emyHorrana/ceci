@@ -1,7 +1,8 @@
 // App.jsx
 // Componente raiz da aplicação CECI.
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useEffect, useRef } from 'react';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 import Entrada    from './pages/Entrada';
 import Login      from './pages/Login';
@@ -42,6 +43,69 @@ function GlobalAchievementToast() {
   );
 }
 
+// Títulos das páginas (WCAG 2.4.2). Em um app de página única o título da
+// aba não muda sozinho ao navegar; sem isso, leitores de tela anunciam
+// sempre o mesmo "CECI" e a pessoa não sabe em qual tela está.
+const TITULOS = {
+  '/': 'CECI',
+  '/login': 'Entrar | CECI',
+  '/recuperar-senha': 'Recuperar senha | CECI',
+  '/redefinir-senha': 'Nova senha | CECI',
+  '/boas-vindas': 'Boas-vindas | CECI',
+  '/cadastro': 'Criar conta | CECI',
+  '/dashboard': 'Início | CECI',
+  '/modulos': 'Módulos | CECI',
+  '/conquistas': 'Conquistas | CECI',
+  '/perfil': 'Meu perfil | CECI',
+  '/laboratorio': 'Laboratório | CECI',
+  '/sobre-nos': 'Sobre nós | CECI',
+  '/privacidade': 'Política de Privacidade | CECI',
+  '/termos': 'Termos de Uso | CECI',
+};
+
+function tituloDaRota(pathname) {
+  if (TITULOS[pathname]) return TITULOS[pathname];
+  if (pathname.startsWith('/mini-modulo/')) return 'Lição | CECI';
+  if (pathname.startsWith('/unidade/')) return 'Desafio da unidade | CECI';
+  return 'CECI';
+}
+
+// Link "Pular para o conteúdo" (só aparece ao focar pelo teclado) +
+// ao trocar de página: atualiza o título da aba e leva o foco para o
+// conteúdo principal, para leitor de tela/teclado não "ficar preso" no
+// menu da tela anterior. Não mexe no foco na primeira carga.
+function RouteAcessibilidade() {
+  const { pathname } = useLocation();
+  const primeira = useRef(true);
+
+  useEffect(() => {
+    document.title = tituloDaRota(pathname);
+    const main = document.querySelector('main');
+    if (main) {
+      main.id = 'conteudo';
+      main.tabIndex = -1;
+      if (!primeira.current) main.focus({ preventScroll: true });
+    }
+    primeira.current = false;
+  }, [pathname]);
+
+  const pular = (e) => {
+    e.preventDefault();
+    const main = document.querySelector('main');
+    if (main) {
+      main.tabIndex = -1;
+      main.focus();
+      main.scrollIntoView();
+    }
+  };
+
+  return (
+      <a href="#conteudo" className="skip-link" onClick={pular}>
+        Pular para o conteúdo
+      </a>
+  );
+}
+
 function App() {
   return (
       <TextSizeProvider>
@@ -52,6 +116,7 @@ function App() {
                 QUALQUER tela (login, boas-vindas, dashboard, lição),
                 não só nas internas. Ver comentário em
                 TextSizeControl.jsx. */}
+              <RouteAcessibilidade />
               <TextSizeControl />
               <GlobalAchievementToast />
 

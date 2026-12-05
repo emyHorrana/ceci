@@ -59,29 +59,31 @@ export function AppLayout({ children, hideFooter = false }) {
         {/* SIDEBAR */}
         <aside className={styles.sidebar}>
           <div className={styles.sidebarLogo}>
-            <img src="/imagens/logo-ceci.png" alt="CECI" className={styles.sidebarLogoImg} />
+            <img src="/logo-ceci.png" alt="CECI" className={styles.sidebarLogoImg} />
           </div>
 
-          <nav className={styles.sidebarNav}>
+          <nav className={styles.sidebarNav} aria-label="Menu principal">
             {NAV_ITEMS.map((item) => (
                 <button
                     key={item.path}
+                    type="button"
                     className={`${styles.navItem} ${location.pathname === item.path ? styles.active : ''}`}
+                    aria-current={location.pathname === item.path ? 'page' : undefined}
                     onClick={() => navigate(item.path)}
                 >
-                  <span className={styles.navItemIcon}>{item.icon}</span>
+                  <span className={styles.navItemIcon} aria-hidden="true">{item.icon}</span>
                   {item.label}
                 </button>
             ))}
           </nav>
 
-          <button className={styles.sidebarLogout} onClick={handleLogout}>
+          <button type="button" className={styles.sidebarLogout} onClick={handleLogout}>
             Sair
           </button>
         </aside>
 
         {/* CONTEÚDO DA PÁGINA */}
-        <main className={styles.main}>
+        <main id="conteudo" tabIndex={-1} className={styles.main}>
           {children}
           {!hideFooter && <Footer />}
         </main>

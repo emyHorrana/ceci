@@ -14,57 +14,63 @@
 //   disabled     - desabilita o campo
 //   autoComplete - valor do atributo autocomplete do navegador
 
+import { useId } from 'react';
 import styles from './Forms.module.css';
 
 export function TextInput({
-  label,
-  value,
-  onChange,
-  type = 'text',
-  placeholder,
-  error,
-  hint,
-  required = false,
-  disabled = false,
-  autoComplete,
-  ...props
-}) {
-  // Gera ID único para associar label e input via htmlFor/id
-  const id = props.id || `input-${Math.random()}`;
+                            label,
+                            value,
+                            onChange,
+                            type = 'text',
+                            placeholder,
+                            error,
+                            hint,
+                            required = false,
+                            disabled = false,
+                            autoComplete,
+                            ...props
+                          }) {
+  // ID estável (useId) para associar label, dica e erro ao input.
+  // Antes era Math.random() a cada render: o id mudava o tempo todo e
+  // leitores de tela perdiam a associação.
+  const gerado = useId();
+  const id = props.id || `input-${gerado}`;
 
   return (
-    <div className={styles.formGroup}>
-      {label && (
-        <label htmlFor={id} className={styles.label}>
-          {label}
-          {required && <span className={styles.required}>*</span>}
-        </label>
-      )}
-      <input
-        id={id}
-        type={type}
-        value={value}
-        onChange={onChange}
-        placeholder={placeholder}
-        disabled={disabled}
-        autoComplete={autoComplete}
-        className={`${styles.textInput} ${error ? styles.error : ''}`}
-        aria-invalid={!!error}
-        aria-describedby={error ? `error-${id}` : hint ? `hint-${id}` : undefined}
-        {...props}
-      />
-      {/* Mensagem de erro com ID para aria-describedby */}
-      {error && (
-        <span id={`error-${id}`} className={styles.errorMessage}>
-          ⚠️ {error}
+      <div className={styles.formGroup}>
+        {label && (
+            <label htmlFor={id} className={styles.label}>
+              {label}
+              {required && <span className={styles.required} aria-hidden="true">*</span>}
+            </label>
+        )}
+        <input
+            id={id}
+            type={type}
+            value={value}
+            onChange={onChange}
+            placeholder={placeholder}
+            disabled={disabled}
+            required={required}
+            aria-required={required || undefined}
+            autoComplete={autoComplete}
+            className={`${styles.textInput} ${error ? styles.error : ''}`}
+            aria-invalid={!!error}
+            aria-describedby={error ? `error-${id}` : hint ? `hint-${id}` : undefined}
+            {...props}
+        />
+        {/* Mensagem de erro com ID para aria-describedby */}
+        {error && (
+            <span id={`error-${id}`} className={styles.errorMessage} role="alert">
+          <span aria-hidden="true">⚠️ </span>{error}
         </span>
-      )}
-      {/* Dica informativa exibida apenas quando não há erro */}
-      {hint && !error && (
-        <span id={`hint-${id}`} className={styles.hint}>
+        )}
+        {/* Dica informativa exibida apenas quando não há erro */}
+        {hint && !error && (
+            <span id={`hint-${id}`} className={styles.hint}>
           {hint}
         </span>
-      )}
-    </div>
+        )}
+      </div>
   );
 }

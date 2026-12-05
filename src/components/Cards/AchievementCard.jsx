@@ -14,21 +14,21 @@
 import styles from './Cards.module.css';
 
 export function AchievementCard({
-  emoji,
-  title,
-  description,
-  unlocked = false,
-}) {
-  return (
-    <div className={`${styles.achievementCard} ${!unlocked ? styles.locked : ''}`}>
-      <div className={styles.achievementEmoji}>{emoji}</div>
-      <h4 className={styles.achievementTitle}>
-        {title}
-        {!unlocked && <span className={styles.achievementLock} aria-label="Ainda não desbloqueada">🔒</span>}
-      </h4>
-      {description && (
-        <p className={styles.achievementDesc}>{description}</p>
-      )}
-    </div>
-  );
+                                    emoji,
+                                    title,
+                                    description,
+                                    unlocked = false,
+                                }) {
+    return (
+        <div className={`${styles.achievementCard} ${!unlocked ? styles.locked : ''}`}>
+            <div className={styles.achievementEmoji}>{emoji}</div>
+            <h2 className={styles.achievementTitle}>
+                {title}
+                {!unlocked && <span className={styles.achievementLock} role="img" aria-label="Ainda não desbloqueada">🔒</span>}
+            </h2>
+            {description && (
+                <p className={styles.achievementDesc}>{description}</p>
+            )}
+        </div>
+    );
 }

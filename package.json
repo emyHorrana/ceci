@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@google/genai": "^2.7.0",
+    "@google/genai": "^3.6.1",
     "@supabase/supabase-js": "^2.107.0",
     "axios": "^1.15.2",
     "cors": "^2.8.6",

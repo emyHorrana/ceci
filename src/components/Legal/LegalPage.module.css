@@ -4,7 +4,7 @@
    coluna estreita. */
 
 .page {
-    min-height: 100svh;
+    min-height: var(--page-min-height);
     display: flex;
     flex-direction: column;
     background: var(--gradient-hero);
@@ -56,6 +56,10 @@
 
 .resumo {
     margin-bottom: 1.75rem;
+}
+
+.resumoCorpo {
+    padding: 1.25rem 1.5rem;
 }
 
 .resumoTitulo {

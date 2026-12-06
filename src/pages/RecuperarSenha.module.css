@@ -6,19 +6,19 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 2.5rem;
+  margin-bottom: var(--fit-lg);
 }
 
 .logoImg {
   display: block;
-  height: 48px;
+  height: clamp(36px, 5.5svh, 48px);
   width: auto;
   max-width: 100%;
   object-fit: contain;
 }
 
 .header {
-  margin-bottom: 2rem;
+  margin-bottom: var(--fit-lg);
 }
 
 .tagline {
@@ -31,7 +31,7 @@
   border-radius: var(--radius-pill);
   font-size: 0.8125rem;
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: var(--fit-sm);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -51,9 +51,9 @@
 }
 
 .mascoteSlot {
-  width: 240px;
-  height: 240px;
-  margin: 0 auto 1rem;
+  width: clamp(160px, 32svh, 240px);
+  height: clamp(160px, 32svh, 240px);
+  margin: 0 auto var(--fit-md);
 }
 
 .illustrationSubtitle {

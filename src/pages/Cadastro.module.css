@@ -39,9 +39,12 @@
 }
 
 .featureItem::before {
-  content: '✦';
-  color: var(--color-yellow-deep);
-  font-size: 0.75rem;
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-yellow-deep);
+  flex-shrink: 0;
 }
 
 .card {
@@ -50,16 +53,16 @@
 }
 
 .cardHeader {
-  margin-bottom: 2rem;
+  margin-bottom: var(--fit-md);
 }
 
 .logoMini {
   display: block;
-  height: 44px;
+  height: clamp(32px, 5svh, 44px);
   width: auto;
   max-width: 100%;
   object-fit: contain;
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--fit-md);
 }
 
 .successBox {
@@ -88,10 +91,22 @@
 
 /* Aviso de privacidade logo abaixo do botão: texto legível, calmo, sem
    caixa de aceite. */
+.linhaDupla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--fit-md) 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .linhaDupla {
+    grid-template-columns: 1fr;
+  }
+}
+
 .avisoPrivacidade {
   margin: 0.25rem 0 0;
-  font-size: 0.875rem;
-  line-height: 1.55;
+  font-size: 0.8125rem;
+  line-height: 1.45;
   color: var(--color-text-secondary);
   text-align: center;
 }
@@ -106,4 +121,16 @@
 
 .avisoPrivacidadeLink:hover {
   color: var(--color-text-accent);
+}
+
+/* Telas baixas (notebook 1366x768): a logo pequena sai (a marca já aparece
+   na ilustração) para o cadastro caber sem rolagem. */
+@media (max-height: 720px) and (min-width: 901px) {
+  .logoMini {
+    display: none;
+  }
+
+  .cardHeader p {
+    display: none;
+  }
 }

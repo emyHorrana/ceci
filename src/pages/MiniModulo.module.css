@@ -6,7 +6,7 @@
 /* Página */
 
 .page {
-  min-height: 100svh;
+  min-height: var(--page-min-height);
   display: flex;
   flex-direction: column;
   background: var(--gradient-hero);
@@ -19,7 +19,7 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 1.1rem 2rem;
+  padding: var(--fit-md) 2rem;
   background: var(--color-surface);
   border-bottom: 1px solid var(--color-border);
   position: sticky;
@@ -127,8 +127,8 @@
   flex: 1;
   display: grid;
   grid-template-columns: 1fr 300px;
-  gap: 2rem;
-  padding: 2rem 2.5rem;
+  gap: var(--fit-xl);
+  padding: var(--fit-lg) 2.5rem;
   max-width: 1100px;
   width: 100%;
   margin: 0 auto;
@@ -156,7 +156,7 @@
 
 .card {
   background: var(--color-surface);
-  padding: 2.5rem 2.75rem;
+  padding: var(--fit-xl) 2.75rem;
   flex: 1;
 }
 
@@ -177,7 +177,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: var(--fit-md);
 }
 
 /* Estilo do HTML gerado pelo conteúdo das etapas */
@@ -221,7 +221,7 @@
 .ceciliaCol {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: var(--fit-lg);
   align-items: center;
 }
 
@@ -229,7 +229,7 @@
   background: var(--color-ceci-lavender-pale);
   border: 1px solid var(--color-ceci-purple-light);
   border-radius: var(--radius-xl);
-  padding: 1.75rem 1.5rem;
+  padding: var(--fit-lg) 1.5rem;
   box-shadow: var(--shadow-ceci);
   text-align: center;
   width: 100%;
@@ -237,9 +237,9 @@
 
 .mascoteSlot {
   /* Tamanho da Ceci nesta tela: mexa só aqui (o <Mascote> preenche o slot) */
-  width: 240px;
-  height: 240px;
-  margin: 0 auto 1.1rem;
+  width: clamp(100px, 21svh, 240px);
+  height: clamp(100px, 21svh, 240px);
+  margin: 0 auto var(--fit-md);
 }
 
 .dica {
@@ -289,7 +289,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.25rem 2.5rem;
+  padding: var(--fit-md) 2.5rem;
   background: var(--color-surface);
   border-top: 1px solid var(--color-border);
   position: sticky;
@@ -299,7 +299,7 @@
 /* Not found */
 
 .notFound {
-  min-height: 100svh;
+  min-height: var(--page-min-height);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -407,13 +407,21 @@
 }
 
 .aiLoadingSpinner {
-  font-size: 1.8rem;
-  animation: floatEmoji 1.5s infinite ease-in-out alternate;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  border: 3px solid #E8DCF8;
+  border-top-color: #8E44AD;
+  border-radius: 50%;
+  animation: spinIA 0.9s linear infinite;
 }
 
-@keyframes floatEmoji {
-  from { transform: translateY(0) scale(1); }
-  to { transform: translateY(-4px) scale(1.1); }
+@keyframes spinIA {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aiLoadingSpinner { animation: none; }
 }
 
 @keyframes pulse {
@@ -528,6 +536,28 @@
 .aiBtnOutra:hover {
   background: #8E44AD;
   color: var(--color-white);
+}
+
+/* Telas baixas (notebooks): compacta para evitar rolagem */
+@media (max-height: 720px) {
+  .main {
+    padding-top: var(--fit-md);
+    padding-bottom: var(--fit-md);
+  }
+
+  .etapaConteudo {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .etapaConteudo p {
+    margin-bottom: 0.6rem;
+  }
+
+  .dica {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
 }
 
 /* Responsivo */

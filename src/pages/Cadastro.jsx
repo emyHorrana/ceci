@@ -208,6 +208,9 @@ export default function Cadastro() {
                       disabled={loading}
                   />
 
+                  {/* Senha e confirmação lado a lado em telas largas: poupa
+                      uma linha inteira e evita rolagem na tela de cadastro. */}
+                  <div className={styles.linhaDupla}>
                   <TextInput
                       label="Senha"
                       type="password"
@@ -227,10 +230,11 @@ export default function Cadastro() {
                       required
                       disabled={loading}
                   />
+                  </div>
 
                   {error && (
                       <div className={authStyles.errorBox} role="alert">
-                        ⚠️ {error}
+                        {error}
                       </div>
                   )}
 
@@ -240,7 +244,7 @@ export default function Cadastro() {
                       disabled={loading}
                       size="large"
                   >
-                    {loading ? '⏳ Criando conta...' : 'Criar conta grátis'}
+                    {loading ? 'Criando conta...' : 'Criar conta grátis'}
                   </ButtonPrimary>
 
                   {/* Aviso informativo, sem caixa de aceite: o uso dos dados é

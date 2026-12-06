@@ -4,7 +4,7 @@
 
 .title {
     font-family: var(--font-display);
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     font-weight: 800;
     color: var(--color-text-primary);
     margin: 0 0 4px 0;
@@ -19,7 +19,7 @@
 .tabs {
     display: flex;
     gap: 8px;
-    margin-bottom: 1.25rem;
+    margin-bottom: var(--fit-md);
 }
 
 .tab {
@@ -48,7 +48,7 @@
 .scoreRow {
     display: flex;
     gap: 12px;
-    margin-bottom: 1.5rem;
+    margin-bottom: var(--fit-md);
 }
 
 /* Mesmo padrão de "pílula" já usado em Dashboard/Conquistas
@@ -80,7 +80,7 @@
     background: var(--color-surface);
     border: 1.5px solid var(--color-border);
     border-radius: var(--radius-xl);
-    padding: 2rem 1.5rem;
+    padding: var(--fit-lg) 1.5rem;
     box-shadow: var(--shadow-sm);
     display: flex;
     flex-direction: column;
@@ -91,7 +91,7 @@
        minúsculo. Quem precisa ficar centralizado (texto da instrução,
        e cada jogo dentro do .gameHost) centraliza por conta própria. */
     align-items: stretch;
-    gap: 1.25rem;
+    gap: var(--fit-md);
     transition: background var(--transition-fast), border-color var(--transition-fast);
 }
 
@@ -155,8 +155,8 @@
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: 3rem 1.5rem;
-    gap: 1.25rem;
+    padding: var(--fit-xl) 1.5rem;
+    gap: var(--fit-md);
     background: var(--color-yellow-bg, #fff8d6);
     border: 2px dashed var(--color-yellow-dark, #e5a800);
     border-radius: var(--radius-xl, 24px);

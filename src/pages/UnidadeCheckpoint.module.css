@@ -1,5 +1,5 @@
 .page {
-  min-height: 100svh;
+  min-height: var(--page-min-height);
   display: flex;
   flex-direction: column;
   background: var(--gradient-hero);
@@ -233,7 +233,7 @@
 }
 
 .notFound {
-  min-height: 100svh;
+  min-height: var(--page-min-height);
   display: flex;
   flex-direction: column;
   align-items: center;

@@ -8,19 +8,19 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 3rem;
+  margin-bottom: var(--fit-lg);
 }
 
 .logoImg {
   display: block;
-  height: 48px;
+  height: clamp(36px, 5.5svh, 48px);
   width: auto;
   max-width: 100%;
   object-fit: contain;
 }
 
 .header {
-  margin-bottom: 2rem;
+  margin-bottom: var(--fit-lg);
 }
 
 .tagline {
@@ -33,9 +33,40 @@
   border-radius: var(--radius-pill);
   font-size: 0.8125rem;
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: var(--fit-sm);
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+/* Em telas baixas (notebook 1366x768) a etiqueta decorativa sai para o
+   formulário caber sem rolagem. */
+@media (max-height: 720px) {
+  .tagline {
+    display: none;
+  }
+
+  /* A logo pequena também sai: a Ceci já aparece ao lado. */
+  .logo {
+    display: none;
+  }
+
+  .header {
+    margin-bottom: var(--fit-sm);
+  }
+
+  /* Aviso de "primeira vez": título e texto na mesma linha corrida. */
+  .onboardingBanner {
+    padding: 8px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .onboardingBannerContent {
+    display: block;
+  }
+
+  .onboardingBannerContent strong {
+    margin-right: 0.35em;
+  }
 }
 
 .titleAccent {
@@ -47,7 +78,7 @@
 
 .formLinks {
   text-align: right;
-  margin-top: -0.75rem;
+  margin-top: calc(var(--fit-sm) * -1);
 }
 
 .linkSmall {
@@ -106,9 +137,10 @@
 
 .mascoteSlot {
   /* Tamanho da Ceci nesta tela: mexa só aqui (o <Mascote> preenche o slot) */
-  width: 260px;
-  height: 260px;
-  margin: 0 auto 1rem;
+  /* encolhe junto com a altura da janela (notebook 1366x768) */
+  width: clamp(170px, 34svh, 260px);
+  height: clamp(170px, 34svh, 260px);
+  margin: 0 auto var(--fit-md);
 }
 
 .illustrationSubtitle {

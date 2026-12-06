@@ -61,7 +61,14 @@ export function TreinoDedosGame({ reportResult, texto }) {
 
             if (inicioRef.current === null) inicioRef.current = Date.now();
 
-            if (e.key.toLowerCase() === caractereAtual.toLowerCase()) {
+            // Maiúscula no texto exige Shift de verdade; minúscula aceita as duas
+            // (assim o Caps Lock ligado não trava quem só está treinando letras).
+            const ehMaiuscula = caractereAtual !== caractereAtual.toLowerCase();
+            const acertou = ehMaiuscula
+                ? e.key === caractereAtual
+                : e.key.toLowerCase() === caractereAtual;
+
+            if (acertou) {
                 const proxima = posicao + 1;
                 if (proxima >= texto.length) {
                     setPosicao(proxima);

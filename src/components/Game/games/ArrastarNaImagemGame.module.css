@@ -2,6 +2,8 @@
   width: 100%;
   max-width: 380px;
   height: auto;
+  /* em telas baixas a cena encolhe (mantém a proporção) pra não exigir rolagem */
+  max-height: clamp(240px, 44svh, 520px);
   display: block;
   margin: 0 auto;
   /* Arrastar sem selecionar o texto da página por baixo. */

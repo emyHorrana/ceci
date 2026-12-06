@@ -64,6 +64,9 @@ import { PressionarTeclaGame } from '../components/Game/games/PressionarTeclaGam
 import { CapturaPuffGame } from '../components/Game/games/CapturaPuffGame';
 import { TreinoDedosGame } from '../components/Game/games/TreinoDedosGame';
 import { DesenhoLivreGame } from '../components/Game/games/DesenhoLivreGame';
+import { TeclaCaractereGame } from '../components/Game/games/TeclaCaractereGame';
+import { NIVEIS_TECLA_CERTA, getNivelTeclaCerta, sortearAlvoCaractere } from '../data/teclaCertaNiveis';
+import { lerPontosLaboratorio, somarPontosLaboratorio } from '../services/pontosLaboratorioService';
 import { FASES_TREINO_DEDOS } from '../data/treinoDedosFases';
 import { sortearFigura } from '../utils/figurasCanvas';
 import { useSomClique } from '../hooks/useSomClique';
@@ -88,30 +91,35 @@ const MODOS = {
         instrucaoPara: (tipoClique) => tipoClique === 'direito'
             ? 'Clique com o botão DIREITO no alvo assim que conseguir alcançar ele.'
             : 'Clique com o botão ESQUERDO no alvo assim que conseguir alcançar ele.',
+        descricao: 'Um alvo aparece e se move pela tela. Leve o ponteiro até ele e clique com o botão pedido. Cada acerto vale 10 pontos.',
         metricaSessao: 'Nesta sessão',
         metricaRecorde: 'Seu recorde',
     },
     arrastar: {
         label: 'Arrastar e soltar',
         instrucaoPara: () => 'Clique, segure e arraste a Ceci até o pufe.',
+        descricao: 'Aponte para a Ceci, segure o botão esquerdo apertado, arraste até o pufe e solte. Cada acerto vale 10 pontos.',
         metricaSessao: 'Nesta sessão',
         metricaRecorde: 'Seu recorde',
     },
     teclado: {
         label: 'Tecla certa',
         instrucaoPara: () => 'Aperte a tecla mostrada no teclado abaixo.',
+        descricao: '',
         metricaSessao: 'Nesta sessão',
         metricaRecorde: 'Seu recorde',
     },
     dedos: {
         label: 'Treino de dedos',
         instrucaoPara: () => 'Digite o texto abaixo. A dica mostra qual dedo usar em cada tecla.',
+        descricao: 'Digite o texto letra por letra, usando o dedo indicado na dica. Terminar o texto vale 30 pontos.',
         metricaSessao: 'Textos concluídos',
         metricaRecorde: 'Melhor palavras/min',
     },
     desenho: {
         label: 'Desenho livre',
-        instrucaoPara: () => 'Clique e arraste pra pintar dentro da figura. Use a borracha pra corrigir.',
+        instrucaoPara: () => 'Pinte dentro da figura. Use a borracha para corrigir.',
+        descricao: 'Segure o botão do mouse e pinte só dentro do contorno. Saiu da linha? Use a borracha. A nota é a porcentagem de perfeição. Cada desenho vale 30 pontos.',
         metricaSessao: 'Desenhos concluídos',
         metricaRecorde: 'Melhor perfeição',
     },
@@ -128,6 +136,13 @@ function lerRecorde(userId, modo) {
 
 function salvarRecorde(userId, modo, valor) {
     localStorage.setItem(chaveRecorde(userId, modo), String(valor));
+}
+
+// Primeiro alvo de um nível de caractere (antes de qualquer acerto)
+const alvosIniciais = {};
+function sortearAlvoInicial(nivel) {
+    if (!alvosIniciais[nivel.id]) alvosIniciais[nivel.id] = sortearAlvoCaractere(nivel, null);
+    return alvosIniciais[nivel.id];
 }
 
 function sortearDaLista(lista, anterior) {
@@ -150,6 +165,13 @@ const PAUSA_APOS_ACERTO_MS = {
 // Falas do recadinho da Cecília - mesmas do GameMoment.
 const FALA_ESPERANDO = 'Sem pressa. Quando estiver pronto(a), é só tentar!';
 const FALA_ACERTO = 'Isso aí! Você conseguiu!';
+
+// Pontos (somados ao "pontos" do Perfil) por rodada concluída.
+function pontosDaRodada(modo, nivelTeclado) {
+    if (modo === 'teclado') return getNivelTeclaCerta(nivelTeclado).pontos;
+    if (modo === 'dedos' || modo === 'desenho') return 30;
+    return 10;
+}
 
 // Pra cada modo, decide qual valor vira "recorde" a partir do
 // resultado da rodada - nem sempre é a contagem de acertos (ver
@@ -254,12 +276,18 @@ function LaboratorioConteudo({ userId, user }) {
 
     const [rodada, setRodada] = useState(0);
     const [acertosSessao, setAcertosSessao] = useState(0);
+    const [nivelTeclado, setNivelTeclado] = useState('especiais');
+    const nivelInfo = getNivelTeclaCerta(nivelTeclado);
+    const [alvoCaractere, setAlvoCaractere] = useState(null);
+    const [pontosLab, setPontosLab] = useState(() => lerPontosLaboratorio(userId));
     const [teclaAtual, setTeclaAtual] = useState(() => sortearDaLista(TECLAS_TREINO, null));
     const [tipoCliqueAtual, setTipoCliqueAtual] = useState(() => sortearDaLista(TIPOS_CLIQUE, null));
     const [figuraAtual, setFiguraAtual] = useState(() => sortearFigura(null));
     // Seguro ler direto aqui agora - userId já chega definitivo (ver
     // comentário no componente Laboratorio, acima).
-    const [recorde, setRecorde] = useState(() => lerRecorde(userId, modo));
+    // O recorde do "Tecla certa" é separado por nível
+    const modoRecorde = modo === 'teclado' ? `teclado-${nivelTeclado}` : modo;
+    const [recorde, setRecorde] = useState(() => lerRecorde(userId, modoRecorde));
     // true durante a pausa depois de um acerto (ver PAUSA_APOS_ACERTO_MS).
     const [acertou, setAcertou] = useState(false);
     // Card onde a Ceci pode ser arrastada (ver CapturaPuffGame/limiteRef).
@@ -287,12 +315,25 @@ function LaboratorioConteudo({ userId, user }) {
         setModoInterno(novoModo);
         setRodada(0);
         setAcertosSessao(0);
-        setRecorde(lerRecorde(userId, novoModo));
+        setRecorde(lerRecorde(userId, novoModo === 'teclado' ? `teclado-${nivelTeclado}` : novoModo));
         if (novoModo === 'teclado') setTeclaAtual(sortearDaLista(TECLAS_TREINO, null));
         if (novoModo === 'mouse') setTipoCliqueAtual(sortearDaLista(TIPOS_CLIQUE, null));
         if (novoModo === 'desenho') setFiguraAtual(sortearFigura(null));
         setSearchParams({ modo: novoModo }, { replace: true });
-    }, [userId, setSearchParams]);
+    }, [userId, setSearchParams, nivelTeclado]);
+
+    const trocarNivelTeclado = useCallback((novoNivel) => {
+        clearTimeout(timerRodadaRef.current);
+        aguardandoRef.current = false;
+        setAcertou(false);
+        setNivelTeclado(novoNivel);
+        setRodada(0);
+        setAcertosSessao(0);
+        setRecorde(lerRecorde(userId, `teclado-${novoNivel}`));
+        const nivel = getNivelTeclaCerta(novoNivel);
+        if (nivel.modo === 'tecla') setTeclaAtual(sortearDaLista(TECLAS_TREINO, null));
+        else setAlvoCaractere(sortearAlvoCaractere(nivel, null));
+    }, [userId]);
 
     const handleResultado = useCallback((sucesso, meta) => {
         if (!sucesso) return; // tentativa errada em "Tecla certa" chama com false - não avança rodada
@@ -306,14 +347,19 @@ function LaboratorioConteudo({ userId, user }) {
         const valorRecorde = valorParaRecorde(modo, novaContagem, meta);
         if (valorRecorde > recorde) {
             setRecorde(valorRecorde);
-            salvarRecorde(userId, modo, valorRecorde);
+            salvarRecorde(userId, modoRecorde, valorRecorde);
         }
+
+        setPontosLab(somarPontosLaboratorio(userId, pontosDaRodada(modo, nivelTeclado)));
 
         const avancarRodada = () => {
             aguardandoRef.current = false;
             setAcertou(false);
             setRodada((r) => r + 1);
-            if (modo === 'teclado') setTeclaAtual((atual) => sortearDaLista(TECLAS_TREINO, atual));
+            if (modo === 'teclado') {
+                if (nivelInfo.modo === 'tecla') setTeclaAtual((atual) => sortearDaLista(TECLAS_TREINO, atual));
+                else setAlvoCaractere((atual) => sortearAlvoCaractere(nivelInfo, atual?.alvo));
+            }
             if (modo === 'mouse') setTipoCliqueAtual((atual) => sortearDaLista(TIPOS_CLIQUE, atual));
             if (modo === 'desenho') setFiguraAtual((atual) => sortearFigura(atual));
         };
@@ -322,9 +368,13 @@ function LaboratorioConteudo({ userId, user }) {
             avancarRodada,
             PAUSA_APOS_ACERTO_MS[modo] ?? PAUSA_APOS_ACERTO_PADRAO_MS,
         );
-    }, [acertosSessao, recorde, modo, userId]);
+    }, [acertosSessao, recorde, modo, userId, modoRecorde, nivelTeclado, nivelInfo]);
 
+    // Lado do canvas do desenho: cabe na altura da janela (sem rolagem)
+    const [tamanhoDesenho] = useState(() =>
+        Math.round(Math.min(280, Math.max(160, window.innerHeight * 0.24))));
     const modoInfo = MODOS[modo];
+    const alvoAtual = alvoCaractere || (nivelInfo.modo === 'caractere' ? sortearAlvoInicial(nivelInfo) : null);
     const statusModoAtual = statusModos[modo];
     const estaDesbloqueado = statusModoAtual?.desbloqueado ?? true;
     const textoTreinoDedos = FASES_TREINO_DEDOS[rodada % FASES_TREINO_DEDOS.length].texto;
@@ -405,7 +455,27 @@ function LaboratorioConteudo({ userId, user }) {
                                 <span className={styles.scoreLabel}>{modoInfo.metricaRecorde}</span>
                                 <span className={styles.scoreValue}>{recorde}</span>
                             </div>
+                            <div className={styles.scoreChip}>
+                                <span className={styles.scoreLabel}>Pontos do Laboratório</span>
+                                <span className={styles.scoreValue}>{pontosLab}</span>
+                            </div>
                         </div>
+
+                        {modo === 'teclado' && (
+                            <div className={styles.niveis} role="group" aria-label="Nível do treino Tecla certa">
+                                {NIVEIS_TECLA_CERTA.map((n) => (
+                                    <button
+                                        key={n.id}
+                                        type="button"
+                                        className={`${styles.nivel} ${nivelTeclado === n.id ? styles.nivelAtivo : ''}`}
+                                        aria-pressed={nivelTeclado === n.id}
+                                        onClick={() => trocarNivelTeclado(n.id)}
+                                    >
+                                        {n.titulo}
+                                    </button>
+                                ))}
+                            </div>
+                        )}
 
                         <div
                             ref={arenaRef}
@@ -413,10 +483,21 @@ function LaboratorioConteudo({ userId, user }) {
                             data-status={acertou ? 'sucesso' : 'jogando'}
                             {...somHandlers}
                         >
-                            <p className={styles.instrucao}>
-                                {modo === 'mouse' ? modoInfo.instrucaoPara(tipoCliqueAtual) : modoInfo.instrucaoPara()}
-                            </p>
+                            <div className={styles.comoJogar}>
+                                <p className={styles.instrucao}>
+                                    {modo === 'mouse' ? modoInfo.instrucaoPara(tipoCliqueAtual)
+                                        : modo === 'teclado' && nivelInfo.modo === 'caractere' ? 'Digite o caractere mostrado.'
+                                        : modoInfo.instrucaoPara()}
+                                </p>
+                                <p className={styles.descricao}>
+                                    <strong>Como jogar:</strong>{' '}
+                                    {modo === 'teclado'
+                                        ? `${nivelInfo.descricao} Cada acerto vale ${nivelInfo.pontos} pontos.`
+                                        : modoInfo.descricao}
+                                </p>
+                            </div>
 
+                            <div className={styles.jogoELinha}>
                             <div className={styles.gameHost}>
                                 {modo === 'mouse' && (
                                     <AlvoMovelGame
@@ -431,8 +512,17 @@ function LaboratorioConteudo({ userId, user }) {
                                     <CapturaPuffGame key={gameKey} reportResult={handleResultado} limiteRef={arenaRef} />
                                 )}
 
-                                {modo === 'teclado' && (
+                                {modo === 'teclado' && nivelInfo.modo === 'tecla' && (
                                     <PressionarTeclaGame key={gameKey} reportResult={handleResultado} tecla={teclaAtual} />
+                                )}
+
+                                {modo === 'teclado' && nivelInfo.modo === 'caractere' && alvoAtual && (
+                                    <TeclaCaractereGame
+                                        key={`${gameKey}-${nivelTeclado}`}
+                                        reportResult={handleResultado}
+                                        alvo={alvoAtual.alvo}
+                                        dica={alvoAtual.dica}
+                                    />
                                 )}
 
                                 {modo === 'dedos' && (
@@ -440,7 +530,7 @@ function LaboratorioConteudo({ userId, user }) {
                                 )}
 
                                 {modo === 'desenho' && (
-                                    <DesenhoLivreGame key={gameKey} reportResult={handleResultado} figura={figuraAtual} />
+                                    <DesenhoLivreGame key={gameKey} reportResult={handleResultado} figura={figuraAtual} tamanho={tamanhoDesenho} />
                                 )}
                             </div>
 
@@ -455,6 +545,7 @@ function LaboratorioConteudo({ userId, user }) {
                                 <p className={styles.ceciMessage} aria-live="polite">
                                     {acertou ? FALA_ACERTO : FALA_ESPERANDO}
                                 </p>
+                            </div>
                             </div>
                         </div>
                     </>

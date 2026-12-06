@@ -141,6 +141,17 @@
   flex: 1;
 }
 
+/* Telas baixas (notebooks): cabeçalho e conteúdo mais compactos */
+@media (max-height: 720px) {
+  .topbar {
+    padding: 0.75rem 2rem;
+  }
+
+  .pageContent {
+    padding: 1rem 2rem;
+  }
+}
+
 @media (max-width: 768px) {
   .topbar {
     padding: 1.25rem;

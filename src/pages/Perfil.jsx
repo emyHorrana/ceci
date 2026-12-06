@@ -286,17 +286,17 @@ export default function Perfil() {
           {/* ÚLTIMAS CONQUISTAS */}
           {totalConquistas > 0 && (
               <RetroWindow title="conquistas.exe" icon="🏅" accent="yellow" className={styles.conquistasSecao} bodyClassName={styles.conquistasBody}>
-                <div className={styles.conquistasHeader}>
-                  <ButtonOutline size="small" onClick={() => navigate('/conquistas')}>
-                    Ver todas
-                  </ButtonOutline>
-                </div>
                 <div className={styles.conquistasLista}>
                   {progress.achievements.slice(0, 4).map((c) => (
                       <div key={c.id} className={styles.conquistaChip}>
                         <span aria-hidden="true">{c.emoji}</span> {c.title}
                       </div>
                   ))}
+                  <div className={styles.conquistasVerTodas}>
+                    <ButtonOutline size="small" onClick={() => navigate('/conquistas')}>
+                      Ver todas
+                    </ButtonOutline>
+                  </div>
                 </div>
               </RetroWindow>
           )}

@@ -5,6 +5,7 @@
 import { supabase } from '../lib/supabaseClient';
 import apiClient from './api';
 import { getConquistaInfo } from '../data/conquistas';
+import { lerPontosLaboratorio } from './pontosLaboratorioService';
 
 const CONQUISTAS_STORAGE_KEY_PREFIX = 'ceci_conquistas_';
 const COMPLETED_MINIMODULOS_KEY_PREFIX = 'ceci_minimodulos_completos_';
@@ -208,7 +209,10 @@ export async function getUserProgress(userId) {
     .select('id, title, created_at')
     .eq('usuario_id', userId);
 
-  const totalPoints = (progresso || []).reduce((acc, p) => acc + (p.progress || 0), 0);
+  // Lições (progresso) + pontos do Laboratório (treino livre)
+  const totalPoints =
+    (progresso || []).reduce((acc, p) => acc + (p.progress || 0), 0) +
+    lerPontosLaboratorio(userId);
 
   const hoje = toLocalDateStr(new Date());
   const dailyProgress = (progresso || []).filter(

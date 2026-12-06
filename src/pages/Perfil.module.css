@@ -259,16 +259,16 @@
   padding: 1.5rem 1.75rem;
 }
 
-.conquistasHeader {
-  display: flex;
-  justify-content: flex-end;
-  margin-bottom: 1rem;
-}
-
 .conquistasLista {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.6rem;
+}
+
+/* "Ver todas" fica no fim da mesma linha dos chips (sem uma linha só pro botão) */
+.conquistasVerTodas {
+  margin-left: auto;
 }
 
 .conquistaChip {

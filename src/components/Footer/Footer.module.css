@@ -1,7 +1,7 @@
 /* Footer.jsx */
 
 .footer {
-  padding: 2.5rem 1.5rem 1.75rem;
+  padding: 0.75rem 1.5rem 0.5rem;
   border-top: 1px solid var(--color-border);
   background: var(--color-surface);
 }
@@ -16,8 +16,8 @@
 }
 
 .copyright {
-  margin-top: 1.75rem;
-  padding-top: 1.25rem;
+  margin-top: 0.5rem;
+  padding-top: 0.4rem;
   border-top: 1px solid var(--color-border);
   text-align: center;
   font-size: 0.8rem;

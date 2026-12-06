@@ -76,3 +76,12 @@
   color: var(--color-text-muted);
   padding-left: 2px;
 }
+
+/* Telas baixas: campos um pouco mais compactos (ainda com alvo de toque
+   de 44px, o mínimo recomendado). */
+@media (max-height: 720px) {
+  .textInput {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+}

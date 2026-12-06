@@ -123,6 +123,19 @@
        headers sticky internos (AppLayout .topbar, MiniModulo .header),
        que precisam "começar" abaixo dela em vez de embaixo/atrás. */
     --a11y-bar-height:     44px;
+    /* Altura útil de uma página dentro do #root (descontada a barra fixa de
+       tamanho do texto). Usar em vez de 100svh puro, que gerava 44px de
+       rolagem à toa. */
+    --page-min-height:     calc(100svh - var(--a11y-bar-height));
+
+    /* Espaços que encolhem em telas baixas (notebooks 1366x768), para as
+       telas iniciais e de lições caberem sem rolagem. Usar no lugar de
+       rem fixo em margens/paddings VERTICAIS dessas telas. */
+    --fit-xs: clamp(0.25rem, 0.8svh, 0.5rem);
+    --fit-sm: clamp(0.4rem, 1.2svh, 0.75rem);
+    --fit-md: clamp(0.6rem, 1.8svh, 1.25rem);
+    --fit-lg: clamp(0.75rem, 2.6svh, 2rem);
+    --fit-xl: clamp(1rem, 3.6svh, 3rem);
 
     /* Cores da Cecília (mascote) - interação direta com a personagem (avatar,
       falas, futuras seções dedicadas a ela). Nunca no restante do site. */

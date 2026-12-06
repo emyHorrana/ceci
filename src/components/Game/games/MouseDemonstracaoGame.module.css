@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.5rem;
+  gap: var(--fit-md);
   width: 100%;
   max-width: 480px;
   margin: 0 auto;
@@ -75,7 +75,7 @@
 
 .mouseSvg {
   width: 140px;
-  height: 182px;
+  height: clamp(90px, 22svh, 182px);
 }
 
 .mouseCorpo {
@@ -147,4 +147,23 @@
   border: 1px solid var(--color-yellow);
   padding: 6px 14px;
   border-radius: var(--radius-pill);
+}
+@media (max-height: 720px) {
+  /* repete a instrução que já está no topo do jogo */
+  .instrucaoApoio {
+    display: none;
+  }
+
+  .checklist {
+    gap: 0.5rem;
+  }
+
+  .checkItem {
+    padding: 0.5rem 0.875rem;
+  }
+
+  .mouseVisualWrapper {
+    gap: 0.5rem;
+    padding: 0.75rem 1rem;
+  }
 }

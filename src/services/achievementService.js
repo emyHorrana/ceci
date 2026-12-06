@@ -72,12 +72,11 @@ export function isUnidadeConcluida(unidade, {
     return true;
   }
 
-  // 3. Domínio BKT
-  const dominio = dominiosPorUnidade[unidade.id];
-  if (dominio !== undefined && dominio !== null && dominio >= limiar) {
-    return true;
-  }
-
+  // Domínio estimado pelo algoritmo adaptativo (BKT) NÃO conta aqui: ele só
+  // indica que a pessoa provavelmente já sabe o assunto (ex.: pulou no
+  // onboarding), mas conquistas premiam o que ela fez dentro do CECI.
+  // O destravamento do Laboratório continua usando o BKT (ver
+  // laboratorioService.js).
   return false;
 }
 
@@ -126,9 +125,8 @@ export function avaliarConquistas({
       if (p.licao_id) miniModulosConcluidos.add(p.licao_id);
     }
   });
-  (miniModulosComAtividade || []).forEach((id) => {
-    if (id) miniModulosConcluidos.add(id);
-  });
+  // miniModulosComAtividade (tentativas no algoritmo adaptativo) não entra
+  // aqui: ter jogado não é ter concluído a lição.
 
   const checkpoints = checkpointsParam || lerCheckpoints(userId);
 
@@ -139,6 +137,7 @@ export function avaliarConquistas({
     origemPorUnidade,
     limiar: 0.5,
   };
+  void miniModulosComAtividade;
 
   // Reúne datas de atividade para a conquista "Resiliência é a chave"
   const activityDates = new Set();
@@ -220,16 +219,26 @@ export function avaliarConquistas({
   return elegiveis;
 }
 
+/** Conquistas que fazem sentido avisar ao abrir o app (não dependem de uma lição). */
+export const IDS_AVISO_AO_ENTRAR = ['primeiros-passos', 'resiliencia-e-a-chave'];
+
 /**
  * Avalia e sincroniza as conquistas do usuário, persistindo as que ainda
  * não foram salvas e retornando as recém-desbloqueadas para feedback visual.
  *
+ * Quem decide se a pessoa vê o aviso é `opcoes.modo`:
+ *  - 'conclusao' (padrão): logo após concluir uma lição - devolve todas.
+ *  - 'silencioso': ao abrir o app/páginas - salva tudo, mas só devolve
+ *    (para aviso) as de IDS_AVISO_AO_ENTRAR.
+ *
  * @param {string} userId
  * @param {Object} [user]
  * @param {Object} [dadosAtuais]
+ * @param {{modo?: 'conclusao'|'silencioso'}} [opcoes]
  * @returns {Promise<{ recemDesbloqueadas: Array, todasConquistas: Array }>}
  */
-export async function sincronizarProgressoEConquistas(userId, user = null, dadosAtuais = {}) {
+export async function sincronizarProgressoEConquistas(userId, user = null, dadosAtuais = {}, opcoes = {}) {
+  const modo = opcoes.modo || 'conclusao';
   if (!userId) {
     return { recemDesbloqueadas: [], todasConquistas: [] };
   }
@@ -326,8 +335,12 @@ export async function sincronizarProgressoEConquistas(userId, user = null, dados
     }));
 
     return {
-      recemDesbloqueadas,
+      recemDesbloqueadas:
+        modo === 'silencioso'
+          ? recemDesbloqueadas.filter((c) => IDS_AVISO_AO_ENTRAR.includes(c.id))
+          : recemDesbloqueadas,
       todasConquistas,
+      desbloqueadasAgora: recemDesbloqueadas,
     };
   } catch (err) {
     console.error('Erro ao sincronizar conquistas:', err);

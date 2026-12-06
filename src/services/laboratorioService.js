@@ -164,22 +164,35 @@ export function salvarTeoriaConcluidaLocal(userId, miniModuloId) {
  * Registra a conclusão da parte teórica de uma aula e dispara a notificação
  * de desbloqueio para os modos correspondentes do laboratório.
  */
-export async function registrarConclusaoTeoria(userId, miniModuloId, user = null, checkAchievements = null) {
+export async function registrarConclusaoTeoria(userId, miniModuloId, user = null, checkAchievements = null, opcoes = {}) {
   if (!miniModuloId) return [];
   salvarTeoriaConcluidaLocal(userId, miniModuloId);
 
+  // Sem `notificar`, só guarda que a teoria foi vista (o treino já passa a
+  // contar como liberado), mas NÃO mostra popup: o aviso só aparece quando a
+  // pessoa conclui a lição (ver concluir() em MiniModulo.jsx).
+  if (!opcoes.notificar) return [];
+
   if (typeof checkAchievements === 'function' && userId) {
     try {
-      return await checkAchievements(userId, user);
+      return await checkAchievements(userId, user, {}, { modo: 'conclusao', miniModuloId });
     } catch (err) {
       console.warn('Erro ao verificar conquistas após conclusão de teoria:', err);
     }
   }
 
   if (userId) {
-    return await verificarNovosDesbloqueiosLaboratorio(userId, user);
+    return await verificarNovosDesbloqueiosLaboratorio(userId, user, {}, { modo: 'conclusao', miniModuloId });
   }
   return [];
+}
+
+/** O treino é "o desta lição"? (para só avisar o desbloqueio na lição certa) */
+function ehTreinoDaLicao(modo, miniModuloId) {
+  if (!miniModuloId) return false;
+  const id = String(miniModuloId);
+  if (modo.miniModuloRequisito === id) return true;
+  return Boolean(modo.moduloRequisito && id.startsWith(`${modo.moduloRequisito}-`));
 }
 
 /**
@@ -359,9 +372,14 @@ export function obterStatusModosLaboratorio({
  * @param {string} userId
  * @param {Object} [user]
  * @param {Object} [dadosAtuais]
+ * @param {{modo?: 'conclusao'|'silencioso', miniModuloId?: string}} [opcoes]
+ *   'silencioso' (padrão): só registra o desbloqueio, sem aviso e sem marcar
+ *   como notificado. 'conclusao': avisa apenas os treinos ligados à lição
+ *   que acabou de ser concluída.
  * @returns {Promise<Array>} Lista de objetos de notificação para os modos recém-desbloqueados
  */
-export async function verificarNovosDesbloqueiosLaboratorio(userId, user = null, dadosAtuais = {}) {
+export async function verificarNovosDesbloqueiosLaboratorio(userId, user = null, dadosAtuais = {}, opcoes = {}) {
+  const modoAviso = opcoes.modo || 'silencioso';
   if (!userId) return [];
 
   try {
@@ -414,6 +432,8 @@ export async function verificarNovosDesbloqueiosLaboratorio(userId, user = null,
       if (desbloqueado) {
         salvarModoDesbloqueadoLocal(userId, m.id);
 
+        if (modoAviso === 'silencioso') return;
+
         if (!jaNotificados.has(m.id)) {
           marcarModoNotificadoLocal(userId, m.id);
 
@@ -424,7 +444,7 @@ export async function verificarNovosDesbloqueiosLaboratorio(userId, user = null,
             (m.categoria === 'mouse' && mouseComprovadoOnboarding) ||
             (m.categoria === 'teclado' && tecladoComprovadoOnboarding);
 
-          if (!veioDeOnboarding) {
+          if (!veioDeOnboarding && ehTreinoDaLicao(m, opcoes.miniModuloId)) {
             notificacoes.push({
               id: `lab-${m.id}`,
               categoria: 'laboratorio',
@@ -432,7 +452,7 @@ export async function verificarNovosDesbloqueiosLaboratorio(userId, user = null,
               titulo: `Treino Liberado: ${m.label}`,
               motivo: m.descricaoDesbloqueio,
               emoji: m.emoji,
-              barraTitulo: 'Novo Treino no Laboratório! 🧪',
+              barraTitulo: 'Novo treino no Laboratório!',
               barraIcone: '🧪',
               botaoLabel: 'Ir para o Laboratório',
               destino: `/laboratorio?modo=${m.id}`,

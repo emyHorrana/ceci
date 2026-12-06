@@ -42,17 +42,24 @@ export function ProgressProvider({ children }) {
   }, []);
 
   // Verifica e sincroniza conquistas e treinos do laboratório do usuário
-  const checkAchievements = useCallback(async (userId, user = null, dadosAtuais = {}) => {
+  // opcoes.modo: 'silencioso' (padrão - ao abrir páginas) ou 'conclusao' (logo
+  // após concluir uma lição, quando os popups podem aparecer).
+  const checkAchievements = useCallback(async (userId, user = null, dadosAtuais = {}, opcoes = {}) => {
     if (!userId) return [];
     try {
       const [resConquistas, novosTreinosLab] = await Promise.all([
-        sincronizarProgressoEConquistas(userId, user, dadosAtuais),
-        verificarNovosDesbloqueiosLaboratorio(userId, user, dadosAtuais),
+        sincronizarProgressoEConquistas(userId, user, dadosAtuais, opcoes),
+        verificarNovosDesbloqueiosLaboratorio(userId, user, dadosAtuais, opcoes),
       ]);
 
       const { recemDesbloqueadas, todasConquistas } = resConquistas;
 
-      // Se houve novas conquistas, enfileira notificação
+      // Atualiza a lista local sempre que algo foi salvo (com ou sem popup)
+      if ((resConquistas.desbloqueadasAgora || recemDesbloqueadas).length > 0) {
+        setProgress((prev) => (prev ? { ...prev, achievements: todasConquistas } : prev));
+      }
+
+      // Se houve conquistas para avisar, enfileira notificação
       if (recemDesbloqueadas.length > 0) {
         recemDesbloqueadas.forEach((conq) => {
           queueAchievementNotification(conq);
@@ -140,8 +147,9 @@ export function ProgressProvider({ children }) {
       await fetchModules(userId, user);
 
       // Avaliação imediata de novas conquistas após conclusão da lição
+      // (os popups já podem aparecer: foi a pessoa que acabou de concluir)
       if (userId) {
-        await checkAchievements(userId, user);
+        await checkAchievements(userId, user, {}, { modo: 'conclusao', miniModuloId: String(licaoId) });
       }
 
       return updated;

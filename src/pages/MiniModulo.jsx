@@ -243,6 +243,7 @@ export default function MiniModulo() {
         (ultimoIndiceTeoria !== -1 && etapasCompletas.has(ultimoIndiceTeoria));
 
     if (passouPelaTeoria) {
+      // Só guarda que a teoria foi vista; o popup de desbloqueio vem ao concluir a lição
       registrarConclusaoTeoria(user.id, miniModuloId, user, checkAchievements);
     }
   }, [indiceSeguro, etapas, etapasCompletas, user, miniModuloId, checkAchievements, admin]);
@@ -383,7 +384,8 @@ export default function MiniModulo() {
 
     if (user?.id) {
       marcarMiniModuloConcluidoLocal(user.id, miniModuloId);
-      registrarConclusaoTeoria(user.id, miniModuloId, user, checkAchievements);
+      // Aguarda para o popup (conquista/treino liberado) sair só uma vez, ao concluir
+      await registrarConclusaoTeoria(user.id, miniModuloId, user, checkAchievements, { notificar: true });
       if (updateProgress) {
         try {
           await updateProgress(miniModuloId, user.id, { progress: 100, completed: true }, user);

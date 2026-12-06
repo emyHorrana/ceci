@@ -131,7 +131,7 @@ export default function UnidadeCheckpoint() {
     setResultado(dominou ? 'dominou' : 'reforco');
 
     if (dominou && user?.id && checkAchievements) {
-      checkAchievements(user.id, user).catch((err) => {
+      checkAchievements(user.id, user, {}, { modo: 'conclusao' }).catch((err) => {
         console.warn('Erro ao avaliar conquistas após checkpoint:', err);
       });
     }

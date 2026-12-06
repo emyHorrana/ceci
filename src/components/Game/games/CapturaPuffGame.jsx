@@ -114,7 +114,7 @@ export function CapturaPuffGame({ reportResult, limiteRef }) {
                 return (
                     <g className={`${styles.ceci} ${concluido ? styles.ceciSome : ''}`}>
                         <image
-                            href="/ceci-capturada.png"
+                            href="/imagens/ceci-capturada.png"
                             className={segurando ? styles.oculta : ''}
                             x={-CAPTURADA_LARGURA / 2}
                             y={-CAPTURADA_ALTURA / 2}
@@ -122,7 +122,7 @@ export function CapturaPuffGame({ reportResult, limiteRef }) {
                             height={CAPTURADA_ALTURA}
                         />
                         <image
-                            href="/ceci-caindo.png"
+                            href="/imagens/ceci-caindo.png"
                             className={segurando ? '' : styles.oculta}
                             x={-CAINDO_LARGURA / 2}
                             y={-CAINDO_ALTURA / 2}
@@ -136,7 +136,7 @@ export function CapturaPuffGame({ reportResult, limiteRef }) {
             {({ concluido }) => (
                 <>
                     <image
-                        href="/ceci-puff.png"
+                        href="/imagens/ceci-puff.png"
                         className={`${styles.puff} ${concluido ? styles.puffSai : ''}`}
                         x={PUFF_X}
                         y={PUFF_Y}
@@ -144,7 +144,7 @@ export function CapturaPuffGame({ reportResult, limiteRef }) {
                         height={PUFF_ALTURA}
                     />
                     <image
-                        href="/ceci-no-puff.png"
+                        href="/imagens/ceci-no-puff.png"
                         className={`${styles.noPuff} ${concluido ? styles.noPuffEntra : ''}`}
                         x={NO_PUFF_X}
                         y={NO_PUFF_Y}

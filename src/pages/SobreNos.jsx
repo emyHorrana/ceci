@@ -25,28 +25,28 @@ const DESCRICAO_MOSQUINHA = `O Mosquinha é uma homenagem ao professor Daniel Mo
 const EQUIPE = [
   {
     nome: 'Ana Julia',
-    foto: '/equipe-ana-julia.jpeg',
+    foto: '/imagens/equipe-ana-julia.jpeg',
     funcao: 'Idealizadora e programadora, graduanda em Engenharia de Software (Inatel).',
     github: 'NjjSouza',
     githubUrl: 'https://github.com/NjjSouza',
   },
   {
     nome: 'Ana Clara',
-    foto: '/equipe-ana-clara.jpeg',
+    foto: '/imagens/equipe-ana-clara.jpeg',
     funcao: 'Escritora e articuladora, graduanda em Engenharia de Software (Inatel).',
     github: null,
     githubUrl: null,
   },
   {
     nome: 'Emily Horrana',
-    foto: '/equipe-emily.jpeg',
+    foto: '/imagens/equipe-emily.jpeg',
     funcao: 'Programadora e tester, graduanda em Engenharia de Software (Inatel).',
     github: 'EmyHorrana',
     githubUrl: 'https://github.com/emyHorrana',
   },
   {
     nome: 'Julia Santana',
-    foto: '/equipe-julia.jpeg',
+    foto: '/imagens/equipe-julia.jpeg',
     funcao: 'Artista, graduanda em Engenharia Biomédica (Inatel).',
     github: 'Julia825-art',
     githubUrl: 'https://github.com/julia825-art',
@@ -105,7 +105,6 @@ export default function SobreNos() {
 
               <RetroWindow
                   title="ceci.exe"
-                  icon="💜"
                   accent="branco"
                   className={styles.personagemFrame}
                   bodyClassName={styles.personagemCard}
@@ -123,7 +122,6 @@ export default function SobreNos() {
 
               <RetroWindow
                   title="mosquinha.exe"
-                  icon="🪰"
                   accent="branco"
                   className={styles.personagemFrame}
                   bodyClassName={styles.personagemCard}

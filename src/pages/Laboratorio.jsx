@@ -275,7 +275,7 @@ function LaboratorioConteudo({ userId, user }) {
     // Laboratório pra ela aparecer na hora do primeiro acerto, em vez de
     // o recadinho ficar vazio até terminar o download.
     useEffect(() => {
-        new Image().src = '/ceci-acerto.png';
+        new Image().src = '/imagens/ceci-acerto.png';
     }, []);
 
     const trocarModo = useCallback((novoModo) => {
@@ -380,7 +380,6 @@ function LaboratorioConteudo({ userId, user }) {
                         </p>
                         {statusModoAtual?.info?.tituloAula && (
                             <div className={styles.lockedAulaCard}>
-                                <span>📖</span>
                                 <span>Aula necessária: {statusModoAtual.info.tituloAula}</span>
                             </div>
                         )}

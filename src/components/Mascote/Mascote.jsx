@@ -1,7 +1,7 @@
 // Mascote.jsx
 // Único lugar do projeto que sabe QUAL arte da Ceci usar e COMO ela é
 // enquadrada. Antes, cada tela (Login, MiniModulo, BoasVindas, GameMoment)
-// tinha seu próprio <img src="/mascote-ceci.png"> + um "remendo" de
+// tinha seu próprio <img src="/imagens/mascote-ceci.png"> + um "remendo" de
 // tamanho/recorte (width: 125%, translateX negativo, overflow: hidden) que
 // compensava o enquadramento da arte antiga. Quando a arte mudou, cada
 // remendo passou a cortar a Ceci de um jeito diferente. Agora:
@@ -25,10 +25,10 @@
 import styles from './Mascote.module.css';
 
 const MASCOTE_SRC = {
-    padrao: '/mascote-ceci.png',
-    duvida: '/ceci-duvida.png',
-    acerto: '/ceci-acerto.png',
-    sorrindo: '/ceci-sorrindo.png',
+    padrao: '/imagens/mascote-ceci.png',
+    duvida: '/imagens/ceci-duvida.png',
+    acerto: '/imagens/ceci-acerto.png',
+    sorrindo: '/imagens/ceci-sorrindo.png',
 };
 
 export function Mascote({ variante = 'padrao', alt = '', className = '' }) {

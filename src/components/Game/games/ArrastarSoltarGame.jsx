@@ -65,7 +65,7 @@ export function ArrastarSoltarGame({ reportResult, item, zonas, fundo = null }) 
           style={
             fundo
                 ? {
-                  backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url(${typeof fundo === 'string' ? fundo : '/fundo.png'})`,
+                  backgroundImage: `linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url(${typeof fundo === 'string' ? fundo : '/imagens/fundo.png'})`,
                 }
                 : undefined
           }

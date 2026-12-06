@@ -83,7 +83,7 @@
 
 .welcomeCard {
   background-color: transparent;
-  background-image: url('/arrows-pattern.svg'), var(--gradient-hero);
+  background-image: url('/imagens/arrows-pattern.svg'), var(--gradient-hero);
   background-repeat: repeat, no-repeat;
   background-size: 160px 160px, cover;
   padding: 2rem;

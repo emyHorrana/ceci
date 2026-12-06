@@ -69,7 +69,7 @@ export default function Login() {
               </div>
 
               <h2 className={authStyles.illustrationTitle}>
-                Olá! Eu sou a Ceci. 💜
+                Olá! Eu sou a Ceci.
               </h2>
               <p className={styles.illustrationSubtitle}>
                 Aprender tecnologia pode ser leve e divertido!
@@ -105,7 +105,6 @@ export default function Login() {
         <div className={authStyles.form}>
           {!onboarding?.concluido && (
             <div className={styles.onboardingBanner} role="note">
-              <span className={styles.onboardingBannerIcon}>💡</span>
               <div className={styles.onboardingBannerContent}>
                 <strong>Primeira vez por aqui?</strong>
                 <span>

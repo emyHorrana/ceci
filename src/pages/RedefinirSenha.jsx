@@ -115,10 +115,10 @@ export default function RedefinirSenha() {
     };
 
     const titulos = {
-        verificando: 'Só um instante... 💜',
-        pronto: 'Vamos criar uma nova senha! 🔐',
+        verificando: 'Só um instante...',
+        pronto: 'Vamos criar uma nova senha!',
         invalido: 'Esse link não está mais valendo',
-        concluido: 'Senha atualizada! 🎉',
+        concluido: 'Senha atualizada!',
     };
     const subtitulos = {
         verificando: 'Estamos conferindo o seu link com segurança.',
@@ -165,7 +165,7 @@ export default function RedefinirSenha() {
                     {estado === 'invalido' && (
                         <div className={styles.successBox} role="alert">
                             <h2 className={styles.successTitle}>
-                                <span>⚠️</span> Link inválido ou expirado
+                                Link inválido ou expirado
                             </h2>
                             <p className={styles.successText}>
                                 Por segurança, cada link de recuperação funciona uma vez só e por pouco tempo.
@@ -224,7 +224,7 @@ export default function RedefinirSenha() {
                     {estado === 'concluido' && (
                         <div className={styles.successBox} role="status">
                             <h2 className={styles.successTitle}>
-                                <span>✅</span> Senha alterada!
+                                Senha alterada!
                             </h2>
                             <p className={styles.successText}>
                                 Por segurança, você foi desconectado de todos os aparelhos. Entre de novo com a nova senha.

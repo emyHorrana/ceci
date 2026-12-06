@@ -177,7 +177,7 @@ export default function Dashboard() {
                   verdade pra oferecer). */}
               <p className={styles.welcomeMessage}>
                 {curriculoConcluido
-                    ? (recomendacao.mensagem || 'Você concluiu todo o currículo disponível até agora! 🎉')
+                    ? (recomendacao.mensagem || 'Você concluiu todo o currículo disponível até agora!')
                     : mensagemDirecionamento}
               </p>
               <div className={styles.welcomeActions}>

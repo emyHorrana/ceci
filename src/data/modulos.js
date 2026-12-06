@@ -34,7 +34,7 @@ export const MODULOS = [
           {
             titulo: 'Bem-vindo(a) ao mouse',
             conteudo: `<p>Aqui vamos falar sobre um instrumento simples, mas muito importante para quem está começando a usar o computador: o <strong>mouse</strong>.</p> <p>Talvez você já tenha usado um mouse antes, ainda que rapidamente, ou talvez esta seja a primeira vez que vai se aproximar dele com atenção. De qualquer forma, não se preocupe: cada movimento novo, no início, exige um pouco de prática - assim como aprender a usar um controle remoto novo ou uma máquina de lavar diferente da que você já conhecia. Com o tempo, o gesto se torna natural.</p> <p>Vamos passo a passo. Sinta-se à vontade para repetir cada parte quantas vezes precisar.</p>`,
-            dica: 'Vamos com calma - não existe pressa nesse aprendizado. 💛',
+            dica: 'Vamos com calma - não existe pressa nesse aprendizado.',
           },
           {
             titulo: 'O que é o mouse',

@@ -70,7 +70,7 @@ export function MeusDados() {
     };
 
     return (
-        <RetroWindow title="meus-dados.exe" icon="🔒" accent="yellow" className={styles.secao}>
+        <RetroWindow title="meus-dados.exe" accent="yellow" className={styles.secao}>
             <div className={styles.corpo}>
                 <p className={styles.texto}>
                     Os seus dados são seus. Aqui você pode baixar uma cópia de tudo o que o CECI guarda sobre
@@ -80,7 +80,7 @@ export function MeusDados() {
 
                 <div className={styles.acoes}>
                     <ButtonOutline onClick={handleBaixar} disabled={baixando}>
-                        {baixando ? 'Preparando...' : '⬇ Baixar meus dados'}
+                        {baixando ? 'Preparando...' : 'Baixar meus dados'}
                     </ButtonOutline>
                 </div>
 
@@ -127,7 +127,7 @@ export function MeusDados() {
                         />
 
                         {erroExclusao && (
-                            <p className={styles.erro} role="alert">⚠️ {erroExclusao}</p>
+                            <p className={styles.erro} role="alert">{erroExclusao}</p>
                         )}
 
                         <div className={styles.acoes}>

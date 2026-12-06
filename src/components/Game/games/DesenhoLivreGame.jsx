@@ -301,7 +301,7 @@ export function DesenhoLivreGame({ reportResult, figura = 'circulo', tamanho = 2
 
             <div className={styles.controles}>
                 <div className={styles.grupoPaleta}>
-                    <span className={styles.legendaControle}>🎨 Cor</span>
+                    <span className={styles.legendaControle}>Cor</span>
                     <div className={styles.paleta} title="Escolha a cor da tinta">
                         {PALETA.map((p) => (
                             <button
@@ -323,7 +323,7 @@ export function DesenhoLivreGame({ reportResult, figura = 'circulo', tamanho = 2
                             aria-label="Borracha (apaga o que você pintou)"
                             title="Borracha - apaga o que você pintou"
                         >
-                            🧹
+                            Borracha
                         </button>
                     </div>
                 </div>
@@ -334,7 +334,7 @@ export function DesenhoLivreGame({ reportResult, figura = 'circulo', tamanho = 2
                         className={styles.legendaControle}
                         title={`Arraste para ajustar o tamanho do ${modoBorracha ? 'borracha' : 'pincel'}`}
                     >
-                        {modoBorracha ? '🧹' : '🖌️'} Tamanho: {raioPincel * 2}px
+                        {modoBorracha ? 'Borracha' : 'Pincel'} - tamanho: {raioPincel * 2}px
                     </label>
                     <input
                         id="tamanho-pincel"

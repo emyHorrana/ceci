@@ -31,7 +31,7 @@ export function LegalPage({ titulo, resumo, secoes, mostrarContato = true, linkR
                 <h1 className={styles.titulo}>{titulo}</h1>
                 <p className={styles.atualizado}>Atualizado em {ATUALIZADO_EM}</p>
 
-                <RetroWindow title="em-resumo.txt" icon="📝" accent="yellow" className={styles.resumo}>
+                <RetroWindow title="em-resumo.txt" accent="yellow" className={styles.resumo} bodyClassName={styles.resumoCorpo}>
                     <h2 className={styles.resumoTitulo}>Em resumo</h2>
                     <ul className={styles.resumoLista}>
                         {resumo.map((item) => (

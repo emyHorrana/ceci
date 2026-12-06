@@ -84,10 +84,10 @@ const DIFICULDADES_POR_NIVEL = {
 const NIVEL_PADRAO = 'Básico';
 
 const DICAS_PADRAO = [
-  'Você está indo muito bem! Continue assim! 💪',
-  'Cada passo no seu tempo. A prática traz segurança! 💛',
-  'Aprender algo novo é um exercício diário. Parabéns pela dedicação! ⭐',
-  'Se precisar, volte e releia com calma quantas vezes quiser! 🌻',
+  'Você está indo muito bem! Continue assim!',
+  'Cada passo no seu tempo. A prática traz segurança!',
+  'Aprender algo novo é um exercício diário. Parabéns pela dedicação!',
+  'Se precisar, volte e releia com calma quantas vezes quiser!',
 ];
 
 export default function MiniModulo() {
@@ -416,7 +416,6 @@ export default function MiniModulo() {
   if (!resultado) {
     return (
         <div className={styles.notFound}>
-          <span className={styles.notFoundEmoji}>🔍</span>
           <h2>Mini-módulo não encontrado</h2>
           <ButtonOutline onClick={() => navigate('/dashboard')}>
             Voltar ao início
@@ -428,7 +427,6 @@ export default function MiniModulo() {
   if (etapas.length === 0) {
     return (
         <div className={styles.notFound}>
-          <span className={styles.notFoundEmoji}>🚧</span>
           <h2>Mini-módulo sem conteúdo ainda</h2>
           <p>Esse mini-módulo ainda não tem nenhuma etapa cadastrada.</p>
           <ButtonOutline onClick={() => navigate('/dashboard')}>
@@ -465,7 +463,7 @@ export default function MiniModulo() {
             "ver tudo" manualmente quebrava a dinâmica de teste do
             algoritmo adaptativo. */}
           <div className={styles.nivelInfo} title={admin ? 'Conta ADM - trilha completa, sem gravar progresso' : `Nível atual: ${nivel}`}>
-            {admin ? '🛠️ Modo ADM' : `Nível: ${nivel}`}
+            {admin ? 'Modo ADM' : `Nível: ${nivel}`}
           </div>
         </header>
 
@@ -501,7 +499,7 @@ export default function MiniModulo() {
             ) : (
                 <RetroWindow
                     title={etapa.titulo}
-                    icon="📖"
+                   
                     accent="branco"
                     className={styles.contentFrame}
                     bodyClassName={styles.card}
@@ -550,7 +548,7 @@ export default function MiniModulo() {
                         <div className={styles.aiTriggerContainer}>
                           {carregandoIA && (
                               <div className={styles.aiLoadingBox}>
-                                <span className={styles.aiLoadingSpinner}>✨</span>
+                                <span className={styles.aiLoadingSpinner} aria-hidden="true" />
                                 <span>A Ceci está preparando uma explicação com exemplos do seu dia a dia...</span>
                               </div>
                           )}
@@ -565,7 +563,6 @@ export default function MiniModulo() {
                               className={styles.aiTriggerBtn}
                               onClick={() => handlePedirExplicacaoIA(false)}
                           >
-                            <span className={styles.aiTriggerIcon}>✨</span>
                             <div className={styles.aiTriggerText}>
                               <strong>Ceci, me explica de outro jeito?</strong>
                               <small>Clique para ver uma analogia simples e prática do dia a dia</small>
@@ -578,7 +575,7 @@ export default function MiniModulo() {
                                   className={styles.aiLinkVerNovamente}
                                   onClick={() => setMostrarExplicacaoIA((prev) => ({ ...prev, [indiceSeguro]: true }))}
                               >
-                                Ver a explicação que a Ceci preparou antes ✨
+                                Ver a explicação que a Ceci preparou antes
                               </button>
                           )}
                         </div>

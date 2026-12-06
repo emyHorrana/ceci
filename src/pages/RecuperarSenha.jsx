@@ -68,7 +68,7 @@ export default function RecuperarSenha() {
             </div>
 
             <h2 className={authStyles.illustrationTitle}>
-              {enviado ? 'Tudo certo por aqui! 🎉' : 'Esqueceu a senha? Sem problemas! 💜'}
+              {enviado ? 'Tudo certo por aqui!' : 'Esqueceu a senha? Sem problemas!'}
             </h2>
             <p className={styles.illustrationSubtitle}>
               {enviado
@@ -101,13 +101,13 @@ export default function RecuperarSenha() {
           {enviado ? (
             <div className={styles.successBox} role="status">
               <h3 className={styles.successTitle}>
-                <span>✉️</span> E-mail enviado!
+                E-mail enviado!
               </h3>
               <p className={styles.successText}>
                 Enviamos as instruções para <span className={styles.successEmail}>{email.trim()}</span>.
               </p>
               <p className={styles.successHint}>
-                💡 <strong>Dica da Ceci:</strong> Se o e-mail não chegar em alguns minutinhos, verifique sua pasta de <em>Spam</em> ou <em>Lixo Eletrônico</em>.
+                <strong>Dica da Ceci:</strong> Se o e-mail não chegar em alguns minutinhos, verifique sua pasta de <em>Spam</em> ou <em>Lixo Eletrônico</em>.
               </p>
 
               <ButtonPrimary

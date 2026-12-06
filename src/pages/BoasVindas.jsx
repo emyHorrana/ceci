@@ -583,7 +583,7 @@ export default function BoasVindas() {
             {fase === 'intro' && (
                 <RetroWindow
                     title="leia-me.txt"
-                    icon="📄"
+                   
                     accent="yellow"
                     className={styles.frame}
                     bodyClassName={`${styles.card} ${styles.introCard}`}
@@ -637,7 +637,7 @@ export default function BoasVindas() {
             )}
 
             {fase === 'pergunta-mouse' && (
-                <RetroWindow title="pergunta.exe" icon="❓" className={styles.frame} bodyClassName={styles.card}>
+                <RetroWindow title="pergunta.exe" className={styles.frame} bodyClassName={styles.card}>
                   <h1 className={styles.titulo}>Me conta uma coisa...</h1>
                   <PerguntaBinaria
                       pergunta="Você já usa o mouse no seu dia a dia?"
@@ -692,7 +692,7 @@ export default function BoasVindas() {
             )}
 
             {fase === 'pergunta-teclado' && (
-                <RetroWindow title="pergunta.exe" icon="❓" className={styles.frame} bodyClassName={styles.card}>
+                <RetroWindow title="pergunta.exe" className={styles.frame} bodyClassName={styles.card}>
                   <h1 className={styles.titulo}>Mais uma coisinha...</h1>
                   <PerguntaBinaria
                       pergunta={PERGUNTA_TECLADO.pergunta}
@@ -767,7 +767,7 @@ export default function BoasVindas() {
             )}
 
             {fase === 'pergunta-internet' && (
-                <RetroWindow title="pergunta.exe" icon="❓" className={styles.frame} bodyClassName={styles.card}>
+                <RetroWindow title="pergunta.exe" className={styles.frame} bodyClassName={styles.card}>
                   <h1 className={styles.titulo}>Mais uma coisinha...</h1>
                   <PerguntaBinaria
                       pergunta={PERGUNTA_INTERNET.pergunta}
@@ -794,7 +794,7 @@ export default function BoasVindas() {
             )}
 
             {fase === 'mini-aula-seguranca' && (
-                <RetroWindow title="seguranca.txt" icon="🔒" className={styles.frame} bodyClassName={styles.card}>
+                <RetroWindow title="seguranca.txt" className={styles.frame} bodyClassName={styles.card}>
                   <h1 className={styles.titulo}>Antes de criar sua conta</h1>
                   <p className={styles.texto}>
                     Se você não tiver um e-mail próprio, pode usar o de alguém
@@ -824,7 +824,7 @@ export default function BoasVindas() {
             )}
 
             {fase === 'concluido' && (
-                <RetroWindow title="sucesso.exe" icon="🎉" accent="pink" className={styles.frame} bodyClassName={styles.card}>
+                <RetroWindow title="sucesso.exe" accent="pink" className={styles.frame} bodyClassName={styles.card}>
                   <h1 className={styles.titulo}>
                     Prazer, {onboarding?.nome?.meta?.valor || 'por aqui'}!
                   </h1>
@@ -852,7 +852,7 @@ export default function BoasVindas() {
               topo do arquivo. */}
           {mostrarLateral && (
               <aside className={styles.ceciliaCol}>
-                <RetroWindow title="ceci.exe" icon="👋" accent="purple" className={styles.dicaFrame} bodyClassName={styles.dicaCard}>
+                <RetroWindow title="ceci.exe" accent="purple" className={styles.dicaFrame} bodyClassName={styles.dicaCard}>
                   <div className={styles.dicaMascote}>
                     <Mascote alt="Mascote Ceci" />
                   </div>
@@ -865,7 +865,7 @@ export default function BoasVindas() {
                   <MouseSvg maxWidth="90px" />
                 </RetroWindow>
 
-                <RetroWindow title="dica.exe" icon="💡" accent="yellow" className={styles.dicaFrame} bodyClassName={styles.dicaCard}>
+                <RetroWindow title="dica.exe" accent="yellow" className={styles.dicaFrame} bodyClassName={styles.dicaCard}>
                   <p className={styles.dicaTexto}>
                     Reparou na barrinha <strong>"Tamanho do texto"</strong>,
                     lá no topo da tela, com as letrinhas <strong>A A A</strong>?

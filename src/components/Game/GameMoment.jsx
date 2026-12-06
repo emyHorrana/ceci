@@ -316,7 +316,6 @@ export function GameMoment({
   return (
       <RetroWindow
           title={title}
-          icon="🎮"
           accent="branco"
           data-status={status}
           className={styles.frame}

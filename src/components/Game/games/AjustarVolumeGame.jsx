@@ -133,7 +133,7 @@ export function AjustarVolumeGame({ reportResult, alvo, min = 0, max = 10 }) {
     <div className={styles.wrapper}>
       {tocando && (
         <p className={styles.avisoSomReal}>
-          🔈 Este som está tocando de verdade nas suas caixas de som ou fone agora.
+          Este som está tocando de verdade nas suas caixas de som ou fone agora.
         </p>
       )}
 

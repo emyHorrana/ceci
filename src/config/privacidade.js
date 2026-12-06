@@ -15,7 +15,7 @@ export const NOME_PROJETO = 'CECI';
 export const RESPONSAVEL = 'a equipe do projeto CECI (estudantes do Inatel, desenvolvido para a Fetin e para o programa Cas@Viva)';
 
 // Texto curto usado nos avisos discretos (cadastro e boas-vindas).
-export const AVISO_CURTO = 'Para criar sua conta guardamos seu nome, e-mail e seu progresso nas lições, só para o CECI funcionar. Não usamos câmera, microfone nem localização, e não vendemos nada.';
+export const AVISO_CURTO = 'Guardamos seu nome, e-mail e progresso só para o CECI funcionar. Sem câmera, microfone ou localização.';
 
 // ---------------------------------------------------------------------
 // POLÍTICA DE PRIVACIDADE

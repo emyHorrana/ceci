@@ -165,7 +165,7 @@ export default function Perfil() {
 
         <div className={appStyles.pageContent}>
           {/* CARD PRINCIPAL - avatar + dados */}
-          <RetroWindow title="perfil.exe" icon="🙂" accent="yellow" className={styles.heroCard}>
+          <RetroWindow title="perfil.exe" accent="yellow" className={styles.heroCard}>
             <div className={styles.heroBanner} aria-hidden="true" />
 
             <div className={styles.heroBody}>
@@ -251,7 +251,7 @@ export default function Perfil() {
           </div>
 
           {/* DOMÍNIO POR UNIDADE (resultado do algoritmo adaptativo) */}
-          <RetroWindow title="dominio.exe" icon="📈" accent="yellow" className={styles.dominioSecao}>
+          <RetroWindow title="dominio.exe" accent="yellow" className={styles.dominioSecao} bodyClassName={styles.dominioBody}>
             {carregandoDominio ? (
                 <p className={styles.estadoVazio}>Carregando...</p>
             ) : unidadesComDominio.length === 0 ? (
@@ -285,7 +285,7 @@ export default function Perfil() {
 
           {/* ÚLTIMAS CONQUISTAS */}
           {totalConquistas > 0 && (
-              <RetroWindow title="conquistas.exe" icon="🏅" accent="yellow" className={styles.conquistasSecao}>
+              <RetroWindow title="conquistas.exe" icon="🏅" accent="yellow" className={styles.conquistasSecao} bodyClassName={styles.conquistasBody}>
                 <div className={styles.conquistasHeader}>
                   <ButtonOutline size="small" onClick={() => navigate('/conquistas')}>
                     Ver todas

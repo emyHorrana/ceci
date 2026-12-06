@@ -62,7 +62,7 @@ export function TextInput({
         {/* Mensagem de erro com ID para aria-describedby */}
         {error && (
             <span id={`error-${id}`} className={styles.errorMessage} role="alert">
-          <span aria-hidden="true">⚠️ </span>{error}
+          {error}
         </span>
         )}
         {/* Dica informativa exibida apenas quando não há erro */}

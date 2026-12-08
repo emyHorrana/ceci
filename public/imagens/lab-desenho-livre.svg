@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Estrela e coração para contornar e colorir com o mouse, e um pincel">
+<rect width="640" height="360" fill="#6F5AA8"/>
+<circle cx="45" cy="350" r="165" fill="#7C68B5"/><circle cx="640" cy="0" r="175" fill="#63509A"/><circle cx="575" cy="335" r="70" fill="#7C68B5"/>
+<g fill="#FFE680"><circle cx="62" cy="48" r="5"/><circle cx="95" cy="205" r="4"/><circle cx="580" cy="195" r="4"/><circle cx="515" cy="110" r="4"/></g>
+<g fill="#FFE680"><circle cx="118" cy="322" r="5"/><circle cx="235" cy="340" r="4"/><circle cx="495" cy="315" r="5"/><circle cx="545" cy="290" r="4"/><circle cx="90" cy="275" r="4"/></g>
+<g transform="translate(320 180) scale(0.96) translate(-200 -194)" stroke="#2B2149" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(115 140) scale(1.2)"><polygon points="0,-60 14.1,-19.4 57.1,-18.5 22.8,7.4 35.3,48.5 0,24 -35.3,48.5 -22.8,7.4 -57.1,-18.5 -14.1,-19.4" fill="#FFD42A" stroke-width="4.2"/></g>
+<g transform="translate(115 140) scale(1.5)"><polygon points="0,-60 14.1,-19.4 57.1,-18.5 22.8,7.4 35.3,48.5 0,24 -35.3,48.5 -22.8,7.4 -57.1,-18.5 -14.1,-19.4" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-dasharray="3 10"/></g>
+<g transform="translate(290 165) scale(1.45)"><path d="M0 30C-60 -10 -40 -50 0 -20C40 -50 60 -10 0 30Z" fill="#F2786B" stroke-width="3.5"/></g>
+<g transform="translate(290 165) scale(1.75)"><path d="M0 30C-60 -10 -40 -50 0 -20C40 -50 60 -10 0 30Z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-dasharray="2 8"/></g>
+<path d="M85 305C130 270 165 345 210 310" fill="none" stroke="#5ED6C1" stroke-width="9"/>
+<g transform="translate(250 295) rotate(-55)"><rect x="-9" y="0" width="18" height="84" rx="9" fill="#2B2149"/><rect x="-11" y="-26" width="22" height="28" fill="#FFFFFF"/><path d="M-11 -26Q0 -62 11 -26Z" fill="#5ED6C1"/></g>
+</g></svg>

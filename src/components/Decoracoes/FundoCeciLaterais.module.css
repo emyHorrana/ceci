@@ -1,0 +1,47 @@
+/* FundoCeciLaterais.module.css */
+
+.decoracoes {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ladoEsquerdo,
+.ladoDireito {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: max(0px, calc(50% - var(--decor-center-half, 470px)));
+  display: flex;
+  flex-direction: column;
+}
+
+.ladoEsquerdo {
+  left: 0;
+}
+
+.ladoDireito {
+  right: 0;
+}
+
+.banda {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  flex-shrink: 0;
+}
+
+.decoracaoImg {
+  position: absolute;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+@media (max-width: 1040px) {
+  .decoracoes {
+    display: none;
+  }
+}

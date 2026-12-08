@@ -1,8 +1,11 @@
 // MenuTextosDigitacao.jsx
-// Escolha do texto do Treino de digitação: categorias + cartões de texto
-// (com a melhor marca de cada um) + opção de aceitar letras sem acento.
+// Escolha do texto do Treino de digitação, em duas etapas:
+//   1) categoria (receitas, e-mails, cartas...)
+//   2) texto da categoria (com a melhor marca de cada um)
+// + opção de aceitar letras sem acento.
 
 import { CATEGORIAS_TREINO, NIVEIS_TEXTO, getTextosDaCategoria } from '../../data/textosTreino';
+import { SelecaoCartoes } from './SelecaoCartoes';
 import styles from './MenuTextosDigitacao.module.css';
 
 export function MenuTextosDigitacao({
@@ -13,50 +16,47 @@ export function MenuTextosDigitacao({
   semAcento,
   onSemAcento,
 }) {
-  const categoria = CATEGORIAS_TREINO.find((c) => c.id === categoriaId) || CATEGORIAS_TREINO[0];
-  const textos = getTextosDaCategoria(categoria.id);
+  const categoria = CATEGORIAS_TREINO.find((c) => c.id === categoriaId);
+
+  const opcaoAcento = (
+    <label className={styles.opcao}>
+      <input type="checkbox" checked={semAcento} onChange={(e) => onSemAcento(e.target.checked)} />
+      Aceitar letra sem acento (digitar &quot;a&quot; no lugar de &quot;á&quot;)
+    </label>
+  );
+
+  if (!categoria) {
+    return (
+      <SelecaoCartoes
+        titulo="Que tipo de texto você quer digitar?"
+        itens={CATEGORIAS_TREINO.map((c) => ({
+          id: c.id,
+          titulo: c.titulo,
+          texto: c.descricao,
+          rodape: `${getTextosDaCategoria(c.id).length} textos`,
+        }))}
+        onEscolher={onCategoria}
+      >
+        {opcaoAcento}
+      </SelecaoCartoes>
+    );
+  }
 
   return (
-    <div className={styles.menu}>
-      <div className={styles.categorias} role="group" aria-label="Tipo de texto">
-        {CATEGORIAS_TREINO.map((c) => (
-          <button
-            key={c.id}
-            type="button"
-            className={`${styles.categoria} ${c.id === categoria.id ? styles.categoriaAtiva : ''}`}
-            aria-pressed={c.id === categoria.id}
-            onClick={() => onCategoria(c.id)}
-          >
-            {c.titulo}
-          </button>
-        ))}
-      </div>
-
-      <p className={styles.descricao}>{categoria.descricao}</p>
-
-      <ul className={styles.lista}>
-        {textos.map((t) => {
-          const melhor = melhores[t.id];
-          return (
-            <li key={t.id}>
-              <button type="button" className={styles.cartao} onClick={() => onEscolher(t.id)}>
-                <span className={styles.titulo}>{t.titulo}</span>
-                <span className={styles.meta}>
-                  <span className={`${styles.nivel} ${styles[`nivel_${t.nivel}`]}`}>{NIVEIS_TEXTO[t.nivel]}</span>
-                  <span>
-                    {melhor ? `Melhor: ${melhor.ppm} ppm, ${melhor.precisao}%` : 'Ainda não feito'}
-                  </span>
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-
-      <label className={styles.opcao}>
-        <input type="checkbox" checked={semAcento} onChange={(e) => onSemAcento(e.target.checked)} />
-        Aceitar letra sem acento (digitar &quot;a&quot; no lugar de &quot;á&quot;)
-      </label>
-    </div>
+    <SelecaoCartoes
+      titulo={categoria.titulo}
+      itens={getTextosDaCategoria(categoria.id).map((t) => {
+        const melhor = melhores[t.id];
+        return {
+          id: t.id,
+          titulo: t.titulo,
+          texto: NIVEIS_TEXTO[t.nivel],
+          rodape: melhor ? `Melhor: ${melhor.ppm} ppm, ${melhor.precisao}%` : 'Ainda não feito',
+        };
+      })}
+      onEscolher={onEscolher}
+    >
+      {opcaoAcento}
+    </SelecaoCartoes>
   );
 }

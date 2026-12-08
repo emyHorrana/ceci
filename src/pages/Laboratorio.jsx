@@ -64,6 +64,8 @@ import { PressionarTeclaGame } from '../components/Game/games/PressionarTeclaGam
 import { CapturaPuffGame } from '../components/Game/games/CapturaPuffGame';
 import { DigitacaoTextoGame } from '../components/Game/games/DigitacaoTextoGame';
 import { MenuTextosDigitacao } from '../components/Laboratorio/MenuTextosDigitacao';
+import { HubLaboratorio } from '../components/Laboratorio/HubLaboratorio';
+import { SelecaoCartoes } from '../components/Laboratorio/SelecaoCartoes';
 import { DesenhoLivreGame } from '../components/Game/games/DesenhoLivreGame';
 import { TeclaCaractereGame } from '../components/Game/games/TeclaCaractereGame';
 import { NIVEIS_TECLA_CERTA, getNivelTeclaCerta, sortearAlvoCaractere } from '../data/teclaCertaNiveis';
@@ -78,7 +80,7 @@ import {
 import { sortearFigura } from '../utils/figurasCanvas';
 import { useSomClique } from '../hooks/useSomClique';
 import { useSomTecla } from '../hooks/useSomTecla';
-import { obterStatusModosLaboratorio, MODOS_LABORATORIO } from '../services/laboratorioService';
+import { obterStatusModosLaboratorio } from '../services/laboratorioService';
 import { getPerfisAluno } from '../services/algorithmService';
 import styles from './Laboratorio.module.css';
 
@@ -196,7 +198,7 @@ export default function Laboratorio() {
 
     if (initializing) {
         return (
-            <AppLayout hideFooter>
+            <AppLayout>
                 <PageHeader>
                     <div>
                         <h1 className={styles.title}>Laboratório</h1>
@@ -211,24 +213,17 @@ export default function Laboratorio() {
     return <LaboratorioConteudo userId={user?.id} user={user} />;
 }
 
+// Tela do Laboratório: sem ?modo= mostra os quadros dos jogos (hub); com
+// ?modo=<id> abre aquele jogo (que começa pela escolha de nível/texto,
+// quando existir). Os avisos de desbloqueio apontam para ?modo=<id>.
 function LaboratorioConteudo({ userId, user }) {
-    // Som de clique (esquerdo + direito) e bloqueio do menu de opções do
-    // navegador - ver useSomClique.js e o mesmo uso em GameMoment.jsx
-    // (lições). Espalhado na arena inteira (não só no gameHost) porque
-    // a instrução também mora dentro desse quadrado e é fácil o clique
-    // direito cair fora do alvo em movimento enquanto a pessoa mira.
-    const somHandlers = useSomClique();
-
-    // Som de tecla (espaço/especial/normal) - ver useSomTecla.js e o
-    // mesmo uso em GameMoment.jsx. Fica ligado o tempo todo que o
-    // Laboratório estiver montado (não só no modo 'teclado'), mas como
-    // só dispara em keydown, na prática só toca quando a pessoa está
-    // de fato no modo de treino de teclado.
-    useSomTecla();
-
     const [searchParams, setSearchParams] = useSearchParams();
     const navigate = useNavigate();
     const modoParam = searchParams.get('modo');
+    const modo = modoParam && MODOS[modoParam] ? modoParam : null;
+    // Som de clique em todas as partes do Laboratório (quadros, escolha
+    // de nível/texto e jogos) - ver useSomClique.js.
+    const somHandlers = useSomClique();
 
     const [statusModos, setStatusModos] = useState(() =>
         obterStatusModosLaboratorio({ userId, user })
@@ -275,15 +270,49 @@ function LaboratorioConteudo({ userId, user }) {
         return () => { ativo = false; };
     }, [userId, user]);
 
-    const [modoInterno, setModoInterno] = useState(() => {
-        if (modoParam && MODOS[modoParam]) return modoParam;
-        return 'mouse';
-    });
-    const modo = modoParam && MODOS[modoParam] ? modoParam : modoInterno;
+    const abrirJogo = useCallback((id) => setSearchParams({ modo: id }), [setSearchParams]);
+    const voltarAoHub = useCallback(() => setSearchParams({}, { replace: true }), [setSearchParams]);
+
+    if (!modo) {
+        return (
+            <AppLayout>
+                <PageHeader>
+                    <div>
+                        <h1 className={styles.title}>Laboratório</h1>
+                        <p className={styles.subtitle}>Escolha um jogo para treinar. Sem pressa, sem fim.</p>
+                    </div>
+                </PageHeader>
+                <div className={appStyles.pageContent} {...somHandlers}>
+                    <HubLaboratorio
+                        statusModos={statusModos}
+                        onJogar={abrirJogo}
+                        onIrParaAula={(rota) => navigate(rota)}
+                    />
+                </div>
+            </AppLayout>
+        );
+    }
+
+    return (
+        <LaboratorioJogo
+            key={modo}
+            userId={userId}
+            modo={modo}
+            statusModos={statusModos}
+            somHandlers={somHandlers}
+            onVoltar={voltarAoHub}
+        />
+    );
+}
+
+function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
+    // Som de tecla - ver useSomTecla.js (só dispara em keydown).
+    useSomTecla();
+    const navigate = useNavigate();
 
     const [rodada, setRodada] = useState(0);
     const [acertosSessao, setAcertosSessao] = useState(0);
-    const [nivelTeclado, setNivelTeclado] = useState('especiais');
+    const [nivelTeclado, setNivelTeclado] = useState(null);
     const nivelInfo = getNivelTeclaCerta(nivelTeclado);
     const [alvoCaractere, setAlvoCaractere] = useState(null);
     const [pontosLab, setPontosLab] = useState(() => lerPontosLaboratorio(userId));
@@ -293,7 +322,7 @@ function LaboratorioConteudo({ userId, user }) {
     // Seguro ler direto aqui agora - userId já chega definitivo (ver
     // comentário no componente Laboratorio, acima).
     // O recorde do "Tecla certa" é separado por nível
-    const modoRecorde = modo === 'teclado' ? `teclado-${nivelTeclado}` : modo;
+    const modoRecorde = modo === 'teclado' ? `teclado-${nivelTeclado || 'especiais'}` : modo;
     const [recorde, setRecorde] = useState(() => lerRecorde(userId, modoRecorde));
     // true durante a pausa depois de um acerto (ver PAUSA_APOS_ACERTO_MS).
     const [acertou, setAcertou] = useState(false);
@@ -313,22 +342,6 @@ function LaboratorioConteudo({ userId, user }) {
         new Image().src = '/imagens/ceci-acerto.png';
     }, []);
 
-    const trocarModo = useCallback((novoModo) => {
-        // Cancela a pausa de um acerto anterior - senão o timer dela
-        // avançaria a rodada do modo NOVO.
-        clearTimeout(timerRodadaRef.current);
-        aguardandoRef.current = false;
-        setAcertou(false);
-        setModoInterno(novoModo);
-        setRodada(0);
-        setAcertosSessao(0);
-        setRecorde(lerRecorde(userId, novoModo === 'teclado' ? `teclado-${nivelTeclado}` : novoModo));
-        if (novoModo === 'teclado') setTeclaAtual(sortearDaLista(TECLAS_TREINO, null));
-        if (novoModo === 'mouse') setTipoCliqueAtual(sortearDaLista(TIPOS_CLIQUE, null));
-        if (novoModo === 'desenho') setFiguraAtual(sortearFigura(null));
-        setSearchParams({ modo: novoModo }, { replace: true });
-    }, [userId, setSearchParams, nivelTeclado]);
-
     const trocarNivelTeclado = useCallback((novoNivel) => {
         clearTimeout(timerRodadaRef.current);
         aguardandoRef.current = false;
@@ -336,6 +349,7 @@ function LaboratorioConteudo({ userId, user }) {
         setNivelTeclado(novoNivel);
         setRodada(0);
         setAcertosSessao(0);
+        if (!novoNivel) return;
         setRecorde(lerRecorde(userId, `teclado-${novoNivel}`));
         const nivel = getNivelTeclaCerta(novoNivel);
         if (nivel.modo === 'tecla') setTeclaAtual(sortearDaLista(TECLAS_TREINO, null));
@@ -381,7 +395,7 @@ function LaboratorioConteudo({ userId, user }) {
     const [tamanhoDesenho] = useState(() =>
         Math.round(Math.min(280, Math.max(160, window.innerHeight * 0.24))));
     // --- Treino de digitação: menu de textos e resultado
-    const [categoriaTexto, setCategoriaTexto] = useState('primeiros-passos');
+    const [categoriaTexto, setCategoriaTexto] = useState(null);
     const [textoId, setTextoId] = useState(null);
     const [tentativaTexto, setTentativaTexto] = useState(0);
     const [semAcento, setSemAcento] = useState(() => lerPreferenciasDigitacao(userId).semAcento);
@@ -397,6 +411,11 @@ function LaboratorioConteudo({ userId, user }) {
     const voltarAoMenu = () => {
         setAcertou(false);
         setTextoId(null);
+    };
+    const voltarAsCategorias = () => {
+        setAcertou(false);
+        setTextoId(null);
+        setCategoriaTexto(null);
     };
     const alternarSemAcento = (valor) => {
         setSemAcento(valor);
@@ -426,37 +445,37 @@ function LaboratorioConteudo({ userId, user }) {
     // resetado), sem precisar de nenhuma prop de reset nos jogos em si.
     const gameKey = `${modo}-${rodada}`;
 
+    const selecionando =
+        (modo === 'teclado' && !nivelTeclado) || (modo === 'dedos' && !textoAtual);
+    const emJogo = estaDesbloqueado && !selecionando;
+    const textoTroca =
+        modo === 'teclado' && nivelTeclado ? 'Trocar nível'
+            : modo === 'dedos' && !textoAtual && categoriaTexto ? 'Outras categorias'
+                : null;
+    const aoTrocar = () => {
+        if (modo === 'teclado') trocarNivelTeclado(null);
+        else voltarAsCategorias();
+    };
+
     return (
-        <AppLayout hideFooter>
+        <AppLayout hideFooter={emJogo}>
             <PageHeader>
                 <div>
-                    <h1 className={styles.title}>Laboratório</h1>
-                    <p className={styles.subtitle}>Treino livre de mouse e teclado - sem pressa, sem fim.</p>
+                    <h1 className={styles.title}>{modoInfo.label}</h1>
+                    <p className={styles.subtitle}>Laboratório: treino livre, sem pressa e sem fim.</p>
                 </div>
             </PageHeader>
 
-            <div className={appStyles.pageContent}>
-                <div className={styles.tabs}>
-                    {Object.entries(MODOS).map(([chave, info]) => {
-                        const modoStatus = statusModos[chave];
-                        const desbloqueado = modoStatus?.desbloqueado ?? true;
-                        return (
-                            <button
-                                key={chave}
-                                type="button"
-                                className={`${styles.tab} ${modo === chave ? styles.tabActive : ''} ${!desbloqueado ? styles.tabLocked : ''}`}
-                                onClick={() => trocarModo(chave)}
-                                title={!desbloqueado ? `Bloqueado - Requer: ${modoStatus?.info?.tituloAula || 'concluir a aula'}` : info.label}
-                            >
-                                {info.label}
-                                {!desbloqueado && (
-                                    <span className={styles.tabLockIcon} aria-label="Bloqueado" title="Treino bloqueado">
-                                        🔒
-                                    </span>
-                                )}
-                            </button>
-                        );
-                    })}
+            <div className={appStyles.pageContent} {...somHandlers}>
+                <div className={styles.barraTopo}>
+                    <ButtonOutline size="small" onClick={onVoltar}>
+                        Voltar ao seletor de jogos
+                    </ButtonOutline>
+                    {textoTroca && (
+                        <ButtonOutline size="small" onClick={aoTrocar}>
+                            {textoTroca}
+                        </ButtonOutline>
+                    )}
                 </div>
 
                 {!estaDesbloqueado ? (
@@ -503,42 +522,17 @@ function LaboratorioConteudo({ userId, user }) {
                             </div>
                         </div>
 
-                        {modo === 'teclado' && (
-                            <div className={styles.niveis} role="group" aria-label="Nível do treino Tecla certa">
-                                {NIVEIS_TECLA_CERTA.map((n) => (
-                                    <button
-                                        key={n.id}
-                                        type="button"
-                                        className={`${styles.nivel} ${nivelTeclado === n.id ? styles.nivelAtivo : ''}`}
-                                        aria-pressed={nivelTeclado === n.id}
-                                        onClick={() => trocarNivelTeclado(n.id)}
-                                    >
-                                        {n.titulo}
-                                    </button>
-                                ))}
-                            </div>
-                        )}
-
                         <div
                             ref={arenaRef}
                             className={styles.arena}
                             data-status={acertou ? 'sucesso' : 'jogando'}
-                            {...somHandlers}
                         >
-                            {!(modo === 'dedos' && textoAtual) && (
-                            <div className={styles.comoJogar}>
+                            {!selecionando && !(modo === 'dedos' && textoAtual) && (
                                 <p className={styles.instrucao}>
                                     {modo === 'mouse' ? modoInfo.instrucaoPara(tipoCliqueAtual)
                                         : modo === 'teclado' && nivelInfo.modo === 'caractere' ? 'Digite o caractere mostrado.'
                                         : modoInfo.instrucaoPara()}
                                 </p>
-                                <p className={styles.descricao}>
-                                    <strong>Como jogar:</strong>{' '}
-                                    {modo === 'teclado'
-                                        ? `${nivelInfo.descricao} Cada acerto vale ${nivelInfo.pontos} pontos.`
-                                        : modoInfo.descricao}
-                                </p>
-                            </div>
                             )}
 
                             <div className={styles.jogoELinha}>
@@ -556,11 +550,25 @@ function LaboratorioConteudo({ userId, user }) {
                                     <CapturaPuffGame key={gameKey} reportResult={handleResultado} limiteRef={arenaRef} />
                                 )}
 
-                                {modo === 'teclado' && nivelInfo.modo === 'tecla' && (
+                                {modo === 'teclado' && nivelTeclado && nivelInfo.modo === 'tecla' && (
                                     <PressionarTeclaGame key={gameKey} reportResult={handleResultado} tecla={teclaAtual} />
                                 )}
 
-                                {modo === 'teclado' && nivelInfo.modo === 'caractere' && alvoAtual && (
+                                {modo === 'teclado' && !nivelTeclado && (
+                                    <SelecaoCartoes
+                                        titulo="Escolha um nível"
+                                        descricao="Comece pelo primeiro e vá subindo no seu ritmo."
+                                        itens={NIVEIS_TECLA_CERTA.map((n) => ({
+                                            id: n.id,
+                                            titulo: n.titulo,
+                                            texto: n.descricao,
+                                            rodape: `${n.pontos} pontos por acerto`,
+                                        }))}
+                                        onEscolher={trocarNivelTeclado}
+                                    />
+                                )}
+
+                                {modo === 'teclado' && nivelTeclado && nivelInfo.modo === 'caractere' && alvoAtual && (
                                     <TeclaCaractereGame
                                         key={`${gameKey}-${nivelTeclado}`}
                                         reportResult={handleResultado}
@@ -602,6 +610,7 @@ function LaboratorioConteudo({ userId, user }) {
                                 até acertar, comemorando durante a pausa do acerto.
                                 Fica sempre no card (não só no acerto) pra o card não
                                 crescer/encolher a cada rodada. */}
+                            {!selecionando && (
                             <div className={styles.ceciFeedback}>
                                 <div className={styles.ceciAvatar} aria-hidden>
                                     <Mascote variante={acertou ? 'acerto' : 'duvida'} />
@@ -610,6 +619,7 @@ function LaboratorioConteudo({ userId, user }) {
                                     {acertou ? FALA_ACERTO : FALA_ESPERANDO}
                                 </p>
                             </div>
+                            )}
                             </div>
                         </div>
                     </>

@@ -291,3 +291,10 @@
     flex-wrap: wrap;
     justify-content: center;
 }
+/* Barra com "Todos os jogos" / "Trocar nível" acima do jogo */
+.barraTopo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: var(--fit-xs);
+}

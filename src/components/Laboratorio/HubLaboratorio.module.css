@@ -1,0 +1,160 @@
+/* Quadros dos jogos: mesmo visual dos cards de módulo (Cards.module.css):
+   moldura, sombra, cabeçalho colorido, título em fonte de destaque e
+   botão amarelo arredondado. */
+.grade {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--fit-sm);
+}
+
+/* 5 numa linha em telas largas; quebra centralizado (3+2, 2+2+1...) */
+.item {
+  display: flex;
+  flex: 1 1 10.5rem;
+  max-width: 17rem;
+}
+
+.quadro {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  border: var(--border-frame);
+  box-shadow: var(--shadow-frame);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.quadro:hover:not(.bloqueado) {
+  box-shadow: var(--shadow-frame-hover);
+  transform: translateY(-3px);
+}
+
+/* Capa do jogo: proporção 16:9 igual às artes SVG (640x360) */
+.capa {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #6F5AA8;
+  cursor: pointer;
+}
+
+.bloqueado .capa {
+  cursor: default;
+  filter: grayscale(0.7);
+  opacity: 0.7;
+}
+
+.capaImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.capaVazia {
+  position: absolute;
+  inset: 0;
+  background: var(--color-yellow-dark);
+}
+
+.etiqueta {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0.75rem 1rem 0.25rem;
+  flex: 1;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: var(--font-display);
+  color: var(--color-text-primary);
+}
+
+.resumo {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.comoJogar {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.acao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0.5rem 1rem 1rem;
+}
+
+.aviso {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+/* Botão "Jogar": igual ao "Continuar" dos módulos */
+.jogar {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: var(--radius-pill);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+  color: white;
+  background: var(--gradient-btn-primary);
+  box-shadow: var(--shadow-yellow);
+  transition: all var(--transition-base);
+}
+
+.jogar:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(var(--color-yellow-deep-rgb), 0.35);
+}
+
+.irAula {
+  width: 100%;
+  padding: 9px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-yellow-deep);
+  background: var(--color-yellow-bg);
+  color: var(--color-text-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+@media (max-height: 720px) {
+  .corpo { padding-top: 0.5rem; gap: 2px; }
+  .acao { padding-bottom: 0.75rem; }
+}

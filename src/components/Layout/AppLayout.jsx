@@ -29,11 +29,11 @@ export function PageHeader({ children }) {
 }
 
 const NAV_ITEMS = [
-  { icon: '⌂', label: 'Início',      path: '/dashboard' },
-  { icon: '◫', label: 'Módulos',     path: '/modulos' },
+  { icon: '🏠︎', label: 'Início',      path: '/dashboard' },
+  { icon: '⚯', label: 'Módulos',     path: '/modulos' },
   { icon: '★', label: 'Conquistas',  path: '/conquistas' },
-  { icon: '◈', label: 'Laboratório', path: '/laboratorio' },
-  { icon: '◎', label: 'Meu perfil',  path: '/perfil' },
+  { icon: '⌨', label: 'Laboratório', path: '/laboratorio' },
+  { icon: '✏', label: 'Meu perfil',  path: '/perfil' },
 ];
 
 // hideFooter: só pra páginas imersivas (jogos/interações) que usam esta

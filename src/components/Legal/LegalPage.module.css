@@ -1,147 +1,176 @@
 /* LegalPage.module.css
    Foco em leitura confortável (público adulto/idoso): texto grande,
-   bom contraste (usa text-primary/secondary, nunca text-muted) e
-   coluna estreita. */
-
-.page {
-    min-height: var(--page-min-height);
-    display: flex;
-    flex-direction: column;
-    background: var(--gradient-hero);
-    font-family: var(--font-body);
-}
-
-.header {
-    padding: 1.25rem 2rem;
-}
-
-.voltar {
-    background: none;
-    border: none;
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 600;
-    color: var(--color-text-secondary);
-    cursor: pointer;
-    padding: 8px 12px;
-    border-radius: var(--radius-sm);
-    transition: background var(--transition-fast), color var(--transition-fast);
-}
-
-.voltar:hover {
-    background: var(--color-yellow-pale);
-    color: var(--color-text-accent);
-}
+   bom contraste em cards brancos (mesmo padrão da página Sobre nós) e
+   coluna central bem enquadrada entre as ilustrações laterais. */
 
 .main {
-    flex: 1;
-    width: 100%;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 0 1.25rem 3rem;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 1.5rem 2.5rem 3.5rem;
 }
 
 .titulo {
-    font-family: var(--font-display);
-    font-size: clamp(1.75rem, 4vw, 2.25rem);
-    color: var(--color-text-primary);
-    margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  color: var(--color-text-primary);
+  text-align: center;
+  margin: 0 0 0.4rem;
 }
 
 .atualizado {
-    margin: 0 0 1.5rem;
-    font-size: 0.9rem;
-    color: var(--color-text-secondary);
+  margin: 0 0 2rem;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  text-align: center;
 }
 
 .resumo {
-    margin-bottom: 1.75rem;
+  margin-bottom: 1.75rem;
 }
 
 .resumoCorpo {
-    padding: 1.25rem 1.5rem;
+  background: var(--color-white);
+  padding: 1.5rem 2rem;
 }
 
 .resumoTitulo {
-    margin: 0 0 0.5rem;
-    font-size: 1.15rem;
-    color: var(--color-text-primary);
+  font-family: var(--font-display);
+  margin: 0 0 0.65rem;
+  font-size: 1.2rem;
+  color: var(--color-text-primary);
 }
 
 .resumoLista {
-    margin: 0;
-    padding-left: 1.25rem;
-    font-size: 1.05rem;
-    line-height: 1.6;
-    color: var(--color-text-primary);
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--color-text-primary);
 }
 
 .resumoLista li + li {
-    margin-top: 0.4rem;
+  margin-top: 0.45rem;
 }
 
-.indice {
-    margin-bottom: 2rem;
-    font-size: 1rem;
+.cardBloco {
+  margin-bottom: 1.5rem;
+  scroll-margin-top: calc(var(--a11y-bar-height) + 1rem);
+}
+
+.indiceCorpo {
+  background: var(--color-white);
+  padding: 1.4rem 2rem;
 }
 
 .indiceTitulo {
-    margin: 0 0 0.4rem;
-    font-weight: 700;
-    color: var(--color-text-primary);
+  font-family: var(--font-display);
+  margin: 0 0 0.65rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
 }
 
-.indice ul {
-    margin: 0;
-    padding-left: 1.25rem;
-    line-height: 1.9;
+.indiceLista {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem 1.75rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
-.indice a,
+.indiceLista a,
 .link {
-    color: var(--color-text-primary);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+  color: var(--color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 600;
 }
 
-.indice a:hover,
+.indiceLista a:hover,
 .link:hover {
-    color: var(--color-text-accent);
+  color: var(--color-text-accent);
 }
 
-.secao {
-    margin-bottom: 2rem;
-    scroll-margin-top: 1rem;
+.secaoCorpo {
+  background: var(--color-white);
+  padding: 1.75rem 2rem;
 }
 
 .secaoTitulo {
-    font-family: var(--font-display);
-    font-size: 1.3rem;
-    color: var(--color-text-primary);
-    margin: 0 0 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--color-text-primary);
+  margin: 0 0 0.75rem;
 }
 
 .texto,
 .lista {
-    font-size: 1.05rem;
-    line-height: 1.7;
-    color: var(--color-text-primary);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
 }
 
 .texto {
-    margin: 0 0 0.75rem;
+  margin: 0 0 0.75rem;
+}
+
+.texto:last-child,
+.lista:last-child {
+  margin-bottom: 0;
 }
 
 .lista {
-    margin: 0 0 0.75rem;
-    padding-left: 1.25rem;
+  margin: 0 0 0.75rem;
+  padding-left: 1.25rem;
 }
 
 .lista li + li {
-    margin-top: 0.5rem;
+  margin-top: 0.5rem;
 }
 
-.relacionado {
-    margin-top: 2rem;
-    font-size: 1.05rem;
+.relacionadoWrap {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.relacionadoLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border: var(--border-frame);
+  border-radius: var(--radius-pill);
+  box-shadow: 4px 4px 0 rgba(43, 33, 64, 0.14);
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: background var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.relacionadoLink:hover {
+  background: var(--color-yellow-pale);
+  color: var(--color-text-primary);
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 rgba(43, 33, 64, 0.18);
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 1rem 1.25rem 2.5rem;
+  }
+
+  .resumoCorpo,
+  .indiceCorpo,
+  .secaoCorpo {
+    padding: 1.35rem 1.25rem;
+  }
+
+  .indiceLista {
+    grid-template-columns: 1fr;
+  }
 }

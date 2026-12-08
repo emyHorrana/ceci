@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Alvo com uma flecha no centro">
+<rect width="640" height="360" fill="#6F5AA8"/>
+<circle cx="45" cy="350" r="165" fill="#7C68B5"/><circle cx="640" cy="0" r="175" fill="#63509A"/><circle cx="575" cy="335" r="70" fill="#7C68B5"/>
+<g fill="#FFE680"><circle cx="62" cy="48" r="5"/><circle cx="110" cy="200" r="4"/><circle cx="580" cy="195" r="4"/><circle cx="515" cy="115" r="4"/></g>
+<g transform="translate(320 180) scale(0.96) translate(-205.5 -210.5)" stroke="#2B2149" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="190" cy="212" r="140" fill="#FFFFFF" stroke="#2B2149"/><circle cx="190" cy="212" r="112" fill="#E8739F" stroke="none"/><circle cx="190" cy="212" r="84" fill="#FFFFFF" stroke="none"/><circle cx="190" cy="212" r="56" fill="#E8739F" stroke="none"/><circle cx="190" cy="212" r="28" fill="#FFD42A" stroke="#2B2149"/><g transform="translate(190 212) rotate(-38)">
+<path d="M0 0H175" stroke-width="10" fill="none"/>
+<path d="M132 0L154 -28H196L174 0Z" fill="#FFD42A"/><path d="M132 0L154 28H196L174 0Z" fill="#FFD42A"/>
+<path d="M130 0H182" stroke-width="8" fill="none"/>
+<path d="M-4 0L18 -10V10Z" fill="#2B2149"/></g>
+</g></svg>

@@ -41,11 +41,12 @@ export function RetroWindow({
                                 controls = true,
                                 bodyClassName = '',
                                 className = '',
+                                as: Tag = 'div',
                                 children,
                                 ...props
                             }) {
     return (
-        <div
+        <Tag
             className={`${styles.window} ${title ? styles[`accent-${accent}`] : ''} ${className}`.trim()}
             {...props}
         >
@@ -67,6 +68,6 @@ export function RetroWindow({
             )}
 
             <div className={bodyClassName}>{children}</div>
-        </div>
+        </Tag>
     );
 }

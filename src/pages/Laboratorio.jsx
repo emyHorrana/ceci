@@ -62,12 +62,19 @@ import appStyles from '../components/Layout/AppLayout.module.css';
 import { AlvoMovelGame } from '../components/Game/games/AlvoMovelGame';
 import { PressionarTeclaGame } from '../components/Game/games/PressionarTeclaGame';
 import { CapturaPuffGame } from '../components/Game/games/CapturaPuffGame';
-import { TreinoDedosGame } from '../components/Game/games/TreinoDedosGame';
+import { DigitacaoTextoGame } from '../components/Game/games/DigitacaoTextoGame';
+import { MenuTextosDigitacao } from '../components/Laboratorio/MenuTextosDigitacao';
 import { DesenhoLivreGame } from '../components/Game/games/DesenhoLivreGame';
 import { TeclaCaractereGame } from '../components/Game/games/TeclaCaractereGame';
 import { NIVEIS_TECLA_CERTA, getNivelTeclaCerta, sortearAlvoCaractere } from '../data/teclaCertaNiveis';
 import { lerPontosLaboratorio, somarPontosLaboratorio } from '../services/pontosLaboratorioService';
-import { FASES_TREINO_DEDOS } from '../data/treinoDedosFases';
+import { TEXTOS_TREINO, getTextoPorId, getProximoTexto } from '../data/textosTreino';
+import {
+    lerMelhoresDigitacao,
+    salvarResultadoDigitacao,
+    lerPreferenciasDigitacao,
+    salvarPreferenciasDigitacao,
+} from '../services/digitacaoService';
 import { sortearFigura } from '../utils/figurasCanvas';
 import { useSomClique } from '../hooks/useSomClique';
 import { useSomTecla } from '../hooks/useSomTecla';
@@ -110,9 +117,9 @@ const MODOS = {
         metricaRecorde: 'Seu recorde',
     },
     dedos: {
-        label: 'Treino de dedos',
-        instrucaoPara: () => 'Digite o texto abaixo. A dica mostra qual dedo usar em cada tecla.',
-        descricao: 'Digite o texto letra por letra, usando o dedo indicado na dica. Terminar o texto vale 30 pontos.',
+        label: 'Treino de digitação',
+        instrucaoPara: () => 'Escolha um texto e copie-o no teclado, do jeito que está escrito.',
+        descricao: 'Receitas, e-mails, cartas e avisos de segurança. Digite letra por letra, com maiúsculas, acentos e Enter para pular de linha. Cada texto vale 30 pontos (+10 se acertar quase tudo).',
         metricaSessao: 'Textos concluídos',
         metricaRecorde: 'Melhor palavras/min',
     },
@@ -373,11 +380,46 @@ function LaboratorioConteudo({ userId, user }) {
     // Lado do canvas do desenho: cabe na altura da janela (sem rolagem)
     const [tamanhoDesenho] = useState(() =>
         Math.round(Math.min(280, Math.max(160, window.innerHeight * 0.24))));
+    // --- Treino de digitação: menu de textos e resultado
+    const [categoriaTexto, setCategoriaTexto] = useState('primeiros-passos');
+    const [textoId, setTextoId] = useState(null);
+    const [tentativaTexto, setTentativaTexto] = useState(0);
+    const [semAcento, setSemAcento] = useState(() => lerPreferenciasDigitacao(userId).semAcento);
+    const [melhoresTextos, setMelhoresTextos] = useState(() =>
+        lerMelhoresDigitacao(userId, TEXTOS_TREINO.map((t) => t.id)));
+    const textoAtual = textoId ? getTextoPorId(textoId) : null;
+
+    const escolherTexto = (id) => {
+        setAcertou(false);
+        setTentativaTexto(0);
+        setTextoId(id);
+    };
+    const voltarAoMenu = () => {
+        setAcertou(false);
+        setTextoId(null);
+    };
+    const alternarSemAcento = (valor) => {
+        setSemAcento(valor);
+        salvarPreferenciasDigitacao(userId, { semAcento: valor });
+    };
+    const handleTextoConcluido = (res) => {
+        if (!textoId) return;
+        const registro = salvarResultadoDigitacao(userId, textoId, res);
+        setMelhoresTextos((m) => ({ ...m, [textoId]: registro }));
+        setAcertosSessao((n) => n + 1);
+        if (res.ppm > recorde) {
+            setRecorde(res.ppm);
+            salvarRecorde(userId, 'dedos', res.ppm);
+        }
+        const pontos = 30 + (res.precisao >= 95 ? 10 : 0);
+        setPontosLab(somarPontosLaboratorio(userId, pontos));
+        setAcertou(true);
+    };
+
     const modoInfo = MODOS[modo];
     const alvoAtual = alvoCaractere || (nivelInfo.modo === 'caractere' ? sortearAlvoInicial(nivelInfo) : null);
     const statusModoAtual = statusModos[modo];
     const estaDesbloqueado = statusModoAtual?.desbloqueado ?? true;
-    const textoTreinoDedos = FASES_TREINO_DEDOS[rodada % FASES_TREINO_DEDOS.length].texto;
 
     // key troca a cada rodada -> força o React a remontar o jogo do zero
     // (posição nova do alvo / tecla nova / figura nova / estado interno
@@ -483,6 +525,7 @@ function LaboratorioConteudo({ userId, user }) {
                             data-status={acertou ? 'sucesso' : 'jogando'}
                             {...somHandlers}
                         >
+                            {!(modo === 'dedos' && textoAtual) && (
                             <div className={styles.comoJogar}>
                                 <p className={styles.instrucao}>
                                     {modo === 'mouse' ? modoInfo.instrucaoPara(tipoCliqueAtual)
@@ -496,6 +539,7 @@ function LaboratorioConteudo({ userId, user }) {
                                         : modoInfo.descricao}
                                 </p>
                             </div>
+                            )}
 
                             <div className={styles.jogoELinha}>
                             <div className={styles.gameHost}>
@@ -525,8 +569,28 @@ function LaboratorioConteudo({ userId, user }) {
                                     />
                                 )}
 
-                                {modo === 'dedos' && (
-                                    <TreinoDedosGame key={gameKey} reportResult={handleResultado} texto={textoTreinoDedos} />
+                                {modo === 'dedos' && !textoAtual && (
+                                    <MenuTextosDigitacao
+                                        categoriaId={categoriaTexto}
+                                        onCategoria={setCategoriaTexto}
+                                        melhores={melhoresTextos}
+                                        onEscolher={escolherTexto}
+                                        semAcento={semAcento}
+                                        onSemAcento={alternarSemAcento}
+                                    />
+                                )}
+
+                                {modo === 'dedos' && textoAtual && (
+                                    <DigitacaoTextoGame
+                                        key={`${textoAtual.id}-${tentativaTexto}`}
+                                        texto={textoAtual.texto}
+                                        titulo={textoAtual.titulo}
+                                        aceitarSemAcento={semAcento}
+                                        onConcluir={handleTextoConcluido}
+                                        onRepetir={() => { setAcertou(false); setTentativaTexto((n) => n + 1); }}
+                                        onProximo={() => escolherTexto(getProximoTexto(textoAtual.id).id)}
+                                        onVoltar={voltarAoMenu}
+                                    />
                                 )}
 
                                 {modo === 'desenho' && (

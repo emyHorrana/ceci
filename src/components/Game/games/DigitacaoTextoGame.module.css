@@ -1,0 +1,232 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--fit-sm);
+  width: 100%;
+  max-width: 44rem;
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.titulo {
+  font-weight: 800;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.barra {
+  flex: 1;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--color-border);
+  overflow: hidden;
+}
+
+.barraPreenchida {
+  height: 100%;
+  background: var(--color-yellow-deep);
+  transition: width 0.15s ease;
+}
+
+.erros {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.voltar {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  background: transparent;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: 3px 12px;
+  cursor: pointer;
+}
+
+.voltar:hover {
+  border-color: var(--color-yellow-deep);
+}
+
+/* Caixa do texto: altura de ~6 linhas; o texto acompanha a digitação
+   (ver efeito de scroll no componente) em vez de esticar a página. */
+.passagem {
+  position: relative;
+  width: 100%;
+  font-family: 'Courier New', monospace;
+  font-size: 1.25rem;
+  line-height: 1.8;
+  text-align: left;
+  white-space: pre-wrap;
+  word-break: break-word;
+  height: calc(1.25rem * 1.8 * 6 + 1.5rem);
+  overflow: hidden;
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 0.75rem 1.25rem;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.passagemErro {
+  border-color: var(--color-error);
+  background: var(--color-error-bg);
+}
+
+.digitado {
+  color: #166534;
+}
+
+.pendente {
+  color: var(--color-text-secondary);
+}
+
+.atual {
+  color: var(--color-text-primary);
+  background: var(--color-yellow-light);
+  border-radius: 4px;
+  outline: 2px solid var(--color-yellow-deep);
+}
+
+.quebra {
+  opacity: 0.85;
+  font-weight: 700;
+}
+
+.dica {
+  margin: 0;
+  width: 100%;
+  min-height: 2.6em;
+  padding: 6px 16px;
+  border-radius: var(--radius-lg);
+  background: var(--color-yellow-bg);
+  border: 1.5px solid var(--color-yellow-pale);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+  text-align: center;
+}
+
+.dicaLabel {
+  font-weight: 800;
+}
+
+.ajuda {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+/* Campo que recebe a digitação: invisível, mas focável (leitores de tela e
+   clique no texto continuam funcionando). */
+.campoOculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  resize: none;
+  border: 0;
+  padding: 0;
+  margin: -1px;
+}
+
+/* Resultado */
+.resultado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--fit-sm);
+  text-align: center;
+  width: 100%;
+}
+
+.resultadoTitulo {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  color: var(--color-text-primary);
+}
+
+.resultadoTexto {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+}
+
+.numeros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.numeros > div {
+  min-width: 7.5rem;
+  padding: 8px 14px;
+  border-radius: var(--radius-lg);
+  background: var(--color-yellow-bg);
+  border: 1.5px solid var(--color-yellow-pale);
+}
+
+.numeros dt {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.numeros dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.botao,
+.botaoPrimario {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  color: var(--color-text-primary);
+  border: 2px solid var(--color-yellow-deep);
+  background: var(--color-surface);
+}
+
+.botaoPrimario {
+  background: var(--gradient-btn-primary);
+}
+
+.botao:focus-visible,
+.botaoPrimario:focus-visible,
+.voltar:focus-visible {
+  outline: 3px solid var(--color-text-primary);
+  outline-offset: 2px;
+}
+
+/* Telas baixas: 4 linhas visíveis (o texto acompanha a digitação) */
+@media (max-height: 720px) {
+  .passagem {
+    height: calc(1.25rem * 1.8 * 4 + 1.5rem);
+  }
+}

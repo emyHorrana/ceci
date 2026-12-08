@@ -23,7 +23,18 @@ const MAPA = {
     ' ': 'Polegares',
 };
 
+// Símbolos que se digitam com Shift: usam o dedo da tecla "de baixo".
+const SIMBOLO_PARA_TECLA = {
+    '!': '1', '@': '2', '#': '3', '$': '4', '%': '5',
+    '(': '9', ')': '0', '?': '/', ':': ';', '"': "'",
+};
+
+MAPA["'"] = 'Mindinho direito';
+MAPA['ç'] = 'Mindinho direito';
+MAPA['\n'] = 'Mindinho direito';
+
 export function rotuloDedo(caractere) {
     if (!caractere) return null;
-    return MAPA[caractere.toLowerCase()] || 'Indicador';
+    const c = caractere.toLowerCase();
+    return MAPA[c] || MAPA[SIMBOLO_PARA_TECLA[c]] || 'Indicador';
 }

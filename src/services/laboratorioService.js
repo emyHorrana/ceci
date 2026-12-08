@@ -61,7 +61,7 @@ export const MODOS_LABORATORIO = [
   },
   {
     id: 'dedos',
-    label: 'Treino de dedos',
+    label: 'Treino de digitação',
     emoji: '🖐️',
     categoria: 'teclado',
     moduloRequisito: '2',       // Todo o módulo de teclado
@@ -69,7 +69,7 @@ export const MODOS_LABORATORIO = [
     unidadeRequisito: 'U2.7',   // Última unidade do teclado
     tituloAula: 'Tudo sobre Teclado',
     rotaAula: '/modulos',
-    descricaoDesbloqueio: 'Parabéns por dominar todo o teclado! O Treino de Dedos completo foi liberado no Laboratório.',
+    descricaoDesbloqueio: 'Parabéns por dominar todo o teclado! O Treino de digitação, com textos de verdade, foi liberado no Laboratório.',
   },
 ];
 

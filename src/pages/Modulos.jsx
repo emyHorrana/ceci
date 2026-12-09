@@ -126,11 +126,12 @@ export default function Modulos() {
                       onClick={() => irParaModulo(modulo)}
                       onContinueClick={() => irParaModulo(modulo)}
                       note={note}
+                      data-tour={index === 0 ? 'modulos-disponivel' : undefined}
                   />
               );
             })}
 
-            {MODULOS_EM_BREVE.map((modulo) => (
+            {MODULOS_EM_BREVE.map((modulo, index) => (
                 <ModuleCard
                     key={modulo.titulo}
                     title={modulo.titulo}
@@ -139,6 +140,7 @@ export default function Modulos() {
                     lessonCount={0}
                     status="locked"
                     headingLevel={2}
+                    data-tour={index === 0 ? 'modulos-bloqueado' : undefined}
                 />
             ))}
           </div>

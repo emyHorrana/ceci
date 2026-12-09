@@ -35,6 +35,7 @@ export function ModuleCard({
                              onContinueClick,
                              note,
                              headingLevel = 3,
+                             ...rest
                            }) {
   const Titulo = `h${headingLevel}`;
   // Classe de status para estilização condicional via CSS module
@@ -44,6 +45,7 @@ export function ModuleCard({
       <div
           className={`${styles.moduleCard} ${statusClass}`}
           onClick={onClick}
+          {...rest}
       >
 
         {/* HEADER: emoji do módulo, título e badge de bloqueio */}

@@ -7,7 +7,7 @@ import styles from './HubLaboratorio.module.css';
 
 export function HubLaboratorio({ statusModos, onJogar, onIrParaAula }) {
   return (
-    <ul className={styles.grade}>
+    <ul className={styles.grade} data-tour="lab-jogos">
       {JOGOS_LABORATORIO.map((jogo) => {
         const status = statusModos[jogo.id];
         const desbloqueado = status?.desbloqueado ?? true;

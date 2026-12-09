@@ -61,7 +61,7 @@ export default function Conquistas() {
             </p>
           </div>
 
-          <div className={styles.progressBadge}>
+          <div className={styles.progressBadge} data-tour="conquistas-total">
             {totalDesbloqueadas} de {conquistas.length} desbloqueadas
           </div>
         </PageHeader>
@@ -69,7 +69,7 @@ export default function Conquistas() {
         <div className={appStyles.pageContent}>
           <div className={styles.layout}>
             <div className={styles.grupos}>
-              {grupos.map((grupo) => (
+              {grupos.map((grupo, index) => (
                   <RetroWindow
                       key={grupo.tipo}
                       title={grupo.tipo}
@@ -77,6 +77,7 @@ export default function Conquistas() {
                       accent="yellow"
                       className={styles.grupo}
                       bodyClassName={styles.grupoBody}
+                      data-tour={index === 0 ? 'conquistas-grupo' : undefined}
                   >
                 <span className={styles.grupoChip}>
                   {grupo.conquistas.filter((c) => c.unlocked).length} / {grupo.conquistas.length}

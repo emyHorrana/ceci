@@ -182,7 +182,7 @@ export function GameTrilha({
         else navigate(`/mini-modulo/${no.id}`);
     };
 
-    const renderUnidade = (unidade, ehUltimaDoModulo) => {
+    const renderUnidade = (unidade, ehUltimaDoModulo, ehPrimeiraUnidadeVisivel) => {
         const ehRecomendada = unidade.id === recomendadaId;
 
         const prereqPendentes = (unidade.prerequisitos || []).filter(
@@ -287,10 +287,14 @@ export function GameTrilha({
                         else if (ICONE_POR_MODULO[unidade.moduloId]) icone = <IconeNo nome={ICONE_POR_MODULO[unidade.moduloId]} />;
                         else icone = no.numero;
 
+                        const ehAlvoTour =
+                            status === 'ativo' || (!recomendadaId && ehPrimeiraUnidadeVisivel && i === 0);
+
                         return (
                             <div
                                 key={chave}
                                 id={status === 'ativo' ? 'no-trilha-atual' : undefined}
+                                data-tour={ehAlvoTour ? 'inicio-trilha' : undefined}
                                 data-trilha-no
                                 className={`${styles.nodeWrapper} ${ehCheckpoint ? styles.nodeWrapperCheckpoint : ''}`.trim()}
                                 style={{
@@ -366,27 +370,30 @@ export function GameTrilha({
         );
     };
 
+    const gruposVisiveis = unidadesPorModulo
+        .map((grupo) => ({
+            grupo,
+            visiveis: grupo.unidades.filter(
+                (u) => modoAdmin || origemPorUnidade[u.id] !== 'onboarding'
+            ),
+        }))
+        .filter(({ visiveis }) => visiveis.length > 0);
+
     return (
         <div className={styles.trilhaContainer}>
-            {unidadesPorModulo.map((grupo, indiceModulo) => {
-                // Unidades só confirmadas no onboarding não ocupam nó (ver Modulos.jsx)
-                const visiveis = grupo.unidades.filter(
-                    (u) => modoAdmin || origemPorUnidade[u.id] !== 'onboarding'
-                );
-                if (visiveis.length === 0) return null;
-
-                return (
-                    <RetroWindow
-                        key={grupo.moduloId}
-                        title={grupo.moduloTitulo}
-                        icon={grupo.moduloEmoji}
-                        accent={ACENTOS_MODULO[indiceModulo % ACENTOS_MODULO.length]}
-                        bodyClassName={styles.unidadesContainer}
-                    >
-                        {visiveis.map((u, i) => renderUnidade(u, i === visiveis.length - 1))}
-                    </RetroWindow>
-                );
-            })}
+            {gruposVisiveis.map(({ grupo, visiveis }, indiceModulo) => (
+                <RetroWindow
+                    key={grupo.moduloId}
+                    title={grupo.moduloTitulo}
+                    icon={grupo.moduloEmoji}
+                    accent={ACENTOS_MODULO[indiceModulo % ACENTOS_MODULO.length]}
+                    bodyClassName={styles.unidadesContainer}
+                >
+                    {visiveis.map((u, i) =>
+                        renderUnidade(u, i === visiveis.length - 1, indiceModulo === 0 && i === 0)
+                    )}
+                </RetroWindow>
+            ))}
         </div>
     );
 }

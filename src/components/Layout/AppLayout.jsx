@@ -21,6 +21,7 @@
 import { useContext } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { UserContext } from '../../context/UserContext';
+import { TourContext } from '../../context/TourContext';
 import { Footer } from '../Footer/Footer';
 import styles from './AppLayout.module.css';
 
@@ -28,12 +29,14 @@ export function PageHeader({ children }) {
   return <header className={styles.topbar}>{children}</header>;
 }
 
+// tour: valor de data-tour, usado pelo tutorial guiado
+// (context/TourContext + components/Tour) para destacar cada aba.
 const NAV_ITEMS = [
-  { icon: '🏠︎', label: 'Início',      path: '/dashboard' },
-  { icon: '⚯', label: 'Módulos',     path: '/modulos' },
-  { icon: '★', label: 'Conquistas',  path: '/conquistas' },
-  { icon: '⌨', label: 'Laboratório', path: '/laboratorio' },
-  { icon: '✏', label: 'Meu perfil',  path: '/perfil' },
+  { icon: '🏠︎', label: 'Início',      path: '/dashboard',   tour: 'inicio' },
+  { icon: '⚯', label: 'Módulos',     path: '/modulos',     tour: 'modulos' },
+  { icon: '★', label: 'Conquistas',  path: '/conquistas',  tour: 'conquistas' },
+  { icon: '⌨', label: 'Laboratório', path: '/laboratorio', tour: 'laboratorio' },
+  { icon: '✏', label: 'Meu perfil',  path: '/perfil',      tour: 'perfil' },
 ];
 
 // hideFooter: só pra páginas imersivas (jogos/interações) que usam esta
@@ -42,6 +45,7 @@ const NAV_ITEMS = [
 // Conquistas, Perfil...) ele fica por padrão.
 export function AppLayout({ children, hideFooter = false }) {
   const { logout } = useContext(UserContext);
+  const { abrirTourCompleto } = useContext(TourContext) || {};
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -68,6 +72,7 @@ export function AppLayout({ children, hideFooter = false }) {
                     key={item.path}
                     type="button"
                     className={`${styles.navItem} ${location.pathname === item.path ? styles.active : ''}`}
+                    data-tour={item.tour}
                     aria-current={location.pathname === item.path ? 'page' : undefined}
                     onClick={() => navigate(item.path)}
                 >
@@ -77,9 +82,25 @@ export function AppLayout({ children, hideFooter = false }) {
             ))}
           </nav>
 
-          <button type="button" className={styles.sidebarLogout} onClick={handleLogout}>
-            Sair
-          </button>
+          <div className={styles.sidebarAcoes}>
+            <button
+                type="button"
+                className={styles.sidebarLogout}
+                data-tour="ver-tutorial"
+                onClick={abrirTourCompleto}
+            >
+              Ver tutorial
+            </button>
+
+            <button
+                type="button"
+                className={styles.sidebarLogout}
+                data-tour="sair"
+                onClick={handleLogout}
+            >
+              Sair
+            </button>
+          </div>
         </aside>
 
         {/* CONTEÚDO DA PÁGINA */}

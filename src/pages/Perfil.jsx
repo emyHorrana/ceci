@@ -165,7 +165,7 @@ export default function Perfil() {
 
         <div className={appStyles.pageContent}>
           {/* CARD PRINCIPAL - avatar + dados */}
-          <RetroWindow title="perfil.exe" accent="yellow" className={styles.heroCard}>
+          <RetroWindow title="perfil.exe" accent="yellow" className={styles.heroCard} data-tour="perfil-dados">
             <div className={styles.heroBanner} aria-hidden="true" />
 
             <div className={styles.heroBody}>
@@ -231,7 +231,7 @@ export default function Perfil() {
           </RetroWindow>
 
           {/* CARDS DE ESTATÍSTICA */}
-          <div className={styles.statsGrid}>
+          <div className={styles.statsGrid} data-tour="perfil-resumo">
             <div className={`${styles.statCard} ${styles.statStreak}`}>
               <span className={styles.statValue}>{streakCount}</span>
               <span className={styles.statLabel}>
@@ -251,7 +251,7 @@ export default function Perfil() {
           </div>
 
           {/* DOMÍNIO POR UNIDADE (resultado do algoritmo adaptativo) */}
-          <RetroWindow title="dominio.exe" accent="yellow" className={styles.dominioSecao} bodyClassName={styles.dominioBody}>
+          <RetroWindow title="dominio.exe" accent="yellow" className={styles.dominioSecao} bodyClassName={styles.dominioBody} data-tour="perfil-dominio">
             {carregandoDominio ? (
                 <p className={styles.estadoVazio}>Carregando...</p>
             ) : unidadesComDominio.length === 0 ? (

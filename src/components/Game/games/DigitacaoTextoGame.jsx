@@ -223,7 +223,7 @@ export function DigitacaoTextoGame({
 
   return (
     <div className={styles.wrapper} onClick={() => campoRef.current?.focus()}>
-      <div className={styles.topo}>
+      <div className={styles.topo} data-tour="lab-enunciado">
         {titulo && <span className={styles.titulo}>{titulo}</span>}
         <div className={styles.barra} role="progressbar" aria-label="Progresso do texto" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progresso}>
           <div className={styles.barraPreenchida} style={{ width: `${progresso}%` }} />

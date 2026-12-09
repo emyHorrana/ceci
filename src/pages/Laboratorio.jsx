@@ -507,7 +507,7 @@ function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
                     </div>
                 ) : (
                     <>
-                        <div className={styles.scoreRow}>
+                        <div className={styles.scoreRow} data-tour="lab-placar">
                             <div className={styles.scoreChip}>
                                 <span className={styles.scoreLabel}>{modoInfo.metricaSessao}</span>
                                 <span className={styles.scoreValue}>{acertosSessao}</span>
@@ -528,7 +528,7 @@ function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
                             data-status={acertou ? 'sucesso' : 'jogando'}
                         >
                             {!selecionando && !(modo === 'dedos' && textoAtual) && (
-                                <p className={styles.instrucao}>
+                                <p className={styles.instrucao} data-tour="lab-enunciado">
                                     {modo === 'mouse' ? modoInfo.instrucaoPara(tipoCliqueAtual)
                                         : modo === 'teclado' && nivelInfo.modo === 'caractere' ? 'Digite o caractere mostrado.'
                                         : modoInfo.instrucaoPara()}
@@ -536,7 +536,7 @@ function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
                             )}
 
                             <div className={styles.jogoELinha}>
-                            <div className={styles.gameHost}>
+                            <div className={styles.gameHost} data-tour={!selecionando ? 'lab-jogo' : 'lab-selecao'}>
                                 {modo === 'mouse' && (
                                     <AlvoMovelGame
                                         key={gameKey}
@@ -611,7 +611,7 @@ function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
                                 Fica sempre no card (não só no acerto) pra o card não
                                 crescer/encolher a cada rodada. */}
                             {!selecionando && (
-                            <div className={styles.ceciFeedback}>
+                            <div className={styles.ceciFeedback} data-tour="lab-ceci">
                                 <div className={styles.ceciAvatar} aria-hidden>
                                     <Mascote variante={acertou ? 'acerto' : 'duvida'} />
                                 </div>

@@ -25,7 +25,7 @@ export function Footer() {
 
     return (
         <>
-            <footer className={styles.footer}>
+            <footer className={styles.footer} data-tour="rodape">
                 <nav className={styles.links} aria-label="Sobre o projeto">
           <span className={styles.linkDesabilitado}>
             Depoimentos

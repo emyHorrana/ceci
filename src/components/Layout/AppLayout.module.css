@@ -102,6 +102,12 @@
   color: var(--color-text-primary);
 }
 
+.sidebarAcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 /* CONTEÚDO PRINCIPAL */
 
 .main {
@@ -182,6 +188,7 @@
   .sidebarNav {
     flex-direction: row;
     flex: 1;
+    min-width: 0;
     overflow-x: auto;
     gap: 4px;
     padding: 0 0.5rem;
@@ -196,8 +203,17 @@
 
   .navItemIcon { display: none; }
 
+  .sidebarAcoes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
   .sidebarLogout {
     flex-shrink: 0;
+    width: auto;
     padding: 8px 12px;
     font-size: 0.875rem;
   }

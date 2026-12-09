@@ -70,7 +70,7 @@ export function MeusDados() {
     };
 
     return (
-        <RetroWindow title="meus-dados.exe" accent="yellow" className={styles.secao}>
+        <RetroWindow title="meus-dados.exe" accent="yellow" className={styles.secao} data-tour="perfil-privacidade">
             <div className={styles.corpo}>
                 <p className={styles.texto}>
                     Os seus dados são seus. Aqui você pode baixar uma cópia de tudo o que o CECI guarda sobre

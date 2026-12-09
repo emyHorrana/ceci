@@ -24,6 +24,8 @@ import { UserProvider }     from './context/UserContext';
 import { ProgressProvider } from './context/ProgressContext';
 import { useContext } from 'react';
 import { TextSizeProvider } from './context/TextSizeContext';
+import { TourProvider } from './context/TourProvider';
+import { TourContext } from './context/TourContext';
 import { TextSizeControl }  from './components/Accessibility/TextSizeControl';
 import { AchievementNotification } from './components/Achievement/AchievementNotification';
 import { ProgressContext } from './context/ProgressContext';
@@ -34,7 +36,8 @@ import { ProgressContext } from './context/ProgressContext';
 
 function GlobalAchievementToast() {
   const { achievementNotification, dismissAchievementNotification } = useContext(ProgressContext);
-  if (!achievementNotification) return null;
+  const { tourAtivo } = useContext(TourContext) || {};
+  if (tourAtivo || !achievementNotification) return null;
   return (
       <AchievementNotification
           conquista={achievementNotification}
@@ -76,7 +79,13 @@ function tituloDaRota(pathname) {
 // menu da tela anterior. Não mexe no foco na primeira carga.
 function RouteAcessibilidade() {
   const { pathname } = useLocation();
+  const { tourAtivo } = useContext(TourContext) || {};
+  const tourAtivoRef = useRef(tourAtivo);
   const primeira = useRef(true);
+
+  useEffect(() => {
+    tourAtivoRef.current = tourAtivo;
+  }, [tourAtivo]);
 
   useEffect(() => {
     document.title = tituloDaRota(pathname);
@@ -84,7 +93,7 @@ function RouteAcessibilidade() {
     if (main) {
       main.id = 'conteudo';
       main.tabIndex = -1;
-      if (!primeira.current) main.focus({ preventScroll: true });
+      if (!primeira.current && !tourAtivoRef.current) main.focus({ preventScroll: true });
     }
     primeira.current = false;
   }, [pathname]);
@@ -112,15 +121,16 @@ function App() {
         <UserProvider>
           <ProgressProvider>
             <BrowserRouter>
-              {/* Fora das <Routes> de propósito - precisa aparecer em
-                QUALQUER tela (login, boas-vindas, dashboard, lição),
-                não só nas internas. Ver comentário em
-                TextSizeControl.jsx. */}
-              <RouteAcessibilidade />
-              <TextSizeControl />
-              <GlobalAchievementToast />
+              <TourProvider>
+                {/* Fora das <Routes> de propósito - precisa aparecer em
+                  QUALQUER tela (login, boas-vindas, dashboard, lição),
+                  não só nas internas. Ver comentário em
+                  TextSizeControl.jsx. */}
+                <RouteAcessibilidade />
+                <TextSizeControl />
+                <GlobalAchievementToast />
 
-              <Routes>
+                <Routes>
                 {/* Página inicial: decide entre boas-vindas (quem nunca
                   passou pelo onboarding), login (quem já passou mas
                   não tem sessão) ou dashboard (sessão ativa). Ver
@@ -181,7 +191,8 @@ function App() {
                   Unidade inteira. Ver data/unidades.js (campo
                   `checkpoint`) e pages/UnidadeCheckpoint.jsx. */}
                 <Route path="/unidade/:unidadeId/checkpoint" element={<UnidadeCheckpoint />} />
-              </Routes>
+                </Routes>
+              </TourProvider>
             </BrowserRouter>
           </ProgressProvider>
         </UserProvider>

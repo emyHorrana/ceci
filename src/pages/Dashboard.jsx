@@ -146,7 +146,7 @@ export default function Dashboard() {
             <span className={styles.greetingName}>{userName}</span>
           </div>
 
-          <div className={styles.topbarStats}>
+          <div className={styles.topbarStats} data-tour="inicio-placar">
             <div className={`${styles.statBadge} ${styles.streak}`}>
               {streakCount} {streakCount === 1 ? 'dia seguido' : 'dias seguidos'}
             </div>
@@ -167,7 +167,7 @@ export default function Dashboard() {
               de título: já tem título próprio (<h2>Olá...!</h2>) e
               reserva a barra "nome de programa" pra cards
               maiores/únicos, como cada módulo da trilha abaixo. */}
-          <FrameCard bodyClassName={styles.welcomeCard}>
+          <FrameCard bodyClassName={styles.welcomeCard} data-tour="inicio-boas-vindas">
             <img src="/imagens/ceci-acerto.png" alt="Ceci" className={styles.mascoteSlotSmall} />
             <div className={styles.welcomeText}>
               <h1>Olá, {userName}!</h1>
@@ -208,7 +208,7 @@ export default function Dashboard() {
           </FrameCard>
 
           {/* Meta diária - moldura simples, mesmo motivo do bloco acima */}
-          <FrameCard bodyClassName={styles.dailyGoalCard}>
+          <FrameCard bodyClassName={styles.dailyGoalCard} data-tour="inicio-meta">
             <div className={styles.sectionLabel}>
               <h2>Meta diária</h2>
               <span className={styles.progressChip}>

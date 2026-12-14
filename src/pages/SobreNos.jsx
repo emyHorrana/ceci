@@ -3,9 +3,10 @@
 import { PublicPageLayout } from '../components/Layout/PublicPageLayout';
 import { RetroWindow } from '../components/Window/RetroWindow';
 import { FrameCard } from '../components/Window/FrameCard.jsx';
-import cecilia from '../assets/ceci-personagem.png';
-import mosquinha from '../assets/mosquinha.png';
 import styles from './SobreNos.module.css';
+
+const cecilia = '/imagens/ceci-sorrindo.png';
+const mosquinha = '/imagens/mosquinha.png';
 
 const DESCRICAO_CECI = `Ceci foi uma das alunas do programa Inatel Cas@Viva e uma das grandes inspirações para o nosso projeto. Durante sua trajetória, enfrentou dificuldades com a retenção dos conteúdos e precisou lidar também com um histórico de faltas. Mesmo diante desses obstáculos, ela persistiu, superou suas dificuldades e conseguiu concluir o curso. Sua história nos mostrou que cada pessoa possui seu próprio ritmo e suas próprias necessidades para aprender, e foi justamente dessa experiência que nasceu a ideia de criar uma aplicação que tornasse o aprendizado de tecnologia mais acessível, acolhedor e adaptável.`;
 

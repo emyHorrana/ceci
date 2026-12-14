@@ -5,26 +5,29 @@
 // repetindo verticalmente até o fim da página.
 
 import { useEffect, useRef, useState } from 'react';
-import ceciAlmofada from '../../assets/ceci-almofada.png';
-import ceciCabecaBaixo from '../../assets/ceci-cabeca-baixo.png';
-import ceciDeitada from '../../assets/ceci-deitada.png';
-import ceciPaz from '../../assets/ceci-paz.png';
-import ceciTonta from '../../assets/ceci-tonta.png';
-import explorador from '../../assets/explorador.png';
-import lixeira from '../../assets/lixeira.png';
 import styles from './FundoCeciLaterais.module.css';
 
 // Imagens participantes das repetições laterais (todas no estilo de traço
 // marcado/retrô; `ceci-oi.png` foi removida por ter traço diferente).
 const IMAGENS_FUNDO = {
-  almofada: ceciAlmofada,
-  cabecaBaixo: ceciCabecaBaixo,
-  deitada: ceciDeitada,
-  paz: ceciPaz,
+  almofada: '/imagens/ceci-puff.png',
+  cabecaBaixo: '/imagens/ceci-capturada.png',
+  deitada: '/imagens/ceci-acerto.png',
+  paz: '/imagens/mascote-ceci.png',
   sorrindo: '/imagens/ceci-sorrindo.png',
-  tonta: ceciTonta,
-  explorador,
-  lixeira,
+  tonta: '/imagens/ceci-caindo.png',
+  explorador: '/imagens/explorador.png',
+  lixeira: '/imagens/lixeira.png',
+};
+
+// Algumas artes têm margens transparentes diferentes das que os valores de
+// `size`, `x` e `y` abaixo consideram. `escala` corrige a largura; `dx` e `dy`
+// corrigem a posição (frações de `size`). Se trocar uma dessas artes, reajuste.
+const AJUSTES = {
+  cabecaBaixo: { escala: 0.845, dx: -0.02, dy: 0.03 },
+  tonta: { escala: 0.815, dx: -0.058, dy: -0.078 },
+  almofada: { escala: 0.872, dx: 0.006, dy: 0.188 },
+  paz: { escala: 0.833, dx: -0.006, dy: -0.053 },
 };
 
 const BANDA_ALTURA = 900;
@@ -87,21 +90,25 @@ const BANDA_DIR_B = [
 function Banda({ itens }) {
   return (
     <div className={styles.banda}>
-      {itens.map((item, idx) => (
-        <img
-          key={idx}
-          src={IMAGENS_FUNDO[item.img]}
-          alt=""
-          className={styles.decoracaoImg}
-          style={{
-            left: `${item.x}%`,
-            top: `${item.y}px`,
-            width: `${item.size}px`,
-            opacity: item.opacity,
-            transform: `translate(-50%, -50%) rotate(${item.rotate}deg)`,
-          }}
-        />
-      ))}
+      {itens.map((item, idx) => {
+        const { escala = 1, dx = 0, dy = 0 } = AJUSTES[item.img] ?? {};
+
+        return (
+          <img
+            key={idx}
+            src={IMAGENS_FUNDO[item.img]}
+            alt=""
+            className={styles.decoracaoImg}
+            style={{
+              left: `${item.x}%`,
+              top: `${item.y}px`,
+              width: `${item.size * escala}px`,
+              opacity: item.opacity,
+              transform: `translate(-50%, -50%) rotate(${item.rotate}deg) translate(${item.size * dx}px, ${item.size * dy}px)`,
+            }}
+          />
+        );
+      })}
     </div>
   );
 }

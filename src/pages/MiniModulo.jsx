@@ -21,7 +21,6 @@ import { reformularExplicacao } from '../services/aiService';
 import { sanitizarHtmlIA } from '../utils/sanitize';
 import { marcarMiniModuloConcluidoLocal } from '../services/achievementService';
 import { registrarConclusaoTeoria } from '../services/laboratorioService';
-import mosquinha from '../assets/mosquinha.png';
 import { isAdmin } from '../utils/roles';
 import { ButtonPrimary } from '../components/Buttons/ButtonPrimary';
 import { ButtonOutline } from '../components/Buttons/ButtonOutline';
@@ -49,6 +48,8 @@ import { WebcamLuzGame } from '../components/Game/games/WebcamLuzGame';
 import { MonitorEGabineteGame } from '../components/Game/games/MonitorEGabineteGame';
 import { Mascote } from '../components/Mascote/Mascote';
 import styles from './MiniModulo.module.css';
+
+const mosquinha = '/imagens/mosquinha.png';
 
 // Registro das mecânicas disponíveis pro campo `jogo` de uma etapa em data/modulos.js
 const JOGOS = {

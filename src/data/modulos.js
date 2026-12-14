@@ -14,11 +14,12 @@
 // Artes da designer para os jogos de arraste/clique (substituem os emojis
 // nos pontos em que já temos ícone pronto). `iconeFundo` imita a tela do
 // Windows por trás dos jogos de "ícone de app" (duplo clique, arrastar).
-import iconeExplorador from '../assets/explorador.png';
-import iconeLixeira from '../assets/lixeira.png';
-import iconeGoogle from '../assets/google.png';
-import iconeFundo from '../assets/fundo.png';
 import { gerarTecladoSvg, gerarFileiraBaseDetalhadaSvg } from '../utils/keyboardSvg';
+
+const iconeExplorador = '/imagens/explorador.png';
+const iconeLixeira = '/imagens/lixeira.png';
+const iconeGoogle = '/imagens/google.png';
+const iconeFundo = '/imagens/fundo.png';
 
 export const MODULOS = [
   {

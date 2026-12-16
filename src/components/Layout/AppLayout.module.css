@@ -127,6 +127,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   padding: 1.5rem 2rem;
   background: var(--color-white);
   border-bottom: 1px solid var(--color-border);
@@ -140,6 +141,10 @@
      sobreposto ao conteúdo ao rolar. */
   top: 0;
   z-index: 10;
+}
+
+.topbar > :first-child {
+  margin-right: auto;
 }
 
 .pageContent {

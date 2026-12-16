@@ -91,7 +91,7 @@ export default function Modulos() {
 
   return (
       <AppLayout>
-        <PageHeader>
+        <PageHeader tutorial={{ pagina: 'modulos' }}>
           <div>
             <h1 className={styles.title}>Seus módulos</h1>
             <p className={styles.subtitle}>

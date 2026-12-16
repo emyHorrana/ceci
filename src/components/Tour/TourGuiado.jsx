@@ -263,6 +263,28 @@ export function TourGuiado({ passos, rotaAtual, onNavegar, onPasso, onFechar }) 
             });
           }
         }
+        // Bloco de conteúdo que não deixa espaço para o cartão nem embaixo
+        // nem em cima (comum em celular e com letra grande): sobe o bloco
+        // para perto do topo, deixando o espaço de baixo livre para o cartão.
+        if (tipoContainer === 'main') {
+          const r1 = el.getBoundingClientRect();
+          const vh = window.innerHeight;
+          const reservado = (cartaoRef.current?.offsetHeight || 220) + DISTANCIA_CARTAO + MARGEM_BAIXO;
+          const cabeBaixo = r1.bottom + FOLGA + reservado <= vh;
+          const cabeCima = r1.top - FOLGA - reservado >= MARGEM_TOPO - DISTANCIA_CARTAO;
+          const largo = r1.width >= window.innerWidth * 0.45 || window.innerWidth <= LARGURA_BREAKPOINT;
+          const cabeTudo = r1.height + FOLGA * 2 + reservado + MARGEM_TOPO <= vh;
+          if (largo && !cabeBaixo && !cabeCima && cabeTudo) {
+            const anterior = el.style.scrollMarginTop;
+            el.style.scrollMarginTop = `${MARGEM_TOPO + FOLGA}px`;
+            try {
+              el.scrollIntoView?.({ behavior: 'instant', block: 'start', inline: 'center' });
+            } catch {
+              el.scrollIntoView?.({ behavior: 'auto', block: 'start', inline: 'center' });
+            }
+            el.style.scrollMarginTop = anterior;
+          }
+        }
         ultimoEl = el;
       }
 
@@ -323,18 +345,6 @@ export function TourGuiado({ passos, rotaAtual, onNavegar, onPasso, onFechar }) 
     proximoRef.current?.focus();
   }, [indiceSeguro]);
 
-  // Se o passo permite clicar na barra de tamanho de texto, o clique lá também avança
-  useEffect(() => {
-    if (passo?.tipo !== 'tamanho-texto' || !passo?.alvo) return undefined;
-    const aoClicarNoControle = (e) => {
-      const btn = e.target instanceof Element ? e.target.closest(`[data-tour="${passo.alvo}"] button`) : null;
-      if (!btn) return;
-      irPara(indiceSeguro + 1);
-    };
-    document.addEventListener('click', aoClicarNoControle);
-    return () => document.removeEventListener('click', aoClicarNoControle);
-  }, [passo?.tipo, passo?.alvo, indiceSeguro, irPara]);
-
   useEffect(() => {
     const manterFoco = (e) => {
       if (
@@ -355,9 +365,10 @@ export function TourGuiado({ passos, rotaAtual, onNavegar, onPasso, onFechar }) 
   const avancar = () => (ultimo ? onFechar() : irPara(indiceSeguro + 1));
   const voltar = () => indiceSeguro > 0 && irPara(indiceSeguro - 1);
 
+  // Só aplica o tamanho: quem decide a hora de seguir é a pessoa (botão
+  // "Continuar"), para poder testar todas as opções antes de escolher.
   const escolherTamanho = (nivel) => {
     setTextSize?.(nivel);
-    irPara(indiceSeguro + 1);
   };
 
   const aoTeclar = (e) => {
@@ -471,24 +482,33 @@ export function TourGuiado({ passos, rotaAtual, onNavegar, onPasso, onFechar }) 
         )}
 
         {ehPassoTamanho ? (
-          <div className={styles.tamanhos}>
-            {niveis.map((nivel) => {
-              const ativo = textSize === nivel;
-              return (
-                <button
-                  key={nivel}
-                  type="button"
-                  ref={ativo ? proximoRef : undefined}
-                  className={`${styles.tamanhoBotao} ${ativo ? styles.tamanhoAtivo : ''}`}
-                  aria-pressed={ativo}
-                  onClick={() => escolherTamanho(nivel)}
-                >
-                  <span className={styles.tamanhoLetra} data-nivel={nivel} aria-hidden="true">A</span>
-                  <span>{rotulos[nivel]}</span>
-                </button>
-              );
-            })}
-          </div>
+          <>
+            <div className={styles.tamanhos}>
+              {niveis.map((nivel) => {
+                const ativo = textSize === nivel;
+                return (
+                  <button
+                    key={nivel}
+                    type="button"
+                    className={`${styles.tamanhoBotao} ${ativo ? styles.tamanhoAtivo : ''}`}
+                    aria-pressed={ativo}
+                    onClick={() => escolherTamanho(nivel)}
+                  >
+                    <span className={styles.tamanhoLetra} data-nivel={nivel} aria-hidden="true">A</span>
+                    <span>{rotulos[nivel]}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <p className={styles.tamanhoAviso} role="status">
+              Tamanho escolhido: <strong>{rotulos[textSize]}</strong>
+            </p>
+            <div className={styles.acoes}>
+              <button type="button" ref={proximoRef} className={styles.primario} onClick={avancar}>
+                Continuar com este tamanho
+              </button>
+            </div>
+          </>
         ) : (
           <div className={styles.acoes}>
             {!ultimo && !passo.obrigatorio && (

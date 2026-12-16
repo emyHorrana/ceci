@@ -156,7 +156,7 @@ export default function Perfil() {
 
   return (
       <AppLayout>
-        <PageHeader>
+        <PageHeader tutorial={{ pagina: 'perfil' }}>
           <div>
             <h1 className={styles.title}>Meu perfil</h1>
             <p className={styles.subtitle}>Seus dados e sua jornada até aqui.</p>

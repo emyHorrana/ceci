@@ -22,6 +22,7 @@ import { TourGuiado } from '../components/Tour/TourGuiado';
 import {
   construirPassosTourCompleto,
   construirPassosTourLab,
+  construirPassosTourPagina,
   ehModoComSeletor,
   escolherModoLabExemplo,
 } from '../components/Tour/passosTour';
@@ -141,6 +142,34 @@ export function TourProvider({ children }) {
     });
   }, [obterStatusLabAtual, rotaAtual, userId]);
 
+  const abrirTourPagina = useCallback((pagina, opcoes = {}) => {
+    const statusModos = obterStatusLabAtual();
+    const modoLabExemplo = escolherModoLabExemplo(statusModos);
+    const rotaJogo = opcoes.modo ? `/laboratorio?modo=${opcoes.modo}` : rotaAtual;
+    const noSeletor = opcoes.modo
+      ? ehModoComSeletor(opcoes.modo) && !document.querySelector('[data-tour="lab-jogo"]')
+      : false;
+
+    const passos = construirPassosTourPagina({
+      pagina,
+      larguraTela: window.innerWidth,
+      temJogoDesbloqueado: Boolean(modoLabExemplo),
+      modo: opcoes.modo,
+      rotaJogo,
+      noSeletor,
+    });
+
+    if (!passos.length) return;
+
+    contadorIdRef.current += 1;
+    setSessao({
+      id: contadorIdRef.current,
+      tipo: 'pagina',
+      passos,
+      rotaOrigem: rotaAtual,
+    });
+  }, [obterStatusLabAtual, rotaAtual]);
+
   const aoPassarPasso = useCallback((passo) => {
     if (passo?.marcaLabVisto && userId) {
       marcarTourLabJogoVisto(userId);
@@ -256,7 +285,7 @@ export function TourProvider({ children }) {
   const tourAtivo = Boolean(sessaoVisivel);
 
   return (
-    <TourContext.Provider value={{ tourAtivo, abrirTourCompleto }}>
+    <TourContext.Provider value={{ tourAtivo, abrirTourCompleto, abrirTourPagina }}>
       {children}
       {sessaoVisivel && (
         <TourGuiado

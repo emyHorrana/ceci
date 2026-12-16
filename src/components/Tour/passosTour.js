@@ -105,7 +105,7 @@ function passosInternosJogoLab({
       alvo: 'lab-jogo',
       rota: rotaJogo,
       titulo: 'Área do jogo',
-      texto: 'É aqui dentro que você pratica no seu tempo — sem cronômetro e sem perder pontos se errar.',
+      texto: 'É aqui dentro que você pratica no seu tempo, sem cronômetro e sem perder pontos se errar.',
       marcaLabVisto: marcarComoVisto,
     },
     {
@@ -118,6 +118,159 @@ function passosInternosJogoLab({
   ];
 }
 
+function passosPaginaDashboard({ larguraTela = 1280 } = {}) {
+  const mostrarPlacarInicio = larguraTela > 900;
+  const passos = [
+    {
+      alvo: 'inicio-boas-vindas',
+      rota: '/dashboard',
+      titulo: 'Próxima aula',
+      texto: 'Aqui fica o atalho para continuar de onde você parou. Clique no botão amarelo para ir direto à atividade.',
+    },
+  ];
+
+  if (mostrarPlacarInicio) {
+    passos.push({
+      alvo: 'inicio-placar',
+      rota: '/dashboard',
+      titulo: 'Dias e pontos',
+      texto: 'Aqui no alto você acompanha quantos dias seguidos estudou e quantos pontos já juntou.',
+    });
+  }
+
+  passos.push(
+    {
+      alvo: 'inicio-meta',
+      rota: '/dashboard',
+      titulo: 'Meta diária',
+      texto: 'Acompanhe quantos exercícios você já fez hoje. A barra vai enchendo a cada atividade.',
+    },
+    {
+      alvo: 'inicio-trilha',
+      rota: '/dashboard',
+      titulo: 'Trilha de aprendizagem',
+      texto: 'Este é o seu mapa de lições. Cada bolinha é uma aula, e o botão marcado com "JOGAR" mostra o próximo passo recomendado.',
+    },
+  );
+
+  return passos;
+}
+
+function passosPaginaModulos() {
+  return [
+    {
+      alvo: 'modulos-disponivel',
+      rota: '/modulos',
+      titulo: 'Módulos disponíveis',
+      texto: 'Cada cartão mostra quantas aulas tem e o seu progresso. Clique em "Continuar" para estudar.',
+    },
+    {
+      alvo: 'modulos-bloqueado',
+      rota: '/modulos',
+      titulo: 'Próximos módulos',
+      texto: 'Os cartões com cadeado serão liberados conforme novos conteúdos ficarem disponíveis.',
+    },
+  ];
+}
+
+function passosPaginaConquistas({ larguraTela = 1280 } = {}) {
+  const mostrarTotalConquistas = larguraTela > 768;
+  const passos = [];
+
+  if (mostrarTotalConquistas) {
+    passos.push({
+      alvo: 'conquistas-total',
+      rota: '/conquistas',
+      titulo: 'Total de conquistas',
+      texto: 'Aqui você vê quantas conquistas já ganhou de todas que existem na plataforma.',
+    });
+  }
+
+  passos.push({
+    alvo: 'conquistas-grupo',
+    rota: '/conquistas',
+    titulo: 'Seus prêmios',
+    texto: 'As conquistas são separadas por tipo, mostrando as que você já ganhou e as que ainda têm cadeado com o que fazer para liberar.',
+  });
+
+  return passos;
+}
+
+function passosPaginaLaboratorioHub({ temJogoDesbloqueado = false } = {}) {
+  return [
+    {
+      alvo: 'lab-jogos',
+      rota: '/laboratorio',
+      titulo: 'Os jogos do Laboratório',
+      texto: temJogoDesbloqueado
+        ? 'Aqui ficam todos os jogos para praticar. Os liberados já têm o botão "Jogar", e os bloqueados mostram qual aula fazer para liberar.'
+        : 'Estes jogos estarão disponíveis aqui no futuro! Por enquanto estão bloqueados e mostram qual aula você precisa fazer para liberar cada um.',
+    },
+  ];
+}
+
+function passosPaginaPerfil() {
+  return [
+    {
+      alvo: 'perfil-dados',
+      rota: '/perfil',
+      titulo: 'Seus dados',
+      texto: 'Aqui ficam seu nome e e-mail. Quando quiser mudar seu nome, clique em "Editar dados".',
+    },
+    {
+      alvo: 'perfil-resumo',
+      rota: '/perfil',
+      titulo: 'Seu resumo',
+      texto: 'Veja quantos dias seguidos você estudou, seus pontos totais e quantas conquistas já ganhou.',
+    },
+    {
+      alvo: 'perfil-dominio',
+      rota: '/perfil',
+      titulo: 'Domínio por assunto',
+      texto: 'Conforme você avança nas aulas, aparece aqui o quanto já domina cada assunto e o que vale revisar.',
+    },
+    {
+      alvo: 'perfil-privacidade',
+      rota: '/perfil',
+      titulo: 'Seus dados e privacidade',
+      texto: 'Os seus dados são seus: aqui você pode baixar uma cópia de tudo ou excluir sua conta quando quiser.',
+    },
+  ];
+}
+
+export function construirPassosTourPagina({
+  pagina,
+  larguraTela = 1280,
+  temJogoDesbloqueado = false,
+  modo = null,
+  rotaJogo = '/laboratorio',
+  noSeletor = false,
+} = {}) {
+  switch (pagina) {
+    case 'dashboard':
+      return passosPaginaDashboard({ larguraTela });
+    case 'modulos':
+      return passosPaginaModulos();
+    case 'conquistas':
+      return passosPaginaConquistas({ larguraTela });
+    case 'laboratorio':
+      return passosPaginaLaboratorioHub({ temJogoDesbloqueado });
+    case 'laboratorio-jogo':
+      return modo
+        ? passosInternosJogoLab({
+            modo,
+            rotaJogo,
+            marcarComoVisto: true,
+            noSeletor,
+          })
+        : [];
+    case 'perfil':
+      return passosPaginaPerfil();
+    default:
+      return [];
+  }
+}
+
 export function construirPassosTourCompleto({
   modoLabExemplo = null,
   rotaOrigem = '/dashboard',
@@ -125,8 +278,6 @@ export function construirPassosTourCompleto({
   primeiroAcesso = false,
 } = {}) {
   const rotaLab = modoLabExemplo ? `/laboratorio?modo=${modoLabExemplo}` : '/laboratorio';
-  const mostrarPlacarInicio = larguraTela > 900;
-  const mostrarTotalConquistas = larguraTela > 768;
 
   const passos = primeiroAcesso
     ? [
@@ -137,7 +288,7 @@ export function construirPassosTourCompleto({
           obrigatorio: true,
           permitirCliqueAlvo: true,
           titulo: 'Oi, eu sou a Ceci!',
-          texto: 'Antes de começarmos, escolha o tamanho de letra mais confortável para você ler. Depois dá para mudar aqui em cima quando quiser.',
+          texto: 'Antes de começarmos, vamos ajustar o tamanho das letras. Clique em cada opção para ver como fica e deixe marcada a mais confortável para ler. Depois, clique em "Continuar". Dá para mudar aqui em cima quando quiser.',
         },
         {
           alvo: 'inicio',
@@ -169,92 +320,28 @@ export function construirPassosTourCompleto({
       ];
 
   passos.push(
-    {
-      alvo: 'inicio-boas-vindas',
-      rota: '/dashboard',
-      titulo: 'Próxima aula',
-      texto: 'Aqui fica o atalho para continuar de onde você parou. Clique no botão amarelo para ir direto à atividade.',
-    },
-  );
-
-  if (mostrarPlacarInicio) {
-    passos.push({
-      alvo: 'inicio-placar',
-      rota: '/dashboard',
-      titulo: 'Dias e pontos',
-      texto: 'Aqui no alto você acompanha quantos dias seguidos estudou e quantos pontos já juntou.',
-    });
-  }
-
-  passos.push(
-    {
-      alvo: 'inicio-meta',
-      rota: '/dashboard',
-      titulo: 'Meta diária',
-      texto: 'Acompanhe quantos exercícios você já fez hoje. A barra vai enchendo a cada atividade.',
-    },
-    {
-      alvo: 'inicio-trilha',
-      rota: '/dashboard',
-      titulo: 'Trilha de aprendizagem',
-      texto: 'Este é o seu mapa de lições. Cada bolinha é uma aula, e o botão marcado com "JOGAR" mostra o próximo passo recomendado.',
-    },
+    ...passosPaginaDashboard({ larguraTela }),
     {
       alvo: 'modulos',
       rota: '/dashboard',
       titulo: 'Módulos',
       texto: 'Aqui ficam todas as lições, organizadas por assunto. Comece pelo primeiro módulo e vá no seu ritmo.',
     },
-    {
-      alvo: 'modulos-disponivel',
-      rota: '/modulos',
-      titulo: 'Módulos disponíveis',
-      texto: 'Cada cartão mostra quantas aulas tem e o seu progresso. Clique em "Continuar" para estudar.',
-    },
-    {
-      alvo: 'modulos-bloqueado',
-      rota: '/modulos',
-      titulo: 'Próximos módulos',
-      texto: 'Os cartões com cadeado serão liberados conforme novos conteúdos ficarem disponíveis.',
-    },
+    ...passosPaginaModulos(),
     {
       alvo: 'conquistas',
       rota: '/modulos',
       titulo: 'Conquistas',
       texto: 'Prêmios que você ganha conforme aprende. Dá para ver tudo o que já conquistou.',
     },
-  );
-
-  if (mostrarTotalConquistas) {
-    passos.push({
-      alvo: 'conquistas-total',
-      rota: '/conquistas',
-      titulo: 'Total de conquistas',
-      texto: 'Aqui você vê quantas conquistas já ganhou de todas que existem na plataforma.',
-    });
-  }
-
-  passos.push(
-    {
-      alvo: 'conquistas-grupo',
-      rota: '/conquistas',
-      titulo: 'Seus prêmios',
-      texto: 'As conquistas são separadas por tipo, mostrando as que você já ganhou e as que ainda têm cadeado com o que fazer para liberar.',
-    },
+    ...passosPaginaConquistas({ larguraTela }),
     {
       alvo: 'laboratorio',
       rota: '/conquistas',
       titulo: 'Laboratório',
       texto: 'Jogos para treinar mouse e teclado, sem pressa. Eles são liberados conforme você faz as aulas.',
     },
-    {
-      alvo: 'lab-jogos',
-      rota: '/laboratorio',
-      titulo: 'Os jogos do Laboratório',
-      texto: modoLabExemplo
-        ? 'Aqui ficam todos os jogos para praticar. Os liberados já têm o botão "Jogar", e os bloqueados mostram qual aula fazer para liberar.'
-        : 'Estes jogos estarão disponíveis aqui no futuro! Por enquanto estão bloqueados e mostram qual aula você precisa fazer para liberar cada um.',
-    },
+    ...passosPaginaLaboratorioHub({ temJogoDesbloqueado: Boolean(modoLabExemplo) }),
   );
 
   if (modoLabExemplo) {
@@ -274,30 +361,7 @@ export function construirPassosTourCompleto({
       titulo: 'Meu perfil',
       texto: 'Seus dados, seus pontos e suas configurações ficam aqui.',
     },
-    {
-      alvo: 'perfil-dados',
-      rota: '/perfil',
-      titulo: 'Seus dados',
-      texto: 'Aqui ficam seu nome e e-mail. Quando quiser mudar seu nome, clique em "Editar dados".',
-    },
-    {
-      alvo: 'perfil-resumo',
-      rota: '/perfil',
-      titulo: 'Seu resumo',
-      texto: 'Veja quantos dias seguidos você estudou, seus pontos totais e quantas conquistas já ganhou.',
-    },
-    {
-      alvo: 'perfil-dominio',
-      rota: '/perfil',
-      titulo: 'Domínio por assunto',
-      texto: 'Conforme você avança nas aulas, aparece aqui o quanto já domina cada assunto e o que vale revisar.',
-    },
-    {
-      alvo: 'perfil-privacidade',
-      rota: '/perfil',
-      titulo: 'Seus dados e privacidade',
-      texto: 'Os seus dados são seus: aqui você pode baixar uma cópia de tudo ou excluir sua conta quando quiser.',
-    },
+    ...passosPaginaPerfil(),
     {
       alvo: 'rodape',
       rota: '/perfil',
@@ -327,16 +391,22 @@ export function construirPassosTourCompleto({
       texto: 'Esqueceu onde fica alguma coisa? Você pode clicar em "Ver tutorial" quantas vezes quiser para rever este passeio.',
     },
     {
+      alvo: 'ajuda-pagina',
+      rota: '/perfil',
+      titulo: 'Ajuda em cada página',
+      texto: 'Se quiser rever só uma tela específica sem passar pelo tutorial inteiro, clique no botão "Ajuda da página" no alto de qualquer página.',
+    },
+    {
       alvo: 'sair',
       rota: '/perfil',
       titulo: 'Sair da sua conta',
-      texto: 'Se estiver em um computador de uso público — de outra pessoa, de uma biblioteca ou de uma instituição, por exemplo — clique sempre em "Sair" ao terminar, para que sua conta não fique disponível para outras pessoas utilizarem.',
+      texto: 'Se estiver em um computador de uso público (de outra pessoa, de uma biblioteca ou de uma instituição, por exemplo) clique sempre em "Sair" ao terminar, para que sua conta não fique disponível para outras pessoas utilizarem.',
     },
     {
       alvo: null,
       rota: '/perfil',
       titulo: 'Tudo pronto!',
-      texto: 'Agora você já conhece todo o site. Se precisar, clique em "Ver tutorial" no menu a qualquer momento. Bom aprendizado!',
+      texto: 'Agora você já conhece todo o site. Sempre que precisar, clique em "Ajuda da página" no alto da tela ou em "Ver tutorial" no menu. Bom aprendizado!',
     },
   );
 

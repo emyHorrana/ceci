@@ -53,7 +53,7 @@ export default function Conquistas() {
 
   return (
       <AppLayout>
-        <PageHeader>
+        <PageHeader tutorial={{ pagina: 'conquistas' }}>
           <div>
             <h1 className={styles.title}>Suas conquistas</h1>
             <p className={styles.subtitle}>

@@ -23,10 +23,16 @@ import { useNavigate, useLocation } from 'react-router-dom';
 import { UserContext } from '../../context/UserContext';
 import { TourContext } from '../../context/TourContext';
 import { Footer } from '../Footer/Footer';
+import { BotaoAjudaPagina } from '../Tour/BotaoAjudaPagina';
 import styles from './AppLayout.module.css';
 
-export function PageHeader({ children }) {
-  return <header className={styles.topbar}>{children}</header>;
+export function PageHeader({ children, tutorial }) {
+  return (
+    <header className={styles.topbar}>
+      {children}
+      {tutorial && <BotaoAjudaPagina {...tutorial} />}
+    </header>
+  );
 }
 
 // tour: valor de data-tour, usado pelo tutorial guiado

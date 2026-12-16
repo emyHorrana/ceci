@@ -259,3 +259,10 @@
   .painel, .anel, .cartao, .seta { transition: none; }
   .setaEsquerda, .setaDireita, .setaCima, .setaBaixo { animation: none; }
 }
+
+.tamanhoAviso {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  text-align: center;
+}

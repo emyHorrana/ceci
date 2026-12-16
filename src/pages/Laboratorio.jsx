@@ -276,7 +276,7 @@ function LaboratorioConteudo({ userId, user }) {
     if (!modo) {
         return (
             <AppLayout>
-                <PageHeader>
+                <PageHeader tutorial={{ pagina: 'laboratorio' }}>
                     <div>
                         <h1 className={styles.title}>Laboratório</h1>
                         <p className={styles.subtitle}>Escolha um jogo para treinar. Sem pressa, sem fim.</p>
@@ -459,7 +459,7 @@ function LaboratorioJogo({ userId, modo, statusModos, somHandlers, onVoltar }) {
 
     return (
         <AppLayout hideFooter={emJogo}>
-            <PageHeader>
+            <PageHeader tutorial={estaDesbloqueado ? { pagina: 'laboratorio-jogo', opcoes: { modo } } : undefined}>
                 <div>
                     <h1 className={styles.title}>{modoInfo.label}</h1>
                     <p className={styles.subtitle}>Laboratório: treino livre, sem pressa e sem fim.</p>

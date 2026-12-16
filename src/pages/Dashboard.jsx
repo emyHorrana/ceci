@@ -140,7 +140,7 @@ export default function Dashboard() {
 
   return (
       <AppLayout>
-        <PageHeader>
+        <PageHeader tutorial={{ pagina: 'dashboard' }}>
           <div className={styles.greeting}>
             <span className={styles.greetingHello}>Bem-vindo(a) de volta</span>
             <span className={styles.greetingName}>{userName}</span>

@@ -20,11 +20,16 @@ const FONTES = [
     origem: path.join(ROOT, 'server', 'data', 'habilidades-mouse.json'),
     destino: path.join(ROOT, 'server', 'data', 'habilidades-mouse.json'),
   },
+  {
+    modulo: 'teclado',
+    origem: path.join(ROOT, 'server', 'data', 'habilidades-teclado.json'),
+    destino: path.join(ROOT, 'server', 'data', 'habilidades-teclado.json'),
+  },
 ];
 
 function extrairCodigoArea(areaStr) {
   if (!areaStr) return null;
-  const m = String(areaStr).match(/^(D\d+)/i);
+  const m = String(areaStr).match(/^([DT]\d+)/i);
   return m ? m[1].toUpperCase() : null;
 }
 
@@ -65,13 +70,17 @@ function normalizarCatalogo(raw) {
 
   let ordemGlobal = 1;
 
-  // Aceita tanto { partes: [{ parte, licoes }] } quanto { licoes: [...] } com licao.parte
-  const gruposParte = Array.isArray(raw.partes)
+  // Aceita tanto { partes: [{ parte, licoes }] } quanto catálogo já normalizado
+  // com { partes: [{ numero, titulo, licaoIds }], licoes: [...] }
+  const temPartesComLicoes =
+    Array.isArray(raw.partes) && raw.partes.some((p) => Array.isArray(p.licoes));
+
+  const gruposParte = temPartesComLicoes
     ? raw.partes
     : (() => {
         const mapa = new Map();
         (raw.licoes || []).forEach((licao) => {
-          const nomeParte = licao.parte || 'Parte 1';
+          const nomeParte = licao.parteTitulo || licao.parte || `Parte ${licao.parteNumero || 1}`;
           if (!mapa.has(nomeParte)) mapa.set(nomeParte, []);
           mapa.get(nomeParte).push(licao);
         });

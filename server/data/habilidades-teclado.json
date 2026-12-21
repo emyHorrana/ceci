@@ -14,7 +14,7 @@
   },
   "estatisticas": {
     "partes": 7,
-    "licoes": 74,
+    "licoes": 56,
     "habilidades": 181,
     "idsDuplicados": [],
     "prereqsNaoResolvidos": []
@@ -28,12 +28,10 @@
         "teclado-t01.4",
         "teclado-t02.1",
         "teclado-t02.4",
-        "teclado-t02.5",
         "teclado-t02.6",
         "teclado-t03.1",
         "teclado-t03.4",
         "teclado-t03.5",
-        "teclado-t03.6",
         "teclado-t04.1"
       ]
     },
@@ -47,8 +45,7 @@
         "teclado-t05.2",
         "teclado-t06.1",
         "teclado-t06.4",
-        "teclado-t06.6",
-        "teclado-t06.8"
+        "teclado-t06.6"
       ]
     },
     {
@@ -56,11 +53,9 @@
       "titulo": "3. Escrever em português",
       "licaoIds": [
         "teclado-t07.1",
-        "teclado-t07.2",
         "teclado-t07.4",
         "teclado-t08.1",
         "teclado-t08.2",
-        "teclado-t08.4",
         "teclado-t09.1",
         "teclado-t09.3",
         "teclado-t09.5",
@@ -68,12 +63,9 @@
         "teclado-t09.9",
         "teclado-t10.1",
         "teclado-t10.3",
-        "teclado-t10.5",
-        "teclado-t10.7",
         "teclado-t11.1",
         "teclado-t11.3",
-        "teclado-t11.5",
-        "teclado-t11.6"
+        "teclado-t11.5"
       ]
     },
     {
@@ -83,14 +75,9 @@
         "teclado-t13.1",
         "teclado-t13.2",
         "teclado-t13.5",
-        "teclado-t13.7",
-        "teclado-t13.8",
         "teclado-t14.1",
-        "teclado-t14.4",
         "teclado-t14.6",
-        "teclado-t14.8",
         "teclado-t21.1",
-        "teclado-t21.3",
         "teclado-t21.4"
       ]
     },
@@ -99,14 +86,12 @@
       "titulo": "5. Atalhos, teclas especiais e navegação",
       "licaoIds": [
         "teclado-t15.1",
-        "teclado-t15.2",
         "teclado-t15.4",
         "teclado-t15.6",
         "teclado-t15.9",
         "teclado-t15.10",
         "teclado-t16.1",
         "teclado-t17.1",
-        "teclado-t17.2",
         "teclado-t17.4",
         "teclado-t17.7"
       ]
@@ -124,10 +109,7 @@
       "titulo": "7. Usar no dia a dia",
       "licaoIds": [
         "teclado-t19.1",
-        "teclado-t19.3",
         "teclado-t19.5",
-        "teclado-t19.7",
-        "teclado-t19.8",
         "teclado-t20.1",
         "teclado-t20.4",
         "teclado-t22.1",
@@ -165,17 +147,17 @@
     "T02.3": [
       "teclado-t02.1"
     ],
-    "T02.4": [
-      "teclado-t02.4"
-    ],
     "T02.5": [
-      "teclado-t02.5"
+      "teclado-t02.1"
     ],
     "T02.8": [
-      "teclado-t02.5"
+      "teclado-t02.1"
     ],
     "T02.9": [
-      "teclado-t02.5"
+      "teclado-t02.1"
+    ],
+    "T02.4": [
+      "teclado-t02.4"
     ],
     "T02.6": [
       "teclado-t02.6"
@@ -192,17 +174,17 @@
     "T03.3": [
       "teclado-t03.1"
     ],
+    "T03.6": [
+      "teclado-t03.1"
+    ],
+    "T03.7": [
+      "teclado-t03.1"
+    ],
     "T03.4": [
       "teclado-t03.4"
     ],
     "T03.5": [
       "teclado-t03.5"
-    ],
-    "T03.6": [
-      "teclado-t03.6"
-    ],
-    "T03.7": [
-      "teclado-t03.6"
     ],
     "T04.1": [
       "teclado-t04.1"
@@ -292,13 +274,13 @@
       "teclado-t06.6"
     ],
     "T06.8": [
-      "teclado-t06.8"
+      "teclado-t06.6"
     ],
     "T06.9": [
-      "teclado-t06.8"
+      "teclado-t06.6"
     ],
     "T06.10": [
-      "teclado-t06.8"
+      "teclado-t06.6"
     ],
     "T07.1": [
       "teclado-t07.1"
@@ -307,10 +289,10 @@
       "teclado-t07.1"
     ],
     "T07.2": [
-      "teclado-t07.2"
+      "teclado-t07.1"
     ],
     "T07.3": [
-      "teclado-t07.2"
+      "teclado-t07.1"
     ],
     "T07.4": [
       "teclado-t07.4"
@@ -331,10 +313,10 @@
       "teclado-t08.2"
     ],
     "T08.4": [
-      "teclado-t08.4"
+      "teclado-t08.2"
     ],
     "T08.5": [
-      "teclado-t08.4"
+      "teclado-t08.2"
     ],
     "T09.1": [
       "teclado-t09.1"
@@ -376,16 +358,16 @@
       "teclado-t10.3"
     ],
     "T10.5": [
-      "teclado-t10.5"
+      "teclado-t10.3"
     ],
     "T10.6": [
-      "teclado-t10.5"
+      "teclado-t10.3"
     ],
     "T10.7": [
-      "teclado-t10.7"
+      "teclado-t10.3"
     ],
     "T10.8": [
-      "teclado-t10.7"
+      "teclado-t10.3"
     ],
     "T11.1": [
       "teclado-t11.1"
@@ -406,7 +388,7 @@
       "teclado-t11.5"
     ],
     "T11.6": [
-      "teclado-t11.6"
+      "teclado-t11.5"
     ],
     "T13.1": [
       "teclado-t13.1"
@@ -427,13 +409,13 @@
       "teclado-t13.5"
     ],
     "T13.7": [
-      "teclado-t13.7"
+      "teclado-t13.5"
     ],
     "T13.8": [
-      "teclado-t13.8"
+      "teclado-t13.5"
     ],
     "T13.9": [
-      "teclado-t13.8"
+      "teclado-t13.5"
     ],
     "T14.1": [
       "teclado-t14.1"
@@ -445,10 +427,10 @@
       "teclado-t14.1"
     ],
     "T14.4": [
-      "teclado-t14.4"
+      "teclado-t14.1"
     ],
     "T14.5": [
-      "teclado-t14.4"
+      "teclado-t14.1"
     ],
     "T14.6": [
       "teclado-t14.6"
@@ -457,10 +439,10 @@
       "teclado-t14.6"
     ],
     "T14.8": [
-      "teclado-t14.8"
+      "teclado-t14.6"
     ],
     "T14.9": [
-      "teclado-t14.8"
+      "teclado-t14.6"
     ],
     "T21.1": [
       "teclado-t21.1"
@@ -469,16 +451,16 @@
       "teclado-t21.1"
     ],
     "T21.3": [
-      "teclado-t21.3"
+      "teclado-t21.1"
     ],
     "T21.5": [
-      "teclado-t21.3"
+      "teclado-t21.1"
     ],
     "T21.7": [
-      "teclado-t21.3"
+      "teclado-t21.1"
     ],
     "T21.8": [
-      "teclado-t21.3"
+      "teclado-t21.1"
     ],
     "T21.4": [
       "teclado-t21.4"
@@ -490,10 +472,10 @@
       "teclado-t15.1"
     ],
     "T15.2": [
-      "teclado-t15.2"
+      "teclado-t15.1"
     ],
     "T15.3": [
-      "teclado-t15.2"
+      "teclado-t15.1"
     ],
     "T15.4": [
       "teclado-t15.4"
@@ -544,10 +526,10 @@
       "teclado-t17.1"
     ],
     "T17.2": [
-      "teclado-t17.2"
+      "teclado-t17.1"
     ],
     "T17.3": [
-      "teclado-t17.2"
+      "teclado-t17.1"
     ],
     "T17.4": [
       "teclado-t17.4"
@@ -595,10 +577,10 @@
       "teclado-t19.1"
     ],
     "T19.3": [
-      "teclado-t19.3"
+      "teclado-t19.1"
     ],
     "T19.4": [
-      "teclado-t19.3"
+      "teclado-t19.1"
     ],
     "T19.5": [
       "teclado-t19.5"
@@ -607,13 +589,13 @@
       "teclado-t19.5"
     ],
     "T19.7": [
-      "teclado-t19.7"
+      "teclado-t19.5"
     ],
     "T19.8": [
-      "teclado-t19.8"
+      "teclado-t19.5"
     ],
     "T19.9": [
-      "teclado-t19.8"
+      "teclado-t19.5"
     ],
     "T20.1": [
       "teclado-t20.1"
@@ -840,12 +822,12 @@
     },
     {
       "id": "teclado-t02.1",
-      "ordem": 4,
+      "ordem": 3,
       "parteNumero": 1,
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T02 Partes do teclado",
       "areaCodigo": "T02",
-      "titulo": "O mapa do teclado e as fileiras de letras",
+      "titulo": "O mapa do teclado, fileiras, teclas ajudantes e marcas",
       "habilidades": [
         {
           "codigo": "T02.1",
@@ -864,13 +846,33 @@
           "descricao": "Localizar as três fileiras de letras",
           "nivel": "Início",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T02.5",
+          "descricao": "Localizar Shift, Ctrl, Alt, AltGr e a tecla Windows",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T02.8",
+          "descricao": "Reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock",
+          "nivel": "Início",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T02.9",
+          "descricao": "Achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico",
+          "nivel": "Início",
+          "como_saber": "Pessoa"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue localizar as quatro áreas: letras e números, teclas de função, teclas de edição e setas, teclado numérico e localizar a fileira de números, acima das letras. Ao final, a pessoa consegue localizar as três fileiras de letras.",
+      "objetivo": "Ao final, a pessoa consegue localizar as quatro áreas: letras e números, teclas de função, teclas de edição e setas, teclado numérico e localizar a fileira de números, acima das letras. Ao final, a pessoa consegue localizar as três fileiras de letras. Ao final, a pessoa consegue localizar Shift, Ctrl, Alt, AltGr e a tecla Windows. Ao final, a pessoa consegue reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock e achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico.",
       "teoria": [
         "O teclado é dividido em regiões, como os cômodos de uma casa. No meio ficam as letras. Acima delas há uma fileira de números. No alto ficam as teclas F1 a F12. À direita ficam as setas e as teclas de edição. Alguns teclados têm ainda um bloco só de números no canto direito.",
-        "As letras ficam em três fileiras. A de cima começa com Q, W, E. A do meio começa com A, S, D. A de baixo começa com Z, X, C. Elas não seguem a ordem do alfabeto."
+        "As letras ficam em três fileiras. A de cima começa com Q, W, E. A do meio começa com A, S, D. A de baixo começa com Z, X, C. Elas não seguem a ordem do alfabeto.",
+        "Shift, Ctrl, Alt e AltGr quase nunca fazem algo sozinhas: elas mudam o que outra tecla faz. A tecla Windows, com o desenho de uma janela, abre o menu Iniciar. Algumas existem dos dois lados do teclado.",
+        "Alguns teclados têm luzinhas que avisam quando uma função está ligada, como o Caps Lock (tudo maiúsculo) e o Num Lock (números do teclado numérico). As teclas F e J têm um risquinho em relevo, e o 5 do teclado numérico também."
       ],
       "exemplo_dia_a_dia": "Para escrever sua idade, você pode usar a fileira de números que fica logo acima das letras. É como um mercado: os produtos não estão em ordem alfabética, mas cada um tem seu lugar, e com o tempo você sabe onde ir.",
       "falas_ceci": {
@@ -891,6 +893,22 @@
         {
           "trava": "Procurar as letras em ordem alfabética (A, B, C...), que não é a ordem do teclado",
           "dica": "Procure uma fileira de cada vez. Olhe da esquerda para a direita, sem pressa, até achar a letra."
+        },
+        {
+          "trava": "Esquecer que há uma de cada lado do teclado",
+          "dica": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt."
+        },
+        {
+          "trava": "Não notar a luz acesa",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
+        },
+        {
+          "trava": "Não saber que existem",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
+        },
+        {
+          "trava": "olhar para o teclado em vez de sentir",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
         }
       ],
       "demonstracao": null,
@@ -898,8 +916,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Onde fica a fileira de números principais e onde ficam as letras no teclado?",
         "reforco_se_travar": "Não precisa decorar tudo. Comece por duas regiões: as letras no meio e os números logo acima.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "meio",
@@ -966,90 +986,6 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t02.5",
-      "ordem": 7,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T02 Partes do teclado",
-      "areaCodigo": "T02",
-      "titulo": "Teclas ajudantes, luzes e marcas de orientação",
-      "habilidades": [
-        {
-          "codigo": "T02.5",
-          "descricao": "Localizar Shift, Ctrl, Alt, AltGr e a tecla Windows",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T02.8",
-          "descricao": "Reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock",
-          "nivel": "Início",
-          "como_saber": "Site + pergunta"
-        },
-        {
-          "codigo": "T02.9",
-          "descricao": "Achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico",
-          "nivel": "Início",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue localizar Shift, Ctrl, Alt, AltGr e a tecla Windows. Ao final, a pessoa consegue reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock e achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico.",
-      "teoria": [
-        "Shift, Ctrl, Alt e AltGr quase nunca fazem algo sozinhas: elas mudam o que outra tecla faz. A tecla Windows, com o desenho de uma janela, abre o menu Iniciar. Algumas existem dos dois lados do teclado.",
-        "Alguns teclados têm luzinhas que avisam quando uma função está ligada, como o Caps Lock (tudo maiúsculo) e o Num Lock (números do teclado numérico). As teclas F e J têm um risquinho em relevo, e o 5 do teclado numérico também."
-      ],
-      "exemplo_dia_a_dia": "Elas são como ajudantes: você chama o ajudante e ele muda o resultado da tecla seguinte. O risquinho é como o piso tátil da calçada: ajuda a se achar sem olhar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: teclas ajudantes, luzes e marcas de orientação.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt."
-      },
-      "travas": [
-        {
-          "trava": "Esquecer que há uma de cada lado do teclado",
-          "dica": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt."
-        },
-        {
-          "trava": "Não notar a luz acesa",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        },
-        {
-          "trava": "Não saber que existem",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        },
-        {
-          "trava": "olhar para o teclado em vez de sentir",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "O que teclas como Shift, Ctrl e Alt costumam fazer?",
-        "reforco_se_travar": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt.",
-        "confirmacao_alternativas": [
-          {
-            "id": "ajudam",
-            "texto": "Ajudam outra tecla, mudando o resultado dela",
-            "correta": true
-          },
-          {
-            "id": "escrevem",
-            "texto": "Escrevem letras grandes na tela sozinhas",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t02.6",
       "ordem": 8,
       "parteNumero": 1,
@@ -1108,12 +1044,12 @@
     },
     {
       "id": "teclado-t03.1",
-      "ordem": 10,
+      "ordem": 6,
       "parteNumero": 1,
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T03 Reconhecer as teclas",
       "areaCodigo": "T03",
-      "titulo": "Achar letras, números e teclas que confundem",
+      "titulo": "Achar letras, números, teclas que confundem e instruções",
       "habilidades": [
         {
           "codigo": "T03.1",
@@ -1132,13 +1068,26 @@
           "descricao": "Distinguir teclas parecidas: I e L, O e zero, M e N, B e V",
           "nivel": "Início",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T03.6",
+          "descricao": "Reconhecer nomes e abreviações: Esc, Del, Ins, PgUp, Prt Sc",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T03.7",
+          "descricao": "Entender instruções que citam teclas, como “Ctrl + C” ou “tecla Windows”",
+          "nivel": "Meio",
+          "como_saber": "Site + pergunta"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue achar a letra pedida no teclado e achar o número pedido. Ao final, a pessoa consegue distinguir teclas parecidas: I e L, O e zero, M e N, B e V.",
+      "objetivo": "Ao final, a pessoa consegue achar a letra pedida no teclado e achar o número pedido. Ao final, a pessoa consegue distinguir teclas parecidas: I e L, O e zero, M e N, B e V. Ao final, a pessoa consegue reconhecer nomes e abreviações: Esc, Del, Ins, PgUp, Prt Sc e entender instruções que citam teclas, como “Ctrl + C” ou “tecla Windows”.",
       "teoria": [
         "Cada tecla tem desenhado o que ela escreve. Para achar uma letra, procure nas três fileiras do meio. Para achar um número, procure na fileira de cima ou no teclado numérico.",
-        "Algumas teclas parecem iguais ou são vizinhas. A letra O fica na fileira de letras; o zero fica com os números. A letra I, a letra L e o número 1 também se parecem. M e N são vizinhas, assim como B e V."
+        "Algumas teclas parecem iguais ou são vizinhas. A letra O fica na fileira de letras; o zero fica com os números. A letra I, a letra L e o número 1 também se parecem. M e N são vizinhas, assim como B e V.",
+        "Muitas teclas têm nomes curtos em inglês: Esc (sair), Del (apagar), Ins (inserir), PgUp (subir a página), Prt Sc (copiar a imagem da tela). Quando aparecer Ctrl + C, segure o Ctrl, aperte o C e solte os dois. O sinal + quer dizer junto, não é para apertar."
       ],
       "exemplo_dia_a_dia": "Comece pelas letras do seu nome. São as que você mais vai querer encontrar. Em um endereço de e-mail, trocar o zero pela letra O faz a mensagem não chegar.",
       "falas_ceci": {
@@ -1159,6 +1108,14 @@
         {
           "trava": "Apertar a tecla vizinha",
           "dica": "Pergunte: é letra ou número? Se for número, vá para a fileira de cima."
+        },
+        {
+          "trava": "Não ligar o nome do manual à tecla",
+          "dica": "Faça em três passos: segure a primeira, toque na segunda, solte as duas."
+        },
+        {
+          "trava": "Apertar as teclas uma depois da outra em vez de juntas, ou procurar a tecla “+”",
+          "dica": "Faça em três passos: segure a primeira, toque na segunda, solte as duas."
         }
       ],
       "demonstracao": null,
@@ -1166,8 +1123,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Onde você procura quando quer achar uma letra no teclado?",
         "reforco_se_travar": "Diga a letra em voz alta e procure uma fileira por vez. Demorar no começo é normal.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "tres-fileiras",
@@ -1274,75 +1233,6 @@
       "adaptativo": {
         "confirmacao_pergunta": "Em uma tecla com dois símbolos, como você faz sair o símbolo de cima?",
         "reforco_se_travar": "Pense em um prédio de dois andares: sozinho você fica no térreo; com o Shift, sobe ao andar de cima."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t03.6",
-      "ordem": 14,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T03 Reconhecer as teclas",
-      "areaCodigo": "T03",
-      "titulo": "Nomes e instruções",
-      "habilidades": [
-        {
-          "codigo": "T03.6",
-          "descricao": "Reconhecer nomes e abreviações: Esc, Del, Ins, PgUp, Prt Sc",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T03.7",
-          "descricao": "Entender instruções que citam teclas, como “Ctrl + C” ou “tecla Windows”",
-          "nivel": "Meio",
-          "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue reconhecer nomes e abreviações: Esc, Del, Ins, PgUp, Prt Sc e entender instruções que citam teclas, como “Ctrl + C” ou “tecla Windows”.",
-      "teoria": [
-        "Muitas teclas têm nomes curtos em inglês: Esc (sair), Del (apagar), Ins (inserir), PgUp (subir a página), Prt Sc (copiar a imagem da tela). Quando aparecer Ctrl + C, segure o Ctrl, aperte o C e solte os dois. O sinal + quer dizer junto, não é para apertar."
-      ],
-      "exemplo_dia_a_dia": "É como abrir uma porta: você segura a maçaneta enquanto empurra.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: nomes e instruções.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Faça em três passos: segure a primeira, toque na segunda, solte as duas."
-      },
-      "travas": [
-        {
-          "trava": "Não ligar o nome do manual à tecla",
-          "dica": "Faça em três passos: segure a primeira, toque na segunda, solte as duas."
-        },
-        {
-          "trava": "Apertar as teclas uma depois da outra em vez de juntas, ou procurar a tecla “+”",
-          "dica": "Faça em três passos: segure a primeira, toque na segunda, solte as duas."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Quando uma instrução diz \"Ctrl + C\", o que significa o sinal + ?",
-        "reforco_se_travar": "Faça em três passos: segure a primeira, toque na segunda, solte as duas.",
-        "confirmacao_alternativas": [
-          {
-            "id": "junto",
-            "texto": "Segurar Ctrl e apertar C juntos, sem apertar a tecla +",
-            "correta": true
-          },
-          {
-            "id": "mais",
-            "texto": "Apertar Ctrl, depois a tecla + e depois a letra C",
-            "correta": false
-          }
-        ]
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -1931,12 +1821,12 @@
     },
     {
       "id": "teclado-t06.6",
-      "ordem": 29,
+      "ordem": 16,
       "parteNumero": 2,
       "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
       "area": "T06 Digitação básica",
       "areaCodigo": "T06",
-      "titulo": "Espaços e frases",
+      "titulo": "Espaços, frases e escrever com suas palavras",
       "habilidades": [
         {
           "codigo": "T06.6",
@@ -1949,52 +1839,7 @@
           "descricao": "Digitar frases curtas",
           "nivel": "Meio",
           "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue deixar um espaço entre as palavras, sem faltar nem sobrar e digitar frases curtas.",
-      "teoria": [
-        "Entre uma palavra e outra vai um toque na barra de espaço. Uma frase é uma sequência de palavras que diz algo."
-      ],
-      "exemplo_dia_a_dia": "Bom dia tem duas palavras e um espaço.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: espaços e frases.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
-      },
-      "travas": [
-        {
-          "trava": "Esquecer o espaço, ou colocar dois",
-          "dica": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
         },
-        {
-          "trava": "Perder o fio ao olhar para o teclado e voltar à frase",
-          "dica": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu separar as palavras com a barra de espaço?",
-        "reforco_se_travar": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t06.8",
-      "ordem": 30,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T06 Digitação básica",
-      "areaCodigo": "T06",
-      "titulo": "Do copiar um texto ao escrever com suas palavras",
-      "habilidades": [
         {
           "codigo": "T06.8",
           "descricao": "Copiar um texto do papel ou da tela, olhando alternadamente",
@@ -2015,19 +1860,28 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue copiar um texto do papel ou da tela, olhando alternadamente. Ao final, a pessoa consegue escrever um texto próprio, pensando e digitando ao mesmo tempo e digitar um parágrafo curto em ritmo confortável.",
+      "objetivo": "Ao final, a pessoa consegue deixar um espaço entre as palavras, sem faltar nem sobrar e digitar frases curtas. Ao final, a pessoa consegue copiar um texto do papel ou da tela, olhando alternadamente. Ao final, a pessoa consegue escrever um texto próprio, pensando e digitando ao mesmo tempo e digitar um parágrafo curto em ritmo confortável.",
       "teoria": [
+        "Entre uma palavra e outra vai um toque na barra de espaço. Uma frase é uma sequência de palavras que diz algo.",
         "Copiar é ler um pedaço, digitar e voltar ao texto. Leia poucas palavras de cada vez.",
         "Escrever o que se pensa pede duas tarefas ao mesmo tempo. Pense numa frase curta, diga-a para si e depois digite. Faça uma pausa quando cansar."
       ],
-      "exemplo_dia_a_dia": "Ao passar uma receita do caderno para o computador, um dedo ou uma régua no papel marca a linha. Comece contando em duas frases o que você fez hoje.",
+      "exemplo_dia_a_dia": "Bom dia tem duas palavras e um espaço.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: do copiar um texto ao escrever com suas palavras.",
+        "abertura": "Vamos ver com calma: espaços e frases.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Copie uma palavra por vez e marque onde parou."
+        "travou": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
       },
       "travas": [
+        {
+          "trava": "Esquecer o espaço, ou colocar dois",
+          "dica": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
+        },
+        {
+          "trava": "Perder o fio ao olhar para o teclado e voltar à frase",
+          "dica": "Siga o ritmo: palavra, polegar, palavra. Se perder o lugar, leia o que já está na tela."
+        },
         {
           "trava": "Perder a linha ao voltar os olhos",
           "dica": "Copie uma palavra por vez e marque onde parou."
@@ -2054,8 +1908,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Qual é a melhor forma de copiar um texto sem se perder?",
         "reforco_se_travar": "Copie uma palavra por vez e marque onde parou.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "pedacos",
@@ -2076,12 +1932,12 @@
     },
     {
       "id": "teclado-t07.1",
-      "ordem": 32,
+      "ordem": 17,
       "parteNumero": 3,
       "parteTitulo": "3. Escrever em português",
       "area": "T07 Letras maiúsculas",
       "areaCodigo": "T07",
-      "titulo": "Quando usar maiúscula",
+      "titulo": "Quando usar maiúscula e a tecla Shift",
       "habilidades": [
         {
           "codigo": "T07.1",
@@ -2094,12 +1950,25 @@
           "descricao": "Digitar nomes próprios e siglas corretamente",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T07.2",
+          "descricao": "Fazer uma maiúscula com Shift e uma letra",
+          "nivel": "Início",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T07.3",
+          "descricao": "Usar o Shift da mão oposta à da letra",
+          "nivel": "Meio",
+          "como_saber": "Site + pergunta"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue entender quando usar maiúscula: início de frase, nomes próprios, siglas e digitar nomes próprios e siglas corretamente.",
+      "objetivo": "Ao final, a pessoa consegue entender quando usar maiúscula: início de frase, nomes próprios, siglas e digitar nomes próprios e siglas corretamente. Ao final, a pessoa consegue fazer uma maiúscula com Shift e uma letra e usar o Shift da mão oposta à da letra.",
       "teoria": [
-        "Usamos maiúscula no começo da frase, em nomes de pessoas e lugares e em siglas. Em Maria Souza, o nome e o sobrenome começam com maiúscula. Em CPF, todas as letras são maiúsculas."
+        "Usamos maiúscula no começo da frase, em nomes de pessoas e lugares e em siglas. Em Maria Souza, o nome e o sobrenome começam com maiúscula. Em CPF, todas as letras são maiúsculas.",
+        "Segure o Shift, aperte a letra e solte os dois. Há um Shift de cada lado. Para ficar confortável, use o da mão contrária à da letra."
       ],
       "exemplo_dia_a_dia": "Ao preencher um cadastro, escreva o nome como ele aparece no seu documento, com iniciais maiúsculas.",
       "falas_ceci": {
@@ -2116,68 +1985,7 @@
         {
           "trava": "Esquecer a maiúscula do sobrenome ou escrever a sigla em minúsculas",
           "dica": "Pergunte: é começo de frase, nome de alguém ou de um lugar, ou sigla? Se sim, use maiúscula."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em qual destas situações devemos usar letra maiúscula?",
-        "reforco_se_travar": "Pergunte: é começo de frase, nome de alguém ou de um lugar, ou sigla? Se sim, use maiúscula.",
-        "confirmacao_alternativas": [
-          {
-            "id": "nomes",
-            "texto": "No começo da frase, em nomes de pessoas/lugares e em siglas",
-            "correta": true
-          },
-          {
-            "id": "todas",
-            "texto": "Em todas as palavras da frase",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t07.2",
-      "ordem": 33,
-      "parteNumero": 3,
-      "parteTitulo": "3. Escrever em português",
-      "area": "T07 Letras maiúsculas",
-      "areaCodigo": "T07",
-      "titulo": "O Shift",
-      "habilidades": [
-        {
-          "codigo": "T07.2",
-          "descricao": "Fazer uma maiúscula com Shift e uma letra",
-          "nivel": "Início",
-          "como_saber": "Site"
         },
-        {
-          "codigo": "T07.3",
-          "descricao": "Usar o Shift da mão oposta à da letra",
-          "nivel": "Meio",
-          "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue fazer uma maiúscula com Shift e uma letra e usar o Shift da mão oposta à da letra.",
-      "teoria": [
-        "Segure o Shift, aperte a letra e solte os dois. Há um Shift de cada lado. Para ficar confortável, use o da mão contrária à da letra."
-      ],
-      "exemplo_dia_a_dia": "Para o A, que fica à esquerda, segure o Shift da direita.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: o Shift.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Diga segura, toca, solta. Qualquer um dos dois Shifts funciona."
-      },
-      "travas": [
         {
           "trava": "Soltar o Shift antes da letra, ou apertar um depois do outro",
           "dica": "Diga segura, toca, solta. Qualquer um dos dois Shifts funciona."
@@ -2192,8 +2000,22 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu fazer a letra maiúscula segurando o Shift?",
-        "reforco_se_travar": "Diga segura, toca, solta. Qualquer um dos dois Shifts funciona."
+        "sinais": [],
+        "confirmacao_pergunta": "Em qual destas situações devemos usar letra maiúscula?",
+        "reforco_se_travar": "Pergunte: é começo de frase, nome de alguém ou de um lugar, ou sigla? Se sim, use maiúscula.",
+        "avancar_quando": null,
+        "confirmacao_alternativas": [
+          {
+            "id": "nomes",
+            "texto": "No começo da frase, em nomes de pessoas/lugares e em siglas",
+            "correta": true
+          },
+          {
+            "id": "todas",
+            "texto": "Em todas as palavras da frase",
+            "correta": false
+          }
+        ]
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -2316,12 +2138,12 @@
     },
     {
       "id": "teclado-t08.2",
-      "ordem": 36,
+      "ordem": 20,
       "parteNumero": 3,
       "parteTitulo": "3. Escrever em português",
       "area": "T08 Pontuação",
       "areaCodigo": "T08",
-      "titulo": "Outros sinais",
+      "titulo": "Outros sinais de pontuação e espaço no lugar certo",
       "habilidades": [
         {
           "codigo": "T08.2",
@@ -2334,12 +2156,25 @@
           "descricao": "Digitar parênteses, aspas e hífen",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T08.4",
+          "descricao": "Colocar o espaço depois do sinal, e não antes",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T08.5",
+          "descricao": "Evitar espaços duplos ou sobrando no fim da linha",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar interrogação, exclamação, dois-pontos e ponto e vírgula e digitar parênteses, aspas e hífen.",
+      "objetivo": "Ao final, a pessoa consegue digitar interrogação, exclamação, dois-pontos e ponto e vírgula e digitar parênteses, aspas e hífen. Ao final, a pessoa consegue colocar o espaço depois do sinal, e não antes e evitar espaços duplos ou sobrando no fim da linha.",
       "teoria": [
-        "Exclamação é Shift com o número 1. Parênteses são Shift com 9 e com 0. As aspas ficam à esquerda do 1, com Shift. O hífen fica à direita do 0. Para interrogação e dois-pontos, procure o desenho na tecla e use o Shift."
+        "Exclamação é Shift com o número 1. Parênteses são Shift com 9 e com 0. As aspas ficam à esquerda do 1, com Shift. O hífen fica à direita do 0. Para interrogação e dois-pontos, procure o desenho na tecla e use o Shift.",
+        "O sinal vem colado na palavra anterior, e o espaço vem depois dele. Entre palavras, use um espaço só."
       ],
       "exemplo_dia_a_dia": "Para perguntar Tudo bem?, termine com a interrogação.",
       "falas_ceci": {
@@ -2356,56 +2191,7 @@
         {
           "trava": "Abrir e esquecer de fechar",
           "dica": "Ache o desenho do sinal. Se ele estiver em cima, segure o Shift. Abriu parênteses ou aspas? Lembre de fechar."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu digitar o ponto de interrogação usando o Shift?",
-        "reforco_se_travar": "Ache o desenho do sinal. Se ele estiver em cima, segure o Shift. Abriu parênteses ou aspas? Lembre de fechar."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t08.4",
-      "ordem": 37,
-      "parteNumero": 3,
-      "parteTitulo": "3. Escrever em português",
-      "area": "T08 Pontuação",
-      "areaCodigo": "T08",
-      "titulo": "Espaço no lugar certo",
-      "habilidades": [
-        {
-          "codigo": "T08.4",
-          "descricao": "Colocar o espaço depois do sinal, e não antes",
-          "nivel": "Meio",
-          "como_saber": "Site"
         },
-        {
-          "codigo": "T08.5",
-          "descricao": "Evitar espaços duplos ou sobrando no fim da linha",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue colocar o espaço depois do sinal, e não antes e evitar espaços duplos ou sobrando no fim da linha.",
-      "teoria": [
-        "O sinal vem colado na palavra anterior, e o espaço vem depois dele. Entre palavras, use um espaço só."
-      ],
-      "exemplo_dia_a_dia": "Escreva Oi, tudo bem? e não Oi , tudo bem ?",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: espaço no lugar certo.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Pense: palavra, sinal, espaço."
-      },
-      "travas": [
         {
           "trava": "Espaço antes da vírgula ou do ponto",
           "dica": "Pense: palavra, sinal, espaço."
@@ -2420,8 +2206,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Onde vai o espaço quando usamos ponto ou vírgula?",
         "reforco_se_travar": "Pense: palavra, sinal, espaço.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "depois",
@@ -2790,12 +2578,12 @@
     },
     {
       "id": "teclado-t10.3",
-      "ordem": 44,
+      "ordem": 27,
       "parteNumero": 3,
       "parteTitulo": "3. Escrever em português",
       "area": "T10 Símbolos do dia a dia",
       "areaCodigo": "T10",
-      "titulo": "Dinheiro, datas e números com sinais",
+      "titulo": "Símbolos do dia a dia, Shift, AltGr e sinais difíceis",
       "habilidades": [
         {
           "codigo": "T10.3",
@@ -2808,12 +2596,38 @@
           "descricao": "Digitar datas, horários, telefones e CPF com os separadores",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T10.5",
+          "descricao": "Digitar os símbolos da fileira de números com Shift",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T10.6",
+          "descricao": "Produzir símbolos com a tecla AltGr",
+          "nivel": "Avançado",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T10.7",
+          "descricao": "Achar um símbolo desconhecido pelo mapa de caracteres ou pelo teclado virtual",
+          "nivel": "Avançado",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T10.8",
+          "descricao": "Encontrar barra invertida, colchetes e chaves, que mudam de lugar entre layouts",
+          "nivel": "Avançado",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar valores e porcentagens: R$, %, vírgula decimal e digitar datas, horários, telefones e CPF com os separadores.",
+      "objetivo": "Ao final, a pessoa consegue digitar valores e porcentagens: R$, %, vírgula decimal e digitar datas, horários, telefones e CPF com os separadores. Ao final, a pessoa consegue digitar os símbolos da fileira de números com Shift e produzir símbolos com a tecla AltGr. Ao final, a pessoa consegue achar um símbolo desconhecido pelo mapa de caracteres ou pelo teclado virtual e encontrar barra invertida, colchetes e chaves, que mudam de lugar entre layouts.",
       "teoria": [
-        "Em R$, o R é maiúsculo e o cifrão é Shift com o 4. A vírgula separa os centavos. Datas usam barra, horários usam dois-pontos, telefones usam hífen e o CPF usa pontos e hífen."
+        "Em R$, o R é maiúsculo e o cifrão é Shift com o 4. A vírgula separa os centavos. Datas usam barra, horários usam dois-pontos, telefones usam hífen e o CPF usa pontos e hífen.",
+        "Os símbolos acima dos números saem com Shift. Algumas teclas têm um terceiro símbolo, que sai segurando o AltGr, à direita da barra de espaço.",
+        "Colchetes, chaves e barra invertida mudam de lugar conforme o teclado. Se não encontrar um símbolo, use o teclado virtual ou o Mapa de Caracteres do Windows."
       ],
       "exemplo_dia_a_dia": "R$ 12,50, 21/12/2026 e 14:30.",
       "falas_ceci": {
@@ -2830,68 +2644,7 @@
         {
           "trava": "Esquecer pontos, traços e barras",
           "dica": "Copie um modelo, um pedaço por vez. Alguns formulários colocam os pontos sozinhos."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em valores em reais (como R$ 10,50), qual sinal separa os centavos e como se faz o $?",
-        "reforco_se_travar": "Copie um modelo, um pedaço por vez. Alguns formulários colocam os pontos sozinhos.",
-        "confirmacao_alternativas": [
-          {
-            "id": "virgula-shift4",
-            "texto": "A vírgula separa os centavos, e o $ sai com Shift + 4",
-            "correta": true
-          },
-          {
-            "id": "ponto-alt",
-            "texto": "O ponto separa os centavos, e o $ sai com Alt + 4",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t10.5",
-      "ordem": 45,
-      "parteNumero": 3,
-      "parteTitulo": "3. Escrever em português",
-      "area": "T10 Símbolos do dia a dia",
-      "areaCodigo": "T10",
-      "titulo": "Shift e AltGr",
-      "habilidades": [
-        {
-          "codigo": "T10.5",
-          "descricao": "Digitar os símbolos da fileira de números com Shift",
-          "nivel": "Meio",
-          "como_saber": "Site"
         },
-        {
-          "codigo": "T10.6",
-          "descricao": "Produzir símbolos com a tecla AltGr",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar os símbolos da fileira de números com Shift e produzir símbolos com a tecla AltGr.",
-      "teoria": [
-        "Os símbolos acima dos números saem com Shift. Algumas teclas têm um terceiro símbolo, que sai segurando o AltGr, à direita da barra de espaço."
-      ],
-      "exemplo_dia_a_dia": "AltGr com a tecla E costuma fazer o sinal de grau, usado em 25°.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: shift e AltGr.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Símbolo em cima: Shift. Símbolo pequeno no canto direito: AltGr."
-      },
-      "travas": [
         {
           "trava": "Não saber qual símbolo pertence a qual número",
           "dica": "Símbolo em cima: Shift. Símbolo pequeno no canto direito: AltGr."
@@ -2899,68 +2652,7 @@
         {
           "trava": "Não saber que a AltGr existe ou como usá-la",
           "dica": "Símbolo em cima: Shift. Símbolo pequeno no canto direito: AltGr."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Quando uma tecla tem um terceiro desenho no canto inferior direito, qual tecla ajudante você usa?",
-        "reforco_se_travar": "Símbolo em cima: Shift. Símbolo pequeno no canto direito: AltGr.",
-        "confirmacao_alternativas": [
-          {
-            "id": "altgr",
-            "texto": "AltGr (à direita da barra de espaço)",
-            "correta": true
-          },
-          {
-            "id": "capslock",
-            "texto": "Caps Lock",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t10.7",
-      "ordem": 46,
-      "parteNumero": 3,
-      "parteTitulo": "3. Escrever em português",
-      "area": "T10 Símbolos do dia a dia",
-      "areaCodigo": "T10",
-      "titulo": "Símbolos difíceis de achar",
-      "habilidades": [
-        {
-          "codigo": "T10.7",
-          "descricao": "Achar um símbolo desconhecido pelo mapa de caracteres ou pelo teclado virtual",
-          "nivel": "Avançado",
-          "como_saber": "Pessoa"
         },
-        {
-          "codigo": "T10.8",
-          "descricao": "Encontrar barra invertida, colchetes e chaves, que mudam de lugar entre layouts",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue achar um símbolo desconhecido pelo mapa de caracteres ou pelo teclado virtual e encontrar barra invertida, colchetes e chaves, que mudam de lugar entre layouts.",
-      "teoria": [
-        "Colchetes, chaves e barra invertida mudam de lugar conforme o teclado. Se não encontrar um símbolo, use o teclado virtual ou o Mapa de Caracteres do Windows."
-      ],
-      "exemplo_dia_a_dia": "Pesquisar o nome no menu Iniciar ajuda a abrir o Mapa de Caracteres.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: símbolos difíceis de achar.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Procure o desenho nas bordas do teclado. Se não achar, peça ajuda: não é preciso decorar."
-      },
-      "travas": [
         {
           "trava": "Desistir ao não achar o símbolo no teclado",
           "dica": "Procure o desenho nas bordas do teclado. Se não achar, peça ajuda: não é preciso decorar."
@@ -2975,17 +2667,19 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Se você não encontra um símbolo no teclado, o que pode ajudar?",
-        "reforco_se_travar": "Procure o desenho nas bordas do teclado. Se não achar, peça ajuda: não é preciso decorar.",
+        "sinais": [],
+        "confirmacao_pergunta": "Em valores em reais (como R$ 10,50), qual sinal separa os centavos e como se faz o $?",
+        "reforco_se_travar": "Copie um modelo, um pedaço por vez. Alguns formulários colocam os pontos sozinhos.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
-            "id": "teclado-virtual",
-            "texto": "Abrir o Teclado Virtual ou o Mapa de Caracteres do Windows",
+            "id": "virgula-shift4",
+            "texto": "A vírgula separa os centavos, e o $ sai com Shift + 4",
             "correta": true
           },
           {
-            "id": "desistir",
-            "texto": "Não tem jeito, só trocando o computador",
+            "id": "ponto-alt",
+            "texto": "O ponto separa os centavos, e o $ sai com Alt + 4",
             "correta": false
           }
         ]
@@ -3123,12 +2817,12 @@
     },
     {
       "id": "teclado-t11.5",
-      "ordem": 49,
+      "ordem": 30,
       "parteNumero": 3,
       "parteTitulo": "3. Escrever em português",
       "area": "T11 Números",
       "areaCodigo": "T11",
-      "titulo": "Contas e decimais",
+      "titulo": "Contas, decimais e números compridos",
       "habilidades": [
         {
           "codigo": "T11.5",
@@ -3141,12 +2835,19 @@
           "descricao": "Digitar o separador decimal conforme a configuração, vírgula ou ponto",
           "nivel": "Meio",
           "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T11.6",
+          "descricao": "Digitar sequências longas de números sem perder a ordem",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue usar as teclas de operação do teclado numérico: +, -, \\*, / e Enter e digitar o separador decimal conforme a configuração, vírgula ou ponto.",
+      "objetivo": "Ao final, a pessoa consegue usar as teclas de operação do teclado numérico: +, -, \\*, / e Enter e digitar o separador decimal conforme a configuração, vírgula ou ponto. Ao final, a pessoa consegue digitar sequências longas de números sem perder a ordem.",
       "teoria": [
-        "Ao redor dos números ficam + (somar), - (subtrair), \\* (multiplicar), / (dividir) e Enter. A tecla decimal pode escrever vírgula ou ponto, conforme a configuração."
+        "Ao redor dos números ficam + (somar), - (subtrair), \\* (multiplicar), / (dividir) e Enter. A tecla decimal pode escrever vírgula ou ponto, conforme a configuração.",
+        "Em sequências longas, digite em grupos de três ou quatro e confira cada grupo."
       ],
       "exemplo_dia_a_dia": "Na Calculadora do computador, digite 2 + 3 e aperte Enter.",
       "falas_ceci": {
@@ -3163,62 +2864,7 @@
         {
           "trava": "O teclado numérico dá ponto ou vírgula conforme a configuração do sistema e o aluno estranha",
           "dica": "Faça uma conta pequena e confira na tela cada tecla apertada."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "No teclado numérico, qual símbolo representa a multiplicação?",
-        "reforco_se_travar": "Faça uma conta pequena e confira na tela cada tecla apertada.",
-        "confirmacao_alternativas": [
-          {
-            "id": "asterisco",
-            "texto": "O asterisco (*)",
-            "correta": true
-          },
-          {
-            "id": "x",
-            "texto": "A letra X",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t11.6",
-      "ordem": 50,
-      "parteNumero": 3,
-      "parteTitulo": "3. Escrever em português",
-      "area": "T11 Números",
-      "areaCodigo": "T11",
-      "titulo": "Números compridos",
-      "habilidades": [
-        {
-          "codigo": "T11.6",
-          "descricao": "Digitar sequências longas de números sem perder a ordem",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar sequências longas de números sem perder a ordem.",
-      "teoria": [
-        "Em sequências longas, digite em grupos de três ou quatro e confira cada grupo."
-      ],
-      "exemplo_dia_a_dia": "Um telefone fica mais fácil em partes do que de uma vez.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: números compridos.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Diga o grupo em voz baixa, digite e compare. Com senhas e documentos, não fale alto perto de outras pessoas."
-      },
-      "travas": [
+        },
         {
           "trava": "Trocar dígitos de lugar",
           "dica": "Diga o grupo em voz baixa, digite e compare. Com senhas e documentos, não fale alto perto de outras pessoas."
@@ -3229,17 +2875,19 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Qual dica ajuda a não errar ao digitar números compridos (como CPF ou código de barras)?",
-        "reforco_se_travar": "Diga o grupo em voz baixa, digite e compare. Com senhas e documentos, não fale alto perto de outras pessoas.",
+        "sinais": [],
+        "confirmacao_pergunta": "No teclado numérico, qual símbolo representa a multiplicação?",
+        "reforco_se_travar": "Faça uma conta pequena e confira na tela cada tecla apertada.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
-            "id": "grupos",
-            "texto": "Digitar em grupos de 3 ou 4 números e ir conferindo",
+            "id": "asterisco",
+            "texto": "O asterisco (*)",
             "correta": true
           },
           {
-            "id": "sem-olhar",
-            "texto": "Digitar tudo de uma vez sem conferir na tela",
+            "id": "x",
+            "texto": "A letra X",
             "correta": false
           }
         ]
@@ -3365,12 +3013,12 @@
     },
     {
       "id": "teclado-t13.5",
-      "ordem": 53,
+      "ordem": 33,
       "parteNumero": 4,
       "parteTitulo": "4. Corrigir e editar",
       "area": "T13 Apagar e corrigir",
       "areaCodigo": "T13",
-      "titulo": "Corrigir só o necessário",
+      "titulo": "Corrigir só o necessário, apagar palavra, Tab e Enter",
       "habilidades": [
         {
           "codigo": "T13.5",
@@ -3383,12 +3031,32 @@
           "descricao": "Inserir uma letra esquecida no meio da palavra",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T13.7",
+          "descricao": "Apagar uma palavra inteira com Ctrl e Backspace",
+          "nivel": "Avançado",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T13.8",
+          "descricao": "Usar Tab para recuar o início de um parágrafo",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T13.9",
+          "descricao": "Distinguir o Enter que confirma (enviar) do Enter que muda de linha",
+          "nivel": "Meio",
+          "como_saber": "Site + pergunta"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue notar o erro e corrigir sem reescrever tudo e inserir uma letra esquecida no meio da palavra.",
+      "objetivo": "Ao final, a pessoa consegue notar o erro e corrigir sem reescrever tudo e inserir uma letra esquecida no meio da palavra. Ao final, a pessoa consegue apagar uma palavra inteira com Ctrl e Backspace. Ao final, a pessoa consegue usar Tab para recuar o início de um parágrafo e distinguir o Enter que confirma (enviar) do Enter que muda de linha.",
       "teoria": [
-        "Não precisa apagar tudo. Leve o cursor até o erro, com um clique ou com as setas, e mude só aquela letra. Se faltou uma letra, ponha o cursor no lugar dela e digite."
+        "Não precisa apagar tudo. Leve o cursor até o erro, com um clique ou com as setas, e mude só aquela letra. Se faltou uma letra, ponha o cursor no lugar dela e digite.",
+        "Segure o Ctrl e aperte o Backspace. A palavra antes do cursor é apagada de uma vez.",
+        "Em editores de texto, o Tab cria um recuo no começo do parágrafo. Em formulários, ele pula para o próximo campo. Em muitos programas de conversa, o Enter envia a mensagem; para só mudar de linha, costuma-se usar Shift + Enter."
       ],
       "exemplo_dia_a_dia": "Em caa, clique entre os dois as e digite s para formar casa.",
       "falas_ceci": {
@@ -3405,6 +3073,18 @@
         {
           "trava": "Posicionar a barra no lugar errado e escrever fora do ponto",
           "dica": "Primeiro leve a barrinha ao lugar. Confira. Depois corrija."
+        },
+        {
+          "trava": "Não conhecer a combinação",
+          "dica": "Se ainda for difícil, use só o Backspace, letra por letra. O resultado é o mesmo."
+        },
+        {
+          "trava": "Em alguns programas o Tab muda de campo em vez de recuar",
+          "dica": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar."
+        },
+        {
+          "trava": "Enviar uma mensagem incompleta ao apertar Enter",
+          "dica": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar."
         }
       ],
       "demonstracao": null,
@@ -3412,8 +3092,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Quando percebe um erro de uma letra no meio de uma frase, o que é mais rápido fazer?",
         "reforco_se_travar": "Primeiro leve a barrinha ao lugar. Confira. Depois corrija.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "cursor-erro",
@@ -3433,141 +3115,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t13.7",
-      "ordem": 54,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T13 Apagar e corrigir",
-      "areaCodigo": "T13",
-      "titulo": "Apagar uma palavra",
-      "habilidades": [
-        {
-          "codigo": "T13.7",
-          "descricao": "Apagar uma palavra inteira com Ctrl e Backspace",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue apagar uma palavra inteira com Ctrl e Backspace.",
-      "teoria": [
-        "Segure o Ctrl e aperte o Backspace. A palavra antes do cursor é apagada de uma vez."
-      ],
-      "exemplo_dia_a_dia": "Útil quando você escreveu a palavra errada inteira.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: apagar uma palavra.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Se ainda for difícil, use só o Backspace, letra por letra. O resultado é o mesmo."
-      },
-      "travas": [
-        {
-          "trava": "Não conhecer a combinação",
-          "dica": "Se ainda for difícil, use só o Backspace, letra por letra. O resultado é o mesmo."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Qual combinação apaga uma palavra inteira antes do cursor de uma só vez?",
-        "reforco_se_travar": "Se ainda for difícil, use só o Backspace, letra por letra. O resultado é o mesmo.",
-        "confirmacao_alternativas": [
-          {
-            "id": "ctrl-backspace",
-            "texto": "Ctrl + Backspace",
-            "correta": true
-          },
-          {
-            "id": "shift-espaco",
-            "texto": "Shift + Barra de espaço",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t13.8",
-      "ordem": 55,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T13 Apagar e corrigir",
-      "areaCodigo": "T13",
-      "titulo": "Tab e Enter que envia",
-      "habilidades": [
-        {
-          "codigo": "T13.8",
-          "descricao": "Usar Tab para recuar o início de um parágrafo",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T13.9",
-          "descricao": "Distinguir o Enter que confirma (enviar) do Enter que muda de linha",
-          "nivel": "Meio",
-          "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue usar Tab para recuar o início de um parágrafo e distinguir o Enter que confirma (enviar) do Enter que muda de linha.",
-      "teoria": [
-        "Em editores de texto, o Tab cria um recuo no começo do parágrafo. Em formulários, ele pula para o próximo campo. Em muitos programas de conversa, o Enter envia a mensagem; para só mudar de linha, costuma-se usar Shift + Enter."
-      ],
-      "exemplo_dia_a_dia": "Antes de apertar Enter numa conversa, releia a mensagem.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: tab e Enter que envia.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar."
-      },
-      "travas": [
-        {
-          "trava": "Em alguns programas o Tab muda de campo em vez de recuar",
-          "dica": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar."
-        },
-        {
-          "trava": "Enviar uma mensagem incompleta ao apertar Enter",
-          "dica": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em programas de conversa (como WhatsApp Web), o que costuma acontecer ao apertar Enter e como só pular de linha?",
-        "reforco_se_travar": "Pergunte: estou escrevendo um documento ou uma mensagem? Na mensagem, o Enter pode enviar.",
-        "confirmacao_alternativas": [
-          {
-            "id": "shift-enter",
-            "texto": "Enter envia a mensagem; Shift + Enter pula de linha sem enviar",
-            "correta": true
-          },
-          {
-            "id": "tab",
-            "texto": "Enter sempre pula de linha e nunca envia",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t14.1",
-      "ordem": 56,
+      "ordem": 34,
       "parteNumero": 4,
       "parteTitulo": "4. Corrigir e editar",
       "area": "T14 Andar e selecionar no texto",
       "areaCodigo": "T14",
-      "titulo": "Setas e saltos",
+      "titulo": "Andar no texto com setas e saltos com Ctrl",
       "habilidades": [
         {
           "codigo": "T14.1",
@@ -3586,12 +3140,25 @@
           "descricao": "Subir e descer uma tela inteira com Page Up e Page Down",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T14.4",
+          "descricao": "Andar de palavra em palavra com Ctrl e as setas",
+          "nivel": "Avançado",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T14.5",
+          "descricao": "Ir ao começo e ao fim do texto com Ctrl e Home ou End",
+          "nivel": "Avançado",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue mover a barra com as setas; ir ao começo e ao fim da linha com Home e End e subir e descer uma tela inteira com Page Up e Page Down.",
+      "objetivo": "Ao final, a pessoa consegue mover a barra com as setas; ir ao começo e ao fim da linha com Home e End e subir e descer uma tela inteira com Page Up e Page Down. Ao final, a pessoa consegue andar de palavra em palavra com Ctrl e as setas e ir ao começo e ao fim do texto com Ctrl e Home ou End.",
       "teoria": [
-        "As setas movem o cursor sem apagar. Home vai ao começo da linha e End ao fim. Page Up e Page Down sobem e descem uma tela."
+        "As setas movem o cursor sem apagar. Home vai ao começo da linha e End ao fim. Page Up e Page Down sobem e descem uma tela.",
+        "Ctrl com as setas para os lados pula de palavra em palavra. Ctrl com Home vai ao começo do texto e Ctrl com End vai ao fim."
       ],
       "exemplo_dia_a_dia": "As setas são passos; Home, End e as teclas de página são saltos.",
       "falas_ceci": {
@@ -3612,6 +3179,10 @@
         {
           "trava": "Passar do ponto",
           "dica": "Comece só com as setas, um toque por vez. Em notebooks, Home e End podem precisar da tecla Fn."
+        },
+        {
+          "trava": "Não conhecer a combinação",
+          "dica": "Segure o Ctrl primeiro, toque a outra tecla e solte."
         }
       ],
       "demonstracao": null,
@@ -3619,8 +3190,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Para onde a tecla Home leva o cursor no texto?",
         "reforco_se_travar": "Comece só com as setas, um toque por vez. Em notebooks, Home e End podem precisar da tecla Fn.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "comeco-linha",
@@ -3640,78 +3213,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t14.4",
-      "ordem": 57,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T14 Andar e selecionar no texto",
-      "areaCodigo": "T14",
-      "titulo": "Saltos com Ctrl",
-      "habilidades": [
-        {
-          "codigo": "T14.4",
-          "descricao": "Andar de palavra em palavra com Ctrl e as setas",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T14.5",
-          "descricao": "Ir ao começo e ao fim do texto com Ctrl e Home ou End",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue andar de palavra em palavra com Ctrl e as setas e ir ao começo e ao fim do texto com Ctrl e Home ou End.",
-      "teoria": [
-        "Ctrl com as setas para os lados pula de palavra em palavra. Ctrl com Home vai ao começo do texto e Ctrl com End vai ao fim."
-      ],
-      "exemplo_dia_a_dia": "Em uma carta longa, Ctrl + End leva direto ao final.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: saltos com Ctrl.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Segure o Ctrl primeiro, toque a outra tecla e solte."
-      },
-      "travas": [
-        {
-          "trava": "Não conhecer a combinação",
-          "dica": "Segure o Ctrl primeiro, toque a outra tecla e solte."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "O que acontece quando você segura Ctrl e aperta a seta para a direita?",
-        "reforco_se_travar": "Segure o Ctrl primeiro, toque a outra tecla e solte.",
-        "confirmacao_alternativas": [
-          {
-            "id": "palavra",
-            "texto": "O cursor pula de palavra em palavra",
-            "correta": true
-          },
-          {
-            "id": "fecha",
-            "texto": "O programa fecha imediatamente",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t14.6",
-      "ordem": 58,
+      "ordem": 35,
       "parteNumero": 4,
       "parteTitulo": "4. Corrigir e editar",
       "area": "T14 Andar e selecionar no texto",
       "areaCodigo": "T14",
-      "titulo": "Selecionar",
+      "titulo": "Selecionar texto e o que fazer com a seleção",
       "habilidades": [
         {
           "codigo": "T14.6",
@@ -3724,12 +3232,25 @@
           "descricao": "Selecionar uma palavra, uma linha ou o texto todo pelo teclado",
           "nivel": "Avançado",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T14.8",
+          "descricao": "Substituir o trecho selecionado digitando por cima",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T14.9",
+          "descricao": "Cancelar uma seleção",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue selecionar um trecho com Shift e as setas e selecionar uma palavra, uma linha ou o texto todo pelo teclado.",
+      "objetivo": "Ao final, a pessoa consegue selecionar um trecho com Shift e as setas e selecionar uma palavra, uma linha ou o texto todo pelo teclado. Ao final, a pessoa consegue substituir o trecho selecionado digitando por cima e cancelar uma seleção.",
       "teoria": [
-        "Segurando Shift e usando as setas, o texto fica marcado. Ctrl + Shift + seta marca uma palavra por vez. Shift + End marca até o fim da linha."
+        "Segurando Shift e usando as setas, o texto fica marcado. Ctrl + Shift + seta marca uma palavra por vez. Shift + End marca até o fim da linha.",
+        "Com um trecho marcado, o que você digitar entra no lugar dele. Para desmarcar sem mudar nada, aperte uma seta sem o Shift ou clique em outro ponto."
       ],
       "exemplo_dia_a_dia": "É como passar um marca-texto.",
       "falas_ceci": {
@@ -3746,6 +3267,14 @@
         {
           "trava": "Selecionar demais ou de menos",
           "dica": "Não solte o Shift enquanto marca. Comece marcando três letras."
+        },
+        {
+          "trava": "Apagar um trecho sem querer ao digitar com ele selecionado",
+          "dica": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta."
+        },
+        {
+          "trava": "Continuar digitando sem notar que há algo selecionado",
+          "dica": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta."
         }
       ],
       "demonstracao": null,
@@ -3753,8 +3282,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Qual tecla você segura junto com as setas para marcar (selecionar) um trecho de texto?",
         "reforco_se_travar": "Não solte o Shift enquanto marca. Comece marcando três letras.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "shift",
@@ -3774,82 +3305,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t14.8",
-      "ordem": 59,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T14 Andar e selecionar no texto",
-      "areaCodigo": "T14",
-      "titulo": "O que fazer com a seleção",
-      "habilidades": [
-        {
-          "codigo": "T14.8",
-          "descricao": "Substituir o trecho selecionado digitando por cima",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T14.9",
-          "descricao": "Cancelar uma seleção",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue substituir o trecho selecionado digitando por cima e cancelar uma seleção.",
-      "teoria": [
-        "Com um trecho marcado, o que você digitar entra no lugar dele. Para desmarcar sem mudar nada, aperte uma seta sem o Shift ou clique em outro ponto."
-      ],
-      "exemplo_dia_a_dia": "Para trocar uma data, marque a antiga e digite a nova.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: o que fazer com a seleção.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta."
-      },
-      "travas": [
-        {
-          "trava": "Apagar um trecho sem querer ao digitar com ele selecionado",
-          "dica": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta."
-        },
-        {
-          "trava": "Continuar digitando sem notar que há algo selecionado",
-          "dica": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Se um trecho do texto está marcado (selecionado) e você apertar uma letra sem querer, o que acontece?",
-        "reforco_se_travar": "O texto sumiu ao digitar? Aperte Ctrl + Z para trazer de volta.",
-        "confirmacao_alternativas": [
-          {
-            "id": "substitui",
-            "texto": "A letra nova entra no lugar do trecho marcado (que pode ser recuperado com Ctrl + Z)",
-            "correta": true
-          },
-          {
-            "id": "nada",
-            "texto": "Nada muda no texto",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t21.1",
-      "ordem": 60,
+      "ordem": 36,
       "parteNumero": 4,
       "parteTitulo": "4. Corrigir e editar",
       "area": "T21 Quando o teclado muda",
       "areaCodigo": "T21",
-      "titulo": "Modos ligados e tecla presa",
+      "titulo": "Modos ligados, tecla presa, texto no lugar errado e tela lenta",
       "habilidades": [
         {
           "codigo": "T21.1",
@@ -3862,64 +3324,7 @@
           "descricao": "Recuperar de uma tecla presa ou repetindo",
           "nivel": "Meio",
           "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue perceber que Caps Lock, Num Lock ou Insert mudaram o comportamento do teclado e recuperar de uma tecla presa ou repetindo.",
-      "teoria": [
-        "Caps Lock, Num Lock e Insert mudam o que as teclas fazem. Se uma letra se repete sem parar, aperte e solte a mesma tecla e veja se há algo encostado no teclado."
-      ],
-      "exemplo_dia_a_dia": "Um livro apoiado sobre o teclado pode encher a tela de letras.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: modos ligados e tecla presa.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
-      },
-      "travas": [
-        {
-          "trava": "Não notar a luz ou o modo",
-          "dica": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
         },
-        {
-          "trava": "Apertar várias vezes enquanto a tela enche de letras",
-          "dica": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Se todas as letras começaram a sair MAIÚSCULAS sem você querer, qual luzinha/tecla vale conferir?",
-        "reforco_se_travar": "Olhe primeiro as luzes e depois se há algo sobre as teclas.",
-        "confirmacao_alternativas": [
-          {
-            "id": "capslock",
-            "texto": "Caps Lock",
-            "correta": true
-          },
-          {
-            "id": "esc",
-            "texto": "Esc",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t21.3",
-      "ordem": 61,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T21 Quando o teclado muda",
-      "areaCodigo": "T21",
-      "titulo": "Texto no lugar errado, tela lenta e calma ao conferir",
-      "habilidades": [
         {
           "codigo": "T21.3",
           "descricao": "Perceber que está digitando no lugar errado e corrigir",
@@ -3946,19 +3351,28 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue perceber que está digitando no lugar errado e corrigir e perceber que a tela não responde antes de repetir as teclas. Ao final, a pessoa consegue manter a calma diante de um erro e seguir um caminho de recuperação e conferir o que foi digitado antes de enviar ou confirmar.",
+      "objetivo": "Ao final, a pessoa consegue perceber que Caps Lock, Num Lock ou Insert mudaram o comportamento do teclado e recuperar de uma tecla presa ou repetindo. Ao final, a pessoa consegue perceber que está digitando no lugar errado e corrigir e perceber que a tela não responde antes de repetir as teclas. Ao final, a pessoa consegue manter a calma diante de um erro e seguir um caminho de recuperação e conferir o que foi digitado antes de enviar ou confirmar.",
       "teoria": [
+        "Caps Lock, Num Lock e Insert mudam o que as teclas fazem. Se uma letra se repete sem parar, aperte e solte a mesma tecla e veja se há algo encostado no teclado.",
         "Pare assim que perceber que o texto foi para outro lugar, apague e clique no campo certo. Se a tela não responder, espere um pouco antes de apertar de novo.",
         "A maioria dos erros tem conserto. Pare, olhe a tela e tente uma ação por vez. Antes de enviar, releia."
       ],
-      "exemplo_dia_a_dia": "É como o elevador: apertar muitas vezes não o faz chegar antes. Antes de mandar uma mensagem, confira o nome de quem vai receber e o que escreveu.",
+      "exemplo_dia_a_dia": "Um livro apoiado sobre o teclado pode encher a tela de letras.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: texto no lugar errado, tela lenta e calma ao conferir.",
+        "abertura": "Vamos ver com calma: modos ligados e tecla presa.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Pare, olhe o cursor e só então continue."
+        "travou": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
       },
       "travas": [
+        {
+          "trava": "Não notar a luz ou o modo",
+          "dica": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
+        },
+        {
+          "trava": "Apertar várias vezes enquanto a tela enche de letras",
+          "dica": "Olhe primeiro as luzes e depois se há algo sobre as teclas."
+        },
         {
           "trava": "Continuar escrevendo em um campo ou janela errados",
           "dica": "Pare, olhe o cursor e só então continue."
@@ -3981,17 +3395,19 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Se o computador ficou lento e nada apareceu na hora que você digitou, o que é melhor fazer?",
-        "reforco_se_travar": "Pare, olhe o cursor e só então continue.",
+        "sinais": [],
+        "confirmacao_pergunta": "Se todas as letras começaram a sair MAIÚSCULAS sem você querer, qual luzinha/tecla vale conferir?",
+        "reforco_se_travar": "Olhe primeiro as luzes e depois se há algo sobre as teclas.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
-            "id": "esperar",
-            "texto": "Esperar alguns segundos antes de apertar de novo, para não repetir comandos",
+            "id": "capslock",
+            "texto": "Caps Lock",
             "correta": true
           },
           {
-            "id": "apertar-muito",
-            "texto": "Apertar várias teclas rápido até aparecer",
+            "id": "esc",
+            "texto": "Esc",
             "correta": false
           }
         ]
@@ -4060,72 +3476,19 @@
     },
     {
       "id": "teclado-t15.1",
-      "ordem": 64,
+      "ordem": 38,
       "parteNumero": 5,
       "parteTitulo": "5. Atalhos, teclas especiais e navegação",
       "area": "T15 Atalhos",
       "areaCodigo": "T15",
-      "titulo": "O que é um atalho",
+      "titulo": "O que é um atalho, copiar, colar e recortar",
       "habilidades": [
         {
           "codigo": "T15.1",
           "descricao": "Entender o que é um atalho e ler “Ctrl + C”: segurar a primeira tecla e apertar a segunda",
           "nivel": "Meio",
           "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue entender o que é um atalho e ler “Ctrl + C”: segurar a primeira tecla e apertar a segunda.",
-      "teoria": [
-        "Atalho é uma combinação de teclas que dá um comando. Segure a primeira, aperte a segunda e solte."
-      ],
-      "exemplo_dia_a_dia": "É um caminho mais curto para algo que você faria com o mouse.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: o que é um atalho.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Faça devagar: segura, toca, solta."
-      },
-      "travas": [
-        {
-          "trava": "Apertar uma depois da outra e soltar",
-          "dica": "Faça devagar: segura, toca, solta."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Como se executa um atalho como Ctrl + C?",
-        "reforco_se_travar": "Faça devagar: segura, toca, solta.",
-        "confirmacao_alternativas": [
-          {
-            "id": "segurar",
-            "texto": "Segura a primeira tecla (Ctrl), dá um toque na segunda (C) e solta as duas",
-            "correta": true
-          },
-          {
-            "id": "uma-por-vez",
-            "texto": "Aperta Ctrl, solta, e só depois aperta C",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t15.2",
-      "ordem": 65,
-      "parteNumero": 5,
-      "parteTitulo": "5. Atalhos, teclas especiais e navegação",
-      "area": "T15 Atalhos",
-      "areaCodigo": "T15",
-      "titulo": "Copiar, colar e recortar",
-      "habilidades": [
+        },
         {
           "codigo": "T15.2",
           "descricao": "Copiar e colar com Ctrl + C e Ctrl + V",
@@ -4140,18 +3503,23 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue copiar e colar com Ctrl + C e Ctrl + V e recortar com Ctrl + X.",
+      "objetivo": "Ao final, a pessoa consegue entender o que é um atalho e ler “Ctrl + C”: segurar a primeira tecla e apertar a segunda. Ao final, a pessoa consegue copiar e colar com Ctrl + C e Ctrl + V e recortar com Ctrl + X.",
       "teoria": [
+        "Atalho é uma combinação de teclas que dá um comando. Segure a primeira, aperte a segunda e solte.",
         "Primeiro selecione o trecho. Ctrl + C copia e o original continua. Ctrl + X recorta e o original sai. Depois clique no destino e use Ctrl + V para colar."
       ],
-      "exemplo_dia_a_dia": "Copiar é fazer uma fotocópia. Recortar é usar a tesoura.",
+      "exemplo_dia_a_dia": "É um caminho mais curto para algo que você faria com o mouse.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: copiar, colar e recortar.",
+        "abertura": "Vamos ver com calma: o que é um atalho.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Siga a ordem: marcar, copiar, clicar no lugar, colar."
+        "travou": "Faça devagar: segura, toca, solta."
       },
       "travas": [
+        {
+          "trava": "Apertar uma depois da outra e soltar",
+          "dica": "Faça devagar: segura, toca, solta."
+        },
         {
           "trava": "Copiar sem ter selecionado antes",
           "dica": "Siga a ordem: marcar, copiar, clicar no lugar, colar."
@@ -4170,8 +3538,22 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu usar o atalho Ctrl + C?",
-        "reforco_se_travar": "Siga a ordem: marcar, copiar, clicar no lugar, colar."
+        "sinais": [],
+        "confirmacao_pergunta": "Como se executa um atalho como Ctrl + C?",
+        "reforco_se_travar": "Faça devagar: segura, toca, solta.",
+        "avancar_quando": null,
+        "confirmacao_alternativas": [
+          {
+            "id": "segurar",
+            "texto": "Segura a primeira tecla (Ctrl), dá um toque na segunda (C) e solta as duas",
+            "correta": true
+          },
+          {
+            "id": "uma-por-vez",
+            "texto": "Aperta Ctrl, solta, e só depois aperta C",
+            "correta": false
+          }
+        ]
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -4539,12 +3921,12 @@
     },
     {
       "id": "teclado-t17.1",
-      "ordem": 73,
+      "ordem": 44,
       "parteNumero": 5,
       "parteTitulo": "5. Atalhos, teclas especiais e navegação",
       "area": "T17 Navegar com o teclado",
       "areaCodigo": "T17",
-      "titulo": "Tab e destaque",
+      "titulo": "Navegar com Tab, destaque, ativar e marcar",
       "habilidades": [
         {
           "codigo": "T17.1",
@@ -4557,12 +3939,25 @@
           "descricao": "Reconhecer onde está o foco (o contorno destacado) ao navegar com Tab",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T17.2",
+          "descricao": "Ativar um botão ou link com Enter ou com a barra de espaço",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T17.3",
+          "descricao": "Marcar uma caixa de seleção com a barra de espaço",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue pular entre campos de um formulário com Tab e voltar com Shift e Tab e reconhecer onde está o foco (o contorno destacado) ao navegar com Tab.",
+      "objetivo": "Ao final, a pessoa consegue pular entre campos de um formulário com Tab e voltar com Shift e Tab e reconhecer onde está o foco (o contorno destacado) ao navegar com Tab. Ao final, a pessoa consegue ativar um botão ou link com Enter ou com a barra de espaço e marcar uma caixa de seleção com a barra de espaço.",
       "teoria": [
-        "Tab vai para o próximo campo ou botão e Shift + Tab volta. Um contorno mostra onde você está."
+        "Tab vai para o próximo campo ou botão e Shift + Tab volta. Um contorno mostra onde você está.",
+        "Enter abre links e aciona botões. A barra de espaço também aciona botões e marca ou desmarca caixinhas."
       ],
       "exemplo_dia_a_dia": "Num cadastro, digite o nome, aperte Tab e digite o e-mail.",
       "falas_ceci": {
@@ -4583,68 +3978,7 @@
         {
           "trava": "Não ver o contorno e se perder",
           "dica": "Depois de cada Tab, pare e procure o contorno."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em um formulário, qual tecla avança para o próximo campo e qual volta para o anterior?",
-        "reforco_se_travar": "Depois de cada Tab, pare e procure o contorno.",
-        "confirmacao_alternativas": [
-          {
-            "id": "tab-shift",
-            "texto": "Tab avança e Shift + Tab volta",
-            "correta": true
-          },
-          {
-            "id": "enter-esc",
-            "texto": "Enter volta e Esc avança",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t17.2",
-      "ordem": 74,
-      "parteNumero": 5,
-      "parteTitulo": "5. Atalhos, teclas especiais e navegação",
-      "area": "T17 Navegar com o teclado",
-      "areaCodigo": "T17",
-      "titulo": "Ativar e marcar",
-      "habilidades": [
-        {
-          "codigo": "T17.2",
-          "descricao": "Ativar um botão ou link com Enter ou com a barra de espaço",
-          "nivel": "Meio",
-          "como_saber": "Site"
         },
-        {
-          "codigo": "T17.3",
-          "descricao": "Marcar uma caixa de seleção com a barra de espaço",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue ativar um botão ou link com Enter ou com a barra de espaço e marcar uma caixa de seleção com a barra de espaço.",
-      "teoria": [
-        "Enter abre links e aciona botões. A barra de espaço também aciona botões e marca ou desmarca caixinhas."
-      ],
-      "exemplo_dia_a_dia": "Para marcar Li e aceito, chegue com Tab e aperte espaço. Antes, leia o que está aceitando.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: ativar e marcar.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Caixinha: espaço. Link: Enter."
-      },
-      "travas": [
         {
           "trava": "Não saber qual das duas teclas vale em cada caso",
           "dica": "Caixinha: espaço. Link: Enter."
@@ -4659,17 +3993,19 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Quando um botão ou caixinha de seleção está em destaque na tela, quais teclas podem acioná-lo?",
-        "reforco_se_travar": "Caixinha: espaço. Link: Enter.",
+        "sinais": [],
+        "confirmacao_pergunta": "Em um formulário, qual tecla avança para o próximo campo e qual volta para o anterior?",
+        "reforco_se_travar": "Depois de cada Tab, pare e procure o contorno.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
-            "id": "enter-espaco",
-            "texto": "Enter (botões/links) e Barra de espaço (botões e caixinhas)",
+            "id": "tab-shift",
+            "texto": "Tab avança e Shift + Tab volta",
             "correta": true
           },
           {
-            "id": "shift-ctrl",
-            "texto": "Apenas Shift ou Ctrl",
+            "id": "enter-esc",
+            "texto": "Enter volta e Esc avança",
             "correta": false
           }
         ]
@@ -4998,12 +4334,12 @@
     },
     {
       "id": "teclado-t19.1",
-      "ordem": 82,
+      "ordem": 49,
       "parteNumero": 7,
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T19 No dia a dia",
       "areaCodigo": "T19",
-      "titulo": "Mensagem e e-mail",
+      "titulo": "No dia a dia: mensagens, e-mail, pesquisa e formulário",
       "habilidades": [
         {
           "codigo": "T19.1",
@@ -5016,12 +4352,25 @@
           "descricao": "Escrever e enviar um e-mail: destinatário, assunto e texto",
           "nivel": "Meio",
           "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T19.3",
+          "descricao": "Pesquisar na internet: digitar na barra de busca e apertar Enter",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T19.4",
+          "descricao": "Preencher um formulário: nome, endereço, data e telefone",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue escrever uma mensagem curta e escrever e enviar um e-mail: destinatário, assunto e texto.",
+      "objetivo": "Ao final, a pessoa consegue escrever uma mensagem curta e escrever e enviar um e-mail: destinatário, assunto e texto. Ao final, a pessoa consegue pesquisar na internet: digitar na barra de busca e apertar Enter e preencher um formulário: nome, endereço, data e telefone.",
       "teoria": [
-        "Na mensagem, escreva, releia e envie. No e-mail, preencha três lugares: para quem vai, o assunto e o texto."
+        "Na mensagem, escreva, releia e envie. No e-mail, preencha três lugares: para quem vai, o assunto e o texto.",
+        "Para pesquisar, clique na barra, digite poucas palavras e aperte Enter. No formulário, preencha um campo de cada vez e siga o exemplo de formato."
       ],
       "exemplo_dia_a_dia": "O assunto é como o título: Consulta de sexta. O texto traz os detalhes.",
       "falas_ceci": {
@@ -5038,6 +4387,14 @@
         {
           "trava": "Escrever o texto no campo do assunto",
           "dica": "Antes de digitar, veja o nome do campo onde está o cursor."
+        },
+        {
+          "trava": "Digitar na barra errada ou esquecer o Enter",
+          "dica": "Apareceu um aviso de erro? Leia e corrija só o campo indicado."
+        },
+        {
+          "trava": "Campos que exigem um formato (data com barras) e acusam erro",
+          "dica": "Apareceu um aviso de erro? Leia e corrija só o campo indicado."
         }
       ],
       "demonstracao": null,
@@ -5045,8 +4402,10 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
+        "sinais": [],
         "confirmacao_pergunta": "Quais são os três campos principais que preenchemos ao enviar um e-mail?",
         "reforco_se_travar": "Antes de digitar, veja o nome do campo onde está o cursor.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
             "id": "tres-campos",
@@ -5066,82 +4425,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t19.3",
-      "ordem": 83,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T19 No dia a dia",
-      "areaCodigo": "T19",
-      "titulo": "Pesquisa e formulário",
-      "habilidades": [
-        {
-          "codigo": "T19.3",
-          "descricao": "Pesquisar na internet: digitar na barra de busca e apertar Enter",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T19.4",
-          "descricao": "Preencher um formulário: nome, endereço, data e telefone",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue pesquisar na internet: digitar na barra de busca e apertar Enter e preencher um formulário: nome, endereço, data e telefone.",
-      "teoria": [
-        "Para pesquisar, clique na barra, digite poucas palavras e aperte Enter. No formulário, preencha um campo de cada vez e siga o exemplo de formato."
-      ],
-      "exemplo_dia_a_dia": "Pesquise previsão do tempo e o nome da sua cidade.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: pesquisa e formulário.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Apareceu um aviso de erro? Leia e corrija só o campo indicado."
-      },
-      "travas": [
-        {
-          "trava": "Digitar na barra errada ou esquecer o Enter",
-          "dica": "Apareceu um aviso de erro? Leia e corrija só o campo indicado."
-        },
-        {
-          "trava": "Campos que exigem um formato (data com barras) e acusam erro",
-          "dica": "Apareceu um aviso de erro? Leia e corrija só o campo indicado."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em uma caixa de pesquisa na internet, o que fazer depois de digitar poucas palavras-chave?",
-        "reforco_se_travar": "Apareceu um aviso de erro? Leia e corrija só o campo indicado.",
-        "confirmacao_alternativas": [
-          {
-            "id": "enter",
-            "texto": "Apertar Enter (ou clicar na lupa) para buscar",
-            "correta": true
-          },
-          {
-            "id": "espaco",
-            "texto": "Apertar a barra de espaço três vezes",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t19.5",
-      "ordem": 84,
+      "ordem": 50,
       "parteNumero": 7,
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T19 No dia a dia",
       "areaCodigo": "T19",
-      "titulo": "Documento e planilha",
+      "titulo": "Documentos, planilhas, nomes de arquivos e novos programas",
       "habilidades": [
         {
           "codigo": "T19.5",
@@ -5154,12 +4444,32 @@
           "descricao": "Preencher células de uma planilha, andando com Tab, Enter e as setas",
           "nivel": "Avançado",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T19.7",
+          "descricao": "Dar nome a arquivos e pastas, evitando caracteres que não são aceitos",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T19.8",
+          "descricao": "Combinar teclado e mouse com naturalidade em uma tarefa",
+          "nivel": "Avançado",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T19.9",
+          "descricao": "Usar um programa novo, achando campos, botões e atalhos sozinho",
+          "nivel": "Avançado",
+          "como_saber": "Site + pergunta"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue escrever um documento simples, como uma carta ou uma lista e preencher células de uma planilha, andando com Tab, Enter e as setas.",
+      "objetivo": "Ao final, a pessoa consegue escrever um documento simples, como uma carta ou uma lista e preencher células de uma planilha, andando com Tab, Enter e as setas. Ao final, a pessoa consegue dar nome a arquivos e pastas, evitando caracteres que não são aceitos. Ao final, a pessoa consegue combinar teclado e mouse com naturalidade em uma tarefa e usar um programa novo, achando campos, botões e atalhos sozinho.",
       "teoria": [
-        "No documento, escreva tudo primeiro e arrume a aparência depois. Na planilha, cada quadradinho é uma célula: Enter costuma descer e Tab vai para o lado."
+        "No documento, escreva tudo primeiro e arrume a aparência depois. Na planilha, cada quadradinho é uma célula: Enter costuma descer e Tab vai para o lado.",
+        "Dê um nome que diga o que há no arquivo. O Windows não aceita \\\\ / : \\* ? “ < > |.",
+        "Use o mouse para escolher o lugar e o teclado para escrever. Num programa novo, leia os nomes dos botões e campos antes de agir."
       ],
       "exemplo_dia_a_dia": "Faça uma lista de compras com o item de um lado e o preço do outro.",
       "falas_ceci": {
@@ -5176,127 +4486,11 @@
         {
           "trava": "Não saber que Enter desce e Tab vai para o lado",
           "dica": "Veja qual célula está destacada antes de digitar."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Em uma planilha, qual tecla costuma descer para a célula de baixo e qual vai para o lado?",
-        "reforco_se_travar": "Veja qual célula está destacada antes de digitar.",
-        "confirmacao_alternativas": [
-          {
-            "id": "enter-tab",
-            "texto": "Enter costuma descer e Tab vai para o lado",
-            "correta": true
-          },
-          {
-            "id": "shift-esc",
-            "texto": "Shift desce e Esc vai para o lado",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t19.7",
-      "ordem": 85,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T19 No dia a dia",
-      "areaCodigo": "T19",
-      "titulo": "Nomes de arquivos",
-      "habilidades": [
-        {
-          "codigo": "T19.7",
-          "descricao": "Dar nome a arquivos e pastas, evitando caracteres que não são aceitos",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue dar nome a arquivos e pastas, evitando caracteres que não são aceitos.",
-      "teoria": [
-        "Dê um nome que diga o que há no arquivo. O Windows não aceita \\\\ / : \\* ? “ < > |."
-      ],
-      "exemplo_dia_a_dia": "Receita de bolo da Ana é melhor que Documento1.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: nomes de arquivos.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Use só letras, números, espaços e hífen."
-      },
-      "travas": [
+        },
         {
           "trava": "Usar barra ou ponto de interrogação no nome e o sistema recusar",
           "dica": "Use só letras, números, espaços e hífen."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Qual destes caracteres o Windows NÃO aceita em nomes de arquivos?",
-        "reforco_se_travar": "Use só letras, números, espaços e hífen.",
-        "confirmacao_alternativas": [
-          {
-            "id": "proibidos",
-            "texto": "Sinais como / \\ : * ? < > |",
-            "correta": true
-          },
-          {
-            "id": "espaco-hifen",
-            "texto": "Espaço e hífen (-)",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t19.8",
-      "ordem": 86,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T19 No dia a dia",
-      "areaCodigo": "T19",
-      "titulo": "Juntar tudo e usar programas novos",
-      "habilidades": [
-        {
-          "codigo": "T19.8",
-          "descricao": "Combinar teclado e mouse com naturalidade em uma tarefa",
-          "nivel": "Avançado",
-          "como_saber": "Site + pergunta"
         },
-        {
-          "codigo": "T19.9",
-          "descricao": "Usar um programa novo, achando campos, botões e atalhos sozinho",
-          "nivel": "Avançado",
-          "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue combinar teclado e mouse com naturalidade em uma tarefa e usar um programa novo, achando campos, botões e atalhos sozinho.",
-      "teoria": [
-        "Use o mouse para escolher o lugar e o teclado para escrever. Num programa novo, leia os nomes dos botões e campos antes de agir."
-      ],
-      "exemplo_dia_a_dia": "Um aplicativo diferente costuma ter partes conhecidas, como Salvar e Enviar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: juntar tudo e usar programas novos.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Pergunte: o que quero fazer e qual botão ou campo tem a ver com isso?"
-      },
-      "travas": [
         {
           "trava": "Trocar de mão o tempo todo e perder o ritmo",
           "dica": "Pergunte: o que quero fazer e qual botão ou campo tem a ver com isso?"
@@ -5311,17 +4505,19 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Como mouse e teclado trabalham melhor juntos em um programa novo?",
-        "reforco_se_travar": "Pergunte: o que quero fazer e qual botão ou campo tem a ver com isso?",
+        "sinais": [],
+        "confirmacao_pergunta": "Em uma planilha, qual tecla costuma descer para a célula de baixo e qual vai para o lado?",
+        "reforco_se_travar": "Veja qual célula está destacada antes de digitar.",
+        "avancar_quando": null,
         "confirmacao_alternativas": [
           {
-            "id": "combinados",
-            "texto": "O mouse escolhe o campo ou botão, e o teclado escreve; lendo os nomes antes de agir",
+            "id": "enter-tab",
+            "texto": "Enter costuma descer e Tab vai para o lado",
             "correta": true
           },
           {
-            "id": "separados",
-            "texto": "Ou usa só o mouse, ou só o teclado o tempo inteiro",
+            "id": "shift-esc",
+            "texto": "Shift desce e Esc vai para o lado",
             "correta": false
           }
         ]

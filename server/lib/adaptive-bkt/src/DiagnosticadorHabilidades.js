@@ -19,7 +19,7 @@ const REGRAS_POR_MODULO = {
         habilidades: ['D02.1', 'D02.2', 'D02.3', 'D02.6'],
         tiposErro: ['usou_botao_esquerdo_em_vez_de_direito', 'usou_botao_direito_em_vez_de_esquerdo', 'inversao_botoes'],
         minHabilidadesComErro: 2,
-        licaoSugerida: 'mouse-d02-l08',
+        licaoSugerida: 'mouse-d02.6',
         habilidadeSugerida: 'D02.6',
         mensagemAmigavel:
           'Percebi que os lados do mouse estão saindo invertidos. Se você usa a mão esquerda ou os botões estão trocados, dá para ajustar isso rapidinho.',
@@ -39,7 +39,7 @@ const REGRAS_POR_MODULO = {
         habilidades: ['D04.3', 'D07.3', 'D10.4', 'D14.4'],
         tiposErro: ['deslocou_ao_clicar', 'soltou_antes_do_alvo', 'cursor_perdeu_rastro'],
         minHabilidadesComErro: 2,
-        licaoSugerida: 'mouse-d01-l04',
+        licaoSugerida: 'mouse-d01.4',
         habilidadeSugerida: 'D01.5',
         mensagemAmigavel:
           'O cursor está escorregando em atividades diferentes. Vale conferir a superfície embaixo do mouse ou deixar a mão mais solta por um instante.',

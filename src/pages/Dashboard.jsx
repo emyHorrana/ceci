@@ -10,6 +10,8 @@ import { ButtonPrimary } from '../components/Buttons/ButtonPrimary';
 import { ButtonOutline } from '../components/Buttons/ButtonOutline';
 import { MODULOS } from '../data/modulos';
 import { UNIDADES, UNIDADES_POR_MODULO } from '../data/unidades';
+import { NOVO_MOUSE_ENABLED } from '../config/features';
+import { getCatalogoModulo } from '../data/habilidadesCatalogo';
 import { getProximaUnidade, getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
 import styles from './Dashboard.module.css';
@@ -87,13 +89,45 @@ export default function Dashboard() {
       ? UNIDADES.find((u) => u.id === recomendacao.unidade.id)
       : null;
 
-  const proximaAulaDestino = unidadeRecomendada?.miniModulos?.[0]?.id
-      ? `/mini-modulo/${unidadeRecomendada.miniModulos[0].id}`
-      // enquanto a recomendação ainda não voltou (ou se a Unidade
-      // recomendada não tiver mini-módulo por algum motivo), cai no
-      // mesmo fallback fixo que a tela sempre teve - nunca deixa o
-      // botão sem destino nenhum.
-      : `/mini-modulo/${MODULOS[0].miniModulos[0].id}`;
+  const catalogoMouse = NOVO_MOUSE_ENABLED ? getCatalogoModulo('mouse') : null;
+
+  const unidadesPorModulo = NOVO_MOUSE_ENABLED && catalogoMouse
+    ? UNIDADES_POR_MODULO.map((grupo) => {
+        if (grupo.moduloId !== '1') return grupo;
+        const partesMap = new Map();
+        catalogoMouse.licoes.forEach((licao) => {
+          const num = licao.parteNumero || 1;
+          if (!partesMap.has(num)) {
+            partesMap.set(num, {
+              id: `mouse-parte-${num}`,
+              titulo: licao.parteTitulo || `Parte ${num}`,
+              moduloId: '1',
+              prerequisitos: num > 1 ? [`mouse-parte-${num - 1}`] : [],
+              miniModulos: [],
+            });
+          }
+          partesMap.get(num).miniModulos.push({
+            id: licao.id,
+            titulo: licao.titulo,
+            rota: `/trilha/mouse/${licao.id}`,
+          });
+        });
+        return {
+          ...grupo,
+          unidades: [...partesMap.values()],
+        };
+      })
+    : UNIDADES_POR_MODULO;
+
+  const proximaAulaDestino = NOVO_MOUSE_ENABLED && (!unidadeRecomendada || unidadeRecomendada.moduloId === '1')
+      ? '/trilha/mouse'
+      : unidadeRecomendada?.miniModulos?.[0]?.id
+          ? `/mini-modulo/${unidadeRecomendada.miniModulos[0].id}`
+          : `/mini-modulo/${MODULOS[0].miniModulos[0].id}`;
+
+  const unidadeRecomendadaTrilha = NOVO_MOUSE_ENABLED && (!unidadeRecomendada || unidadeRecomendada.moduloId === '1')
+      ? unidadesPorModulo.find((g) => g.moduloId === '1')?.unidades?.[0] || unidadeRecomendada
+      : unidadeRecomendada;
 
   const proximaAulaLabel = recomendacao?.motivo === 'reforco' ? 'Praticar' : 'Próxima aula';
 
@@ -252,8 +286,8 @@ export default function Dashboard() {
                 sua própria RetroWindow - ver GameTrilha.jsx/.module.css
                 (moduloCardGrande virou o bodyClassName de uma janela). */}
             <GameTrilha
-                unidadesPorModulo={UNIDADES_POR_MODULO}
-                unidadeRecomendada={unidadeRecomendada}
+                unidadesPorModulo={unidadesPorModulo}
+                unidadeRecomendada={unidadeRecomendadaTrilha}
                 dominiosPorUnidade={dominiosPorUnidade}
                 origemPorUnidade={origemPorUnidade}
                 miniModulosComAtividade={miniModulosComAtividade}

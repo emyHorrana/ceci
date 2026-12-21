@@ -93,6 +93,8 @@ const reformularConteudoSchema = z
     .object({
       miniModuloId: z.string().trim().max(50).optional(),
       moduleId: z.string().trim().max(50).optional(),
+      modulo: z.string().trim().max(50).optional(),
+      licaoId: z.string().trim().max(100).optional(),
       etapaIndice: z
           .union([
             z.number().int().min(0, 'etapaIndice não pode ser negativo.'),

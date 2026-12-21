@@ -19,6 +19,8 @@ import {
   registrarAutorrelato,
   responderHabilidade,
 } from '../services/habilidadeService';
+import { reformularExplicacao } from '../services/aiService';
+import { sanitizarHtmlIA } from '../utils/sanitize';
 import { RetroWindow } from '../components/Window/RetroWindow';
 import { Mascote } from '../components/Mascote/Mascote';
 import { ButtonPrimary } from '../components/Buttons/ButtonPrimary';
@@ -26,7 +28,10 @@ import { ButtonOutline } from '../components/Buttons/ButtonOutline';
 import { GameMoment } from '../components/Game/GameMoment';
 import { ChecklistConfirmacaoGame } from '../components/Game/games/ChecklistConfirmacaoGame';
 import { QuizGame } from '../components/Game/games/QuizGame';
+import { JOGOS_HABILIDADES, getAtividadeLicao } from '../data/jogosHabilidades';
 import styles from './LicaoHabilidade.module.css';
+
+const mosquinha = '/imagens/mosquinha.png';
 
 function montarEtapas(licao) {
   if (!licao) return [];
@@ -42,24 +47,42 @@ function montarEtapas(licao) {
     });
   });
 
-  // TODO (demonstrações): `licao.demonstracao` traz o roteiro para desenvolver as
-  // animações/cenas interativas (ex.: "Animação curta e repetível..."). Não
-  // renderizar esse texto técnico para o aluno; quando os componentes de
-  // demonstração existirem, adicionar a etapa `{ tipo: 'demonstracao', ... }` aqui.
+  const atividade = getAtividadeLicao(licao.id);
 
-  // TODO (jogos): Conectar os jogos reais de acordo com `licao.componenteSugerido`
-  // (`ClicarAlvoGame`, `ArrastarSoltarGame`, `ScrollGame`, `DigitarTextoGame`,
-  // `AtalhoTecladoGame`, simulações, etc.). `licao.jogo.descricao` (ex.:
-  // "A Ceci pede...") descreve o jogo a ser construído, não é texto para o aluno.
-  etapas.push({
-    tipo: 'pratica',
-    titulo: licao.modoAvaliacao === 'pessoa' ? 'Vamos conferir juntos' : 'Hora de experimentar',
-    instrucoes:
-      licao.modoAvaliacao === 'pessoa'
-        ? 'Confira com calma no seu computador e marque como foi:'
-        : 'Responda com calma no seu ritmo:',
-    falaCeci: licao.falas_ceci?.durante,
-  });
+  if (atividade?.demonstracao) {
+    etapas.push({
+      tipo: 'demonstracao',
+      titulo: atividade.demonstracao.titulo,
+      instrucoes: atividade.demonstracao.instructions,
+      jogo: atividade.demonstracao.jogo,
+      jogoProps: atividade.demonstracao.jogoProps,
+      falaCeci: licao.falas_ceci?.durante,
+    });
+  }
+
+  // TODO (jogos): para lições ainda sem entrada em `src/data/jogosHabilidades.js`,
+  // mantemos o fallback com `QuizGame` (quando há `confirmacao_alternativas`)
+  // ou `ChecklistConfirmacaoGame`.
+  if (atividade?.pratica) {
+    etapas.push({
+      tipo: 'pratica',
+      titulo: atividade.pratica.titulo,
+      instrucoes: atividade.pratica.instructions,
+      jogo: atividade.pratica.jogo,
+      jogoProps: atividade.pratica.jogoProps,
+      falaCeci: licao.falas_ceci?.durante,
+    });
+  } else {
+    etapas.push({
+      tipo: 'pratica',
+      titulo: licao.modoAvaliacao === 'pessoa' ? 'Vamos conferir juntos' : 'Hora de experimentar',
+      instrucoes:
+        licao.modoAvaliacao === 'pessoa'
+          ? 'Confira com calma no seu computador e marque como foi:'
+          : 'Responda com calma no seu ritmo:',
+      falaCeci: licao.falas_ceci?.durante,
+    });
+  }
 
   return etapas;
 }
@@ -76,10 +99,14 @@ export default function LicaoHabilidade() {
   const [licaoCarregada, setLicaoCarregada] = useState(null);
   const [carregandoProxima, setCarregandoProxima] = useState(!licaoId);
   const [etapaIdx, setEtapaIdx] = useState(0);
-  const [praticaConcluida, setPraticaConcluida] = useState(false);
+  const [etapasConcluidas, setEtapasConcluidas] = useState(() => new Set());
   const [falaPraticaCeci, setFalaPraticaCeci] = useState(null);
   const [feedbackDiagnostico, setFeedbackDiagnostico] = useState(null);
   const [erroEnvio, setErroEnvio] = useState(null);
+  const [explicacoesIA, setExplicacoesIA] = useState({});
+  const [mostrarExplicacaoIA, setMostrarExplicacaoIA] = useState({});
+  const [carregandoIA, setCarregandoIA] = useState(false);
+  const [erroIA, setErroIA] = useState(null);
 
   useEffect(() => {
     if (!initializing && !user) navigate('/login', { replace: true });
@@ -116,11 +143,20 @@ export default function LicaoHabilidade() {
 
   useEffect(() => {
     setEtapaIdx(0);
-    setPraticaConcluida(false);
+    setEtapasConcluidas(new Set());
     setFalaPraticaCeci(null);
     setFeedbackDiagnostico(null);
     setErroEnvio(null);
+    setExplicacoesIA({});
+    setMostrarExplicacaoIA({});
+    setCarregandoIA(false);
+    setErroIA(null);
   }, [licaoCarregada?.id]);
+
+  useEffect(() => {
+    setFalaPraticaCeci(null);
+    setFeedbackDiagnostico(null);
+  }, [etapaIdx]);
 
   const etapas = useMemo(() => montarEtapas(licaoCarregada), [licaoCarregada]);
   const etapa = etapas[etapaIdx];
@@ -175,14 +211,21 @@ export default function LicaoHabilidade() {
         setErroEnvio('Não conseguimos salvar sua resposta agora, mas você pode continuar normalmente.');
       }
     }
-    setPraticaConcluida(true);
+    setEtapasConcluidas((prev) => new Set(prev).add(etapaIdx));
   };
 
   const handleTentativa = async ({ meta, sinais }) => {
-    // TODO (jogos): usar `licaoCarregada.falas_ceci?.travou` quando os jogos
-    // interativos reais estiverem conectados nesta etapa.
-    setFalaPraticaCeci('Quase! Leia com calma e tente outra opção.');
-    if (admin || licaoCarregada.modoAvaliacao === 'pessoa') return;
+    if (etapa?.tipo === 'demonstracao') {
+      setFalaPraticaCeci('Quase! Observe a instrução acima e tente novamente.');
+      return;
+    }
+
+    setFalaPraticaCeci(
+      etapa?.jogo
+        ? (licaoCarregada.falas_ceci?.travou || 'Quase! Tente novamente com calma.')
+        : 'Quase! Leia com calma e tente outra opção.'
+    );
+    if (admin || (!etapa?.jogo && licaoCarregada.modoAvaliacao === 'pessoa')) return;
     try {
       const res = await responderHabilidade({
         modulo,
@@ -201,17 +244,29 @@ export default function LicaoHabilidade() {
   };
 
   const handleConcluirPratica = async (resultado) => {
-    setPraticaConcluida(true);
-    // TODO (jogos): usar `licaoCarregada.falas_ceci?.acerto` quando os jogos
-    // interativos reais estiverem conectados nesta etapa.
+    setEtapasConcluidas((prev) => new Set(prev).add(etapaIdx));
+
+    if (etapa?.tipo === 'demonstracao') {
+      setFalaPraticaCeci(
+        resultado?.skipped
+          ? 'Sem problemas! Vamos seguir no seu ritmo.'
+          : 'Muito bem! Demonstração concluída. Vamos seguir para o próximo passo.'
+      );
+      return;
+    }
+
     if (resultado?.skipped) {
       setFalaPraticaCeci('Sem problemas! Você pode voltar aqui para praticar quando quiser.');
     } else if (resultado?.meta?.autorrelato) {
       setFalaPraticaCeci('Obrigado por responder! Vamos seguir no seu ritmo.');
     } else {
-      setFalaPraticaCeci('Isso mesmo! Você acertou. Podemos seguir para o próximo passo.');
+      setFalaPraticaCeci(
+        etapa?.jogo
+          ? (licaoCarregada.falas_ceci?.acerto || 'Isso mesmo! Você acertou. Podemos seguir para o próximo passo.')
+          : 'Isso mesmo! Você acertou. Podemos seguir para o próximo passo.'
+      );
     }
-    if (admin || licaoCarregada.modoAvaliacao === 'pessoa' || resultado?.meta?.autorrelato) return;
+    if (admin || (!etapa?.jogo && licaoCarregada.modoAvaliacao === 'pessoa') || resultado?.meta?.autorrelato) return;
     try {
       await responderHabilidade({
         modulo,
@@ -223,6 +278,44 @@ export default function LicaoHabilidade() {
     } catch {
       // Silencioso: nunca trava a experiência da pessoa
     }
+  };
+
+  const handlePedirExplicacaoIA = async (forcarNovo = false) => {
+    if (!etapa || etapa.tipo !== 'teoria') return;
+    if (!forcarNovo && explicacoesIA[etapaIdx]) {
+      setMostrarExplicacaoIA((prev) => ({ ...prev, [etapaIdx]: true }));
+      return;
+    }
+
+    setCarregandoIA(true);
+    setErroIA(null);
+
+    try {
+      const res = await reformularExplicacao({
+        modulo,
+        licaoId: licaoCarregada.id,
+        etapaIndice: etapaIdx,
+        nivel: licaoCarregada.habilidades?.[0]?.nivel || 'Iniciante',
+        motivo: 'duvida',
+      });
+
+      if (res?.explicacao) {
+        const explicacaoSegura = sanitizarHtmlIA(res.explicacao);
+        setExplicacoesIA((prev) => ({ ...prev, [etapaIdx]: explicacaoSegura }));
+        setMostrarExplicacaoIA((prev) => ({ ...prev, [etapaIdx]: true }));
+      } else {
+        throw new Error('Nenhuma explicação gerada');
+      }
+    } catch (err) {
+      console.error('Erro ao solicitar reformulação com IA:', err);
+      setErroIA('Não foi possível gerar uma nova explicação no momento. Tente novamente mais tarde.');
+    } finally {
+      setCarregandoIA(false);
+    }
+  };
+
+  const handleVerOriginal = () => {
+    setMostrarExplicacaoIA((prev) => ({ ...prev, [etapaIdx]: false }));
   };
 
   const irParaProxima = async () => {
@@ -257,8 +350,11 @@ export default function LicaoHabilidade() {
     Boolean(licaoCarregada.adaptativo?.confirmacao_pergunta) &&
     Array.isArray(alternativasPergunta) &&
     alternativasPergunta.length > 0;
+  const JogoReal = etapa?.jogo ? JOGOS_HABILIDADES[etapa.jogo] : null;
+  const ehEtapaJogo = etapa?.tipo === 'demonstracao' || etapa?.tipo === 'pratica';
+  const etapaConcluida = etapasConcluidas.has(etapaIdx);
   const progressoPct = etapas.length > 0 ? Math.round(((etapaIdx + 1) / etapas.length) * 100) : 0;
-  const proximaBloqueada = etapa?.tipo === 'pratica' && !praticaConcluida;
+  const proximaBloqueada = ehEtapaJogo && !etapaConcluida;
 
   return (
     <div className={styles.page}>
@@ -292,11 +388,11 @@ export default function LicaoHabilidade() {
 
       <main id="conteudo" tabIndex={-1} className={styles.main}>
         <div className={styles.contentCol}>
-          {etapa?.tipo === 'pratica' ? (
+          {ehEtapaJogo ? (
             <GameMoment
-              key={`${licaoCarregada.id}-pratica`}
+              key={`${licaoCarregada.id}-${etapa.tipo}-${etapaIdx}`}
               title={etapa.titulo}
-              instructions={temQuizEstruturado ? 'Escolha a resposta certa:' : etapa.instrucoes}
+              instructions={JogoReal ? etapa.instrucoes : temQuizEstruturado ? 'Escolha a resposta certa:' : etapa.instrucoes}
               showCeciFeedback={false}
               onAttempt={handleTentativa}
               onComplete={handleConcluirPratica}
@@ -307,7 +403,9 @@ export default function LicaoHabilidade() {
               }}
             >
               {({ reportResult }) =>
-                temQuizEstruturado ? (
+                JogoReal ? (
+                  <JogoReal reportResult={reportResult} {...(etapa.jogoProps || {})} />
+                ) : temQuizEstruturado ? (
                   <QuizGame
                     reportResult={reportResult}
                     pergunta={licaoCarregada.adaptativo.confirmacao_pergunta}
@@ -346,13 +444,86 @@ export default function LicaoHabilidade() {
               className={styles.contentFrame}
               bodyClassName={styles.card}
             >
-              <p className={styles.paragrafo}>{etapa?.texto}</p>
-
-              {etapa?.exemplo && (
-                <div className={styles.exemploBox}>
-                  <strong>No dia a dia</strong>
-                  <p>{etapa.exemplo}</p>
+              {mostrarExplicacaoIA[etapaIdx] ? (
+                <div className={styles.aiCard}>
+                  <div className={styles.aiCardHeader}>
+                    <img
+                      src={mosquinha}
+                      alt=""
+                      aria-hidden="true"
+                      className={styles.aiCardArt}
+                    />
+                    <span className={styles.aiBadge}>Dica do Mosquinha</span>
+                  </div>
+                  <div
+                    className={styles.aiConteudo}
+                    dangerouslySetInnerHTML={{ __html: sanitizarHtmlIA(explicacoesIA[etapaIdx]) }}
+                  />
+                  <div className={styles.aiActions}>
+                    <button
+                      type="button"
+                      className={styles.aiBtnSecondary}
+                      onClick={handleVerOriginal}
+                    >
+                      Voltar ao texto original
+                    </button>
+                    <button
+                      type="button"
+                      className={styles.aiBtnOutra}
+                      onClick={() => handlePedirExplicacaoIA(true)}
+                      disabled={carregandoIA}
+                    >
+                      {carregandoIA ? 'Pensando em outro exemplo...' : 'Tentar outra analogia'}
+                    </button>
+                  </div>
                 </div>
+              ) : (
+                <>
+                  <p className={styles.paragrafo}>{etapa?.texto}</p>
+
+                  {etapa?.exemplo && (
+                    <div className={styles.exemploBox}>
+                      <strong>No dia a dia</strong>
+                      <p>{etapa.exemplo}</p>
+                    </div>
+                  )}
+
+                  <div className={styles.aiTriggerContainer}>
+                    {carregandoIA && (
+                      <div className={styles.aiLoadingBox}>
+                        <span className={styles.aiLoadingSpinner} aria-hidden="true" />
+                        <span>A Ceci está preparando uma explicação com exemplos do seu dia a dia...</span>
+                      </div>
+                    )}
+
+                    {erroIA && (
+                      <p className={styles.aiErroText} role="alert">
+                        {erroIA}
+                      </p>
+                    )}
+
+                    <button
+                      type="button"
+                      className={styles.aiTriggerBtn}
+                      onClick={() => handlePedirExplicacaoIA(false)}
+                    >
+                      <div className={styles.aiTriggerText}>
+                        <strong>Ceci, me explica de outro jeito?</strong>
+                        <small>Clique para ver uma analogia simples e prática do dia a dia</small>
+                      </div>
+                    </button>
+
+                    {explicacoesIA[etapaIdx] && (
+                      <button
+                        type="button"
+                        className={styles.aiLinkVerNovamente}
+                        onClick={() => setMostrarExplicacaoIA((prev) => ({ ...prev, [etapaIdx]: true }))}
+                      >
+                        Ver a explicação que a Ceci preparou antes
+                      </button>
+                    )}
+                  </div>
+                </>
               )}
             </RetroWindow>
           )}
@@ -372,12 +543,14 @@ export default function LicaoHabilidade() {
         <aside className={styles.ceciCol}>
           <div className={styles.ceciCard}>
             <div className={styles.mascoteSlot} aria-hidden="true">
-              <Mascote variante={praticaConcluida ? 'acerto' : 'duvida'} alt="Mascote Ceci" />
+              <Mascote variante={etapaConcluida ? 'acerto' : 'duvida'} alt="Mascote Ceci" />
             </div>
             <p className={styles.ceciFala}>
-              {etapa?.tipo === 'pratica'
+              {ehEtapaJogo
                 ? (falaPraticaCeci ||
-                    (temQuizEstruturado
+                    (JogoReal
+                      ? (etapa?.falaCeci || 'Vamos experimentar no seu ritmo, sem pressa!')
+                      : temQuizEstruturado
                       ? 'Leia com calma e escolha a resposta que faz mais sentido. Sem pressa!'
                       : 'Responda de acordo com o seu dia a dia. Não existe resposta errada!'))
                 : (etapa?.falaCeci || 'Vamos no seu ritmo, sem pressa.')}
@@ -386,7 +559,7 @@ export default function LicaoHabilidade() {
 
           <div className={styles.dots}>
             {etapas.map((_, i) => {
-              const concluida = i < etapaIdx || (i === etapaIdx && praticaConcluida);
+              const concluida = i < etapaIdx || etapasConcluidas.has(i);
               return (
                 <button
                   key={i}

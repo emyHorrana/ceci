@@ -1,0 +1,412 @@
+// src/data/jogosHabilidades.js
+// Mapeia os jogos e demonstrações JÁ EXISTENTES (trazidos da trilha antiga em
+// `src/data/modulos.js`) para as lições da nova estrutura baseada em habilidades.
+//
+// Objetivo:
+// - Reaproveitar imediatamente o que já está pronto (`MouseGame`,
+//   `MouseDemonstracaoGame`, `ClicarAlvoGame`, `ScrollAteUmPontoGame`,
+//   `ArrastarSoltarGame`, `SelecionarArrastandoGame`, `AlvoMovelGame`) junto ao
+//   conteúdo teórico novo.
+// - Lições que NÃO estão listadas aqui continuam no fallback (`QuizGame` ou
+//   `ChecklistConfirmacaoGame`), deixando explícito o que ainda é TODO.
+
+import { MouseGame } from '../components/Game/games/MouseGame';
+import { MouseDemonstracaoGame } from '../components/Game/games/MouseDemonstracaoGame';
+import { ClicarAlvoGame } from '../components/Game/games/ClicarAlvoGame';
+import { ScrollAteUmPontoGame } from '../components/Game/games/ScrollAteUmPontoGame';
+import { ArrastarSoltarGame } from '../components/Game/games/ArrastarSoltarGame';
+import { SelecionarArrastandoGame } from '../components/Game/games/SelecionarArrastandoGame';
+import { AlvoMovelGame } from '../components/Game/games/AlvoMovelGame';
+
+const iconeExplorador = '/imagens/explorador.png';
+const iconeLixeira = '/imagens/lixeira.png';
+const iconeGoogle = '/imagens/google.png';
+const iconeFundo = '/imagens/fundo.png';
+
+export const JOGOS_HABILIDADES = {
+  mouse: MouseGame,
+  'mouse-demonstracao': MouseDemonstracaoGame,
+  clicar: ClicarAlvoGame,
+  scroll: ScrollAteUmPontoGame,
+  arrastar: ArrastarSoltarGame,
+  'selecionar-arrastando': SelecionarArrastandoGame,
+  'alvo-movel': AlvoMovelGame,
+};
+
+/**
+ * Atividades reaproveitadas da trilha antiga, indexadas pelo ID da lição.
+ * Cada entrada pode definir:
+ *  - `demonstracao`: { titulo, instructions, jogo, jogoProps }
+ *  - `pratica`:      { titulo, instructions, jogo, jogoProps }
+ *
+ * TODO (próximas mecânicas):
+ * - Simulações de interface (menus com submenus, janelas, barra de tarefas,
+ *   explorador de arquivos, formulários, copiar/colar).
+ * - Exploração livre (rastro do cursor) e minigames de trajeto guiado.
+ * - Variações específicas de `ClicarAlvoGame` (só passar / hover, tamanho
+ *   variável com permanência, clique com tecla modificadora Ctrl/Shift).
+ */
+export const ATIVIDADES_POR_LICAO = {
+  // --- Identificação de partes e botões do mouse (1-1 antigo) ---
+  'mouse-d01.2': {
+    demonstracao: {
+      titulo: 'Demonstração: Conhecendo os comandos do mouse',
+      instructions:
+        'Experimente clicar com o botão ESQUERDO, com o botão DIREITO e girar a rodinha (scroll) na área abaixo.',
+      jogo: 'mouse-demonstracao',
+      jogoProps: { acao: 'todas' },
+    },
+    pratica: {
+      titulo: 'Identificando a roda (scroll)',
+      instructions: 'Clique na roda (scroll) do mouse na imagem abaixo.',
+      jogo: 'mouse',
+      jogoProps: { alvoCorreto: 'roda' },
+    },
+  },
+  'mouse-d02.1': {
+    demonstracao: {
+      titulo: 'Demonstração: O botão esquerdo',
+      instructions: 'Clique em qualquer lugar da área abaixo com o botão ESQUERDO do seu mouse.',
+      jogo: 'mouse-demonstracao',
+      jogoProps: { acao: 'esquerdo' },
+    },
+    pratica: {
+      titulo: 'Identificando o botão esquerdo',
+      instructions: 'Clique no botão ESQUERDO do mouse na imagem abaixo.',
+      jogo: 'mouse',
+      jogoProps: { alvoCorreto: 'esquerdo' },
+    },
+  },
+  'mouse-d02.2': {
+    demonstracao: {
+      titulo: 'Demonstração: O botão direito',
+      instructions: 'Clique em qualquer lugar da área abaixo com o botão DIREITO do seu mouse.',
+      jogo: 'mouse-demonstracao',
+      jogoProps: { acao: 'direito' },
+    },
+    pratica: {
+      titulo: 'Prática: Opções com botão direito',
+      instructions: 'Clique com o botão DIREITO do mouse sobre o arquivo para ver as opções extras.',
+      jogo: 'clicar',
+      jogoProps: {
+        tipoClique: 'direito',
+        alvos: [{ id: 'doc', label: '📄 Meus Documentos.docx', correto: true }],
+      },
+    },
+  },
+  'mouse-d02.4': {
+    demonstracao: {
+      titulo: 'Demonstração: A roda (scroll)',
+      instructions: 'Gire a rodinha (scroll) do seu mouse para cima ou para baixo.',
+      jogo: 'mouse-demonstracao',
+      jogoProps: { acao: 'scroll' },
+    },
+    pratica: {
+      titulo: 'Identificando a roda (scroll)',
+      instructions: 'Clique na roda (scroll) do mouse na imagem abaixo.',
+      jogo: 'mouse',
+      jogoProps: { alvoCorreto: 'roda' },
+    },
+  },
+
+  // --- Movimento do cursor, clique simples e precisão (1-2 e 1-6 antigos) ---
+  'mouse-d05.1': {
+    pratica: {
+      titulo: 'Agora é sua vez!',
+      instructions: 'Encontre o cursor e clique no botão abaixo com o botão esquerdo do mouse.',
+      jogo: 'clicar',
+      jogoProps: {
+        alvos: [{ id: 'aqui', label: '👆 Clique aqui', correto: true }],
+      },
+    },
+  },
+  'mouse-d05.6': {
+    pratica: {
+      titulo: 'Com mais opções na tela',
+      instructions: 'Clique só na opção certa, sem pressa.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'grade',
+        alvos: [
+          { id: 'errado1', label: '👆 Não é aqui', correto: false },
+          { id: 'errado2', label: '👆 Também não', correto: false },
+          { id: 'certo', label: '👆 Clique aqui', correto: true },
+          { id: 'errado3', label: '👆 Nem aqui', correto: false },
+        ],
+      },
+    },
+  },
+  'mouse-d06.1': {
+    pratica: {
+      titulo: 'Prática: Mira e precisão em grade',
+      instructions: 'Clique com precisão apenas no ícone do "Navegador" entre os vários programas.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'grade',
+        alvos: [
+          { id: 'calculadora', label: '🔢 Calculadora', correto: false },
+          { id: 'navegador', label: '🌐 Navegador', correto: true },
+          { id: 'relogio', label: '⏰ Relógio', correto: false },
+          { id: 'notas', label: '📝 Bloco de notas', correto: false },
+          { id: 'lixeira', label: '🗑️ Lixeira', correto: false },
+          { id: 'painel', label: '⚙️ Configurações', correto: false },
+        ],
+      },
+    },
+  },
+  'mouse-d06.4': {
+    pratica: {
+      titulo: 'Prática: Fechar janela (botão pequeno)',
+      instructions: 'Com calma e precisão, clique no botão de fechar (✕).',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'linha',
+        alvos: [
+          { id: 'minimizar', label: '— Minimizar', correto: false },
+          { id: 'maximizar', label: '□ Maximizar', correto: false },
+          { id: 'fechar', label: '✕ Fechar janela', correto: true },
+        ],
+      },
+    },
+  },
+  'mouse-d06.6': {
+    pratica: {
+      titulo: 'Desafio: Coordenação com alvo móvel',
+      instructions: 'Acompanhe o alvo com o cursor e clique nele quando conseguir alcançá-lo.',
+      jogo: 'alvo-movel',
+      jogoProps: { velocidade: 35 },
+    },
+  },
+  'mouse-d07.1': {
+    pratica: {
+      titulo: 'Seu primeiro clique',
+      instructions: 'Clique no botão abaixo com o botão esquerdo do mouse.',
+      jogo: 'clicar',
+      jogoProps: {
+        alvos: [{ id: 'aqui', label: '👆 Clique aqui', correto: true }],
+      },
+    },
+  },
+  'mouse-d07.4': {
+    pratica: {
+      titulo: 'Prática: Selecionar com botão esquerdo',
+      instructions: 'Clique com o botão ESQUERDO do mouse no ícone do aplicativo "Fotos" para selecioná-lo.',
+      jogo: 'clicar',
+      jogoProps: {
+        tipoClique: 'esquerdo',
+        layout: 'grade',
+        alvos: [
+          { id: 'musica', label: '🎵 Músicas', correto: false },
+          { id: 'fotos', label: '🖼️ Fotos', correto: true },
+          { id: 'calculadora', label: '🔢 Calculadora', correto: false },
+        ],
+      },
+    },
+  },
+  'mouse-d07.5': {
+    pratica: {
+      titulo: 'Mais uma vez, com atenção',
+      instructions: 'Dessa vez tem mais de uma opção na tela — clique só na certa.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'grade',
+        alvos: [
+          { id: 'errado', label: '👆 Não é aqui', correto: false },
+          { id: 'certo', label: '👆 Clique aqui', correto: true },
+        ],
+      },
+    },
+  },
+
+  // --- Duplo clique (1-3 antigo) ---
+  'mouse-d08.1': {
+    pratica: {
+      titulo: 'Pratique o duplo clique',
+      instructions: 'Dê um duplo clique (dois cliques rápidos, sem mover o mouse) no ícone do Google para abri-lo.',
+      jogo: 'clicar',
+      jogoProps: {
+        duploClique: true,
+        fundo: iconeFundo,
+        alvos: [{ id: 'google', label: 'Google', icone: iconeGoogle, correto: true }],
+      },
+    },
+  },
+  'mouse-d08.3': {
+    pratica: {
+      titulo: 'Duplo clique no ícone certo',
+      instructions: 'Dê um duplo clique só no ícone do Google — não no Explorador de Arquivos ao lado.',
+      jogo: 'clicar',
+      jogoProps: {
+        duploClique: true,
+        layout: 'grade',
+        fundo: iconeFundo,
+        alvos: [
+          { id: 'explorador', label: 'Explorador de Arquivos', icone: iconeExplorador, correto: false },
+          { id: 'google', label: 'Google', icone: iconeGoogle, correto: true },
+        ],
+      },
+    },
+  },
+
+  // --- Clique direito e menu de contexto (1-1 antigo) ---
+  'mouse-d09.1': {
+    pratica: {
+      titulo: 'Prática: Opções com botão direito',
+      instructions: 'Clique com o botão DIREITO do mouse sobre o arquivo para ver as opções extras.',
+      jogo: 'clicar',
+      jogoProps: {
+        tipoClique: 'direito',
+        alvos: [{ id: 'doc', label: '📄 Meus Documentos.docx', correto: true }],
+      },
+    },
+  },
+  'mouse-d09.4': {
+    pratica: {
+      titulo: 'Prática: Abrindo um documento',
+      instructions:
+        'Clique com o botão DIREITO no arquivo para abrir o menu e depois clique com o botão ESQUERDO na opção "Abrir".',
+      jogo: 'clicar',
+      jogoProps: {
+        alvos: [{ id: 'arquivo', label: '📄 Relatório.pdf', correto: true }],
+        menuContexto: {
+          instrucaoMenu: 'Escolha a ação desejada com o botão esquerdo:',
+          opcoes: [
+            { id: 'abrir', label: 'Abrir', correto: true },
+            { id: 'renomear', label: 'Renomear', correto: false },
+            { id: 'excluir', label: 'Excluir', correto: false },
+          ],
+        },
+      },
+    },
+  },
+
+  // --- Scroll (1-4 antigo) ---
+  'mouse-d12.2': {
+    demonstracao: {
+      titulo: 'Demonstração: A roda (scroll)',
+      instructions: 'Gire a rodinha (scroll) do seu mouse para cima ou para baixo.',
+      jogo: 'mouse-demonstracao',
+      jogoProps: { acao: 'scroll' },
+    },
+    pratica: {
+      titulo: 'Primeiro contato com o scroll',
+      instructions: 'Role a área abaixo até parar em qualquer ponto dentro da faixa marcada — ela é bem larga.',
+      jogo: 'scroll',
+      jogoProps: { zonaAlvo: { inicio: 20, fim: 80 } },
+    },
+  },
+  'mouse-d12.4': {
+    pratica: {
+      titulo: 'Pratique o scroll para baixo',
+      instructions: 'Role a área abaixo (com a rodinha do mouse) até parar dentro da faixa marcada no meio.',
+      jogo: 'scroll',
+      jogoProps: { zonaAlvo: { inicio: 45, fim: 55 } },
+    },
+  },
+  'mouse-d12.6': {
+    pratica: {
+      titulo: 'Pratique o scroll com precisão',
+      instructions: 'Role com mais calma até parar exatamente na faixa mais estreita abaixo.',
+      jogo: 'scroll',
+      jogoProps: { zonaAlvo: { inicio: 70, fim: 76 }, alturaConteudoPx: 1200 },
+    },
+  },
+
+  // --- Selecionar arrastando (1-5 antigo) ---
+  'mouse-d13.3': {
+    pratica: {
+      titulo: 'Selecione o trecho certo',
+      instructions: 'Arraste sobre as palavras "computador está lento" para selecioná-las.',
+      jogo: 'selecionar-arrastando',
+      jogoProps: {
+        modo: 'texto',
+        itens: [
+          { id: 'hoje', rotulo: 'Hoje', alvoSelecao: false },
+          { id: 'o', rotulo: 'o', alvoSelecao: false },
+          { id: 'computador', rotulo: 'computador', alvoSelecao: true },
+          { id: 'esta', rotulo: 'está', alvoSelecao: true },
+          { id: 'lento', rotulo: 'lento', alvoSelecao: true },
+        ],
+      },
+    },
+  },
+  'mouse-d13.6': {
+    pratica: {
+      titulo: 'Selecione as fotos',
+      instructions: 'Arraste sobre as 3 fotos (sem incluir os documentos) para selecioná-las todas de uma vez.',
+      jogo: 'selecionar-arrastando',
+      jogoProps: {
+        modo: 'arquivos',
+        itens: [
+          { id: 'doc1', rotulo: '📄 Documento', alvoSelecao: false },
+          { id: 'foto1', rotulo: '🖼️ Foto', alvoSelecao: true },
+          { id: 'foto2', rotulo: '🖼️ Foto', alvoSelecao: true },
+          { id: 'foto3', rotulo: '🖼️ Foto', alvoSelecao: true },
+          { id: 'doc2', rotulo: '📄 Documento', alvoSelecao: false },
+        ],
+      },
+    },
+  },
+
+  // --- Arrastar e soltar (1-5 antigo) ---
+  'mouse-d10.5': {
+    pratica: {
+      titulo: 'Pratique arrastar e soltar',
+      instructions: 'Arraste o documento abaixo até a pasta do Explorador de Arquivos.',
+      jogo: 'arrastar',
+      jogoProps: {
+        fundo: iconeFundo,
+        item: { id: 'documento', label: '📄 Documento' },
+        zonas: [{ id: 'pasta', label: 'Explorador de Arquivos', icone: iconeExplorador, correta: true }],
+      },
+    },
+  },
+  'mouse-d14.1': {
+    pratica: {
+      titulo: 'Pratique arrastar até a lixeira',
+      instructions: 'Arraste a foto até a lixeira, para apagá-la.',
+      jogo: 'arrastar',
+      jogoProps: {
+        fundo: iconeFundo,
+        item: { id: 'foto', label: '🖼️ Foto' },
+        zonas: [{ id: 'lixeira', label: 'Lixeira', icone: iconeLixeira, correta: true }],
+      },
+    },
+  },
+  'mouse-d14.3': {
+    pratica: {
+      titulo: 'Com atenção: tem duas opções agora',
+      instructions: 'Arraste a música até a lixeira — repare que agora tem mais de um lugar na tela.',
+      jogo: 'arrastar',
+      jogoProps: {
+        fundo: iconeFundo,
+        item: { id: 'musica', label: '🎵 Música' },
+        zonas: [
+          { id: 'pasta', label: 'Explorador de Arquivos', icone: iconeExplorador, correta: false },
+          { id: 'lixeira', label: 'Lixeira', icone: iconeLixeira, correta: true },
+        ],
+      },
+    },
+  },
+
+  // --- Janelas (1-6 antigo) ---
+  'mouse-d15.1': {
+    pratica: {
+      titulo: 'Prática: Fechar janela',
+      instructions: 'Com calma e precisão, clique no botão de fechar (✕) da janela.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'linha',
+        alvos: [
+          { id: 'minimizar', label: '— Minimizar', correto: false },
+          { id: 'maximizar', label: '□ Maximizar', correto: false },
+          { id: 'fechar', label: '✕ Fechar janela', correto: true },
+        ],
+      },
+    },
+  },
+};
+
+export function getAtividadeLicao(licaoId) {
+  return ATIVIDADES_POR_LICAO[licaoId] || null;
+}

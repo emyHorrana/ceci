@@ -4,6 +4,7 @@ const ai = require('../lib/geminiClient');
 const requireAuth = require('../middleware/auth');
 const { rateLimit, ipKeyGenerator } = require('express-rate-limit');
 const { buscarEtapa } = require('../lib/conteudoModulos');
+const { buscarLicao } = require('../lib/conteudoHabilidades');
 
 // Rate limiting específico para chamadas de IA (Gemini):
 // Limita a no máximo 5 requisições por minuto por usuário autenticado (ou por IP de fallback)
@@ -48,18 +49,40 @@ router.post(
   reformularLimiter,
   validate({ body: reformularConteudoSchema }),
   async (req, res) => {
-    const { miniModuloId, etapaIndice, etapaId, moduleId, nivel, motivo } = req.body;
+    const { miniModuloId, etapaIndice, etapaId, moduleId, modulo, licaoId, nivel, motivo } = req.body;
 
-    // Busca o conteúdo seguro e auditado diretamente do servidor
-    const etapaInfo = buscarEtapa({
-      miniModuloId: miniModuloId || moduleId,
-      etapaIndice,
-      etapaId,
-    });
+    // Busca o conteúdo seguro e auditado diretamente do servidor:
+    // aceita tanto o catálogo por habilidades (modulo + licaoId) quanto o legado (miniModuloId + etapaIndice).
+    let etapaInfo = null;
+
+    if (modulo && licaoId) {
+      const licao = buscarLicao(modulo, licaoId);
+      if (licao) {
+        const idx = Number.parseInt(etapaIndice ?? '0', 10);
+        const paragrafo = Array.isArray(licao.teoria) ? licao.teoria[idx] : null;
+        const textoBase = paragrafo || (Array.isArray(licao.teoria) ? licao.teoria.join(' ') : '');
+        const exemplo = licao.exemplo_dia_a_dia ? ` Exemplo do dia a dia: ${licao.exemplo_dia_a_dia}` : '';
+        const conteudo = `${textoBase}${exemplo}`.trim();
+        if (conteudo) {
+          etapaInfo = {
+            titulo: licao.titulo,
+            conteudo,
+          };
+        }
+      }
+    }
+
+    if (!etapaInfo) {
+      etapaInfo = buscarEtapa({
+        miniModuloId: miniModuloId || moduleId,
+        etapaIndice,
+        etapaId,
+      });
+    }
 
     if (!etapaInfo || !etapaInfo.conteudo) {
       return res.status(400).json({
-        error: 'Etapa não encontrada no currículo oficial. Informe miniModuloId e etapaIndice válidos.',
+        error: 'Etapa não encontrada no currículo oficial. Informe modulo/licaoId ou miniModuloId e etapaIndice válidos.',
       });
     }
 

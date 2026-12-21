@@ -178,7 +178,8 @@ export function GameTrilha({
 
     const irPara = (unidade, no) => {
         setAberto(null);
-        if (no.tipo === 'checkpoint') navigate(`/unidade/${unidade.id}/checkpoint`);
+        if (no.rota) navigate(no.rota);
+        else if (no.tipo === 'checkpoint') navigate(`/unidade/${unidade.id}/checkpoint`);
         else navigate(`/mini-modulo/${no.id}`);
     };
 
@@ -203,6 +204,7 @@ export function GameTrilha({
                 id: mm.id,
                 titulo: mm.titulo,
                 rotulo: mm.titulo,
+                rota: mm.rota,
                 numero: i + 1,
             })),
             ...(unidade.checkpoint

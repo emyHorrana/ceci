@@ -15,6 +15,7 @@ import { getMiniModulo } from '../data/modulos';
 import { getUnidadeByMiniModulo } from '../data/unidades';
 import { UserContext } from '../context/UserContext';
 import { ProgressContext } from '../context/ProgressContext';
+import { NOVO_MOUSE_ENABLED } from '../config/features';
 import { getPerfisAluno, responderQuestao } from '../services/algorithmService';
 import { getTempoIdealMs } from '../utils/jogoTempoIdeal';
 import { reformularExplicacao } from '../services/aiService';
@@ -115,6 +116,12 @@ export default function MiniModulo() {
   const resultado = getMiniModulo(miniModuloId);
   const todasEtapas = resultado?.miniModulo?.etapas ?? [];
   const unidade = getUnidadeByMiniModulo(miniModuloId);
+
+  useEffect(() => {
+    if (NOVO_MOUSE_ENABLED && resultado?.modulo?.id === '1') {
+      navigate('/trilha/mouse', { replace: true });
+    }
+  }, [resultado?.modulo?.id, navigate]);
 
   const chaveEtapaAtual = user?.id ? `ceci_etapa_${user.id}_${miniModuloId}` : `ceci_etapa_${miniModuloId}`;
 

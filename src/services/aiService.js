@@ -23,6 +23,8 @@ export async function reformularExplicacao({
   etapaIndice,
   etapaId,
   moduleId,
+  modulo,
+  licaoId,
   nivel,
   motivo = 'duvida',
 }) {
@@ -34,6 +36,8 @@ export async function reformularExplicacao({
         etapaIndice,
         etapaId,
         moduleId,
+        modulo,
+        licaoId,
         nivel,
         motivo,
       },

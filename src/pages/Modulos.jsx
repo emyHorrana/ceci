@@ -22,6 +22,7 @@ import { UNIDADES } from '../data/unidades';
 import { getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
 import { NOVO_MOUSE_ENABLED } from '../config/features';
+import { getCatalogoModulo } from '../data/habilidadesCatalogo';
 import { ModuleCard } from '../components/Cards/ModuleCard';
 import { AppLayout, PageHeader } from '../components/Layout/AppLayout';
 import appStyles from '../components/Layout/AppLayout.module.css';
@@ -90,6 +91,8 @@ export default function Modulos() {
     return acc;
   }, {});
 
+  const catalogoMouse = NOVO_MOUSE_ENABLED ? getCatalogoModulo('mouse') : null;
+
   return (
       <AppLayout>
         <PageHeader tutorial={{ pagina: 'modulos' }}>
@@ -103,20 +106,24 @@ export default function Modulos() {
 
         <div className={appStyles.pageContent}>
           <div className={styles.grid}>
-            {NOVO_MOUSE_ENABLED && (
-              <ModuleCard
-                key="novo-mouse"
-                title="Mouse (nova trilha adaptativa)"
-                emoji="🖱️"
-                progress={0}
-                lessonCount={0}
-                status="featured"
-                headingLevel={2}
-                onClick={() => navigate('/trilha/mouse')}
-                onContinueClick={() => navigate('/trilha/mouse')}
-              />
-            )}
             {MODULOS.map((modulo, index) => {
+              if (NOVO_MOUSE_ENABLED && modulo.id === '1') {
+                return (
+                  <ModuleCard
+                    key="mouse"
+                    title={catalogoMouse?.titulo || modulo.titulo}
+                    emoji={catalogoMouse?.emoji || modulo.emoji}
+                    progress={0}
+                    lessonCount={catalogoMouse?.licoes?.length || 0}
+                    status="featured"
+                    headingLevel={2}
+                    onClick={() => navigate('/trilha/mouse')}
+                    onContinueClick={() => navigate('/trilha/mouse')}
+                    data-tour={index === 0 ? 'modulos-disponivel' : undefined}
+                  />
+                );
+              }
+
               const confirmadas = unidadesConfirmadasPorModulo[modulo.id];
               const note = confirmadas?.length
                   ? {

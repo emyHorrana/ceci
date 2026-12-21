@@ -21,6 +21,7 @@ import { MODULOS } from '../data/modulos';
 import { UNIDADES } from '../data/unidades';
 import { getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
+import { NOVO_MOUSE_ENABLED } from '../config/features';
 import { ModuleCard } from '../components/Cards/ModuleCard';
 import { AppLayout, PageHeader } from '../components/Layout/AppLayout';
 import appStyles from '../components/Layout/AppLayout.module.css';
@@ -102,6 +103,19 @@ export default function Modulos() {
 
         <div className={appStyles.pageContent}>
           <div className={styles.grid}>
+            {NOVO_MOUSE_ENABLED && (
+              <ModuleCard
+                key="novo-mouse"
+                title="Mouse (nova trilha adaptativa)"
+                emoji="🖱️"
+                progress={0}
+                lessonCount={0}
+                status="featured"
+                headingLevel={2}
+                onClick={() => navigate('/trilha/mouse')}
+                onContinueClick={() => navigate('/trilha/mouse')}
+              />
+            )}
             {MODULOS.map((modulo, index) => {
               const confirmadas = unidadesConfirmadasPorModulo[modulo.id];
               const note = confirmadas?.length

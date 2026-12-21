@@ -1,0 +1,157 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fit-md);
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.itemBtn {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem;
+  border: 2px solid rgba(0, 0, 0, 0.14);
+  border-radius: 14px;
+  background: var(--color-white, #fff);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+
+.itemBtn:hover:not(:disabled) {
+  border-color: var(--color-yellow-dark, #e5a800);
+  background: var(--color-yellow-bg, #fff8d6);
+}
+
+.itemBtn:focus-visible {
+  outline: 3px solid var(--color-yellow-dark, #e5a800);
+  outline-offset: 2px;
+}
+
+.itemAtivo {
+  border-color: #2f7d4b;
+  background: #effaf3;
+}
+
+.check {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1rem;
+  color: #2f7d4b;
+}
+
+.itemAtivo .check {
+  border-color: #2f7d4b;
+  background: #2f7d4b;
+  color: #fff;
+}
+
+.itemTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 1.02rem;
+  line-height: 1.45;
+}
+
+.itemTexto small {
+  font-size: 0.92rem;
+  opacity: 0.8;
+}
+
+.perguntaBox {
+  background: var(--color-yellow-bg, #fff8d6);
+  border: 2px solid var(--color-yellow-soft, #ffe985);
+  border-radius: var(--radius-md, 14px);
+  padding: var(--fit-md) 1.15rem;
+}
+
+.perguntaTexto {
+  margin: 0 0 var(--fit-sm);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.opcoesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.opcaoBtn {
+  padding: var(--fit-sm) 1rem;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.16);
+  background: #fff;
+  color: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.opcaoBtn:hover:not(:disabled) {
+  border-color: var(--color-yellow-dark, #e5a800);
+}
+
+.opcaoAtiva {
+  border-color: var(--color-yellow-dark, #e5a800);
+  background: var(--color-yellow-pale, #fff1ad);
+}
+
+.ajudaBox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.ajudaToggle {
+  background: none;
+  border: none;
+  padding: 0.25rem 0;
+  color: #4f46e5;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ajudaTexto {
+  margin: 0;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.04);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: var(--fit-xs);
+}

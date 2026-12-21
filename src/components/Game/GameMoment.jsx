@@ -159,7 +159,9 @@ export function GameMoment({
                              children,
                              maxAttempts = 3,
                              allowSkip = true,
+                             showCeciFeedback = true,
                              onComplete,
+                             onAttempt,
                              onAbandon,
                              messages,
                            }) {
@@ -300,7 +302,13 @@ export function GameMoment({
     const indiceMsg = attempts % msgs.encourage.length;
     setAttempts(proximaTentativa);
     setCeciMessage(msgs.encourage[indiceMsg]);
-  }, [status, attempts, msgs, onComplete, coletarSinais]);
+    onAttempt?.({
+      success: false,
+      attempts: proximaTentativa,
+      meta,
+      sinais: coletarSinais(),
+    });
+  }, [status, attempts, msgs, onComplete, onAttempt, coletarSinais]);
 
   const handleSkip = useCallback(() => {
     setStatus('pulado');
@@ -355,8 +363,10 @@ export function GameMoment({
         {/* Recadinho da Cecília - sempre presente enquanto a pessoa joga:
           em dúvida (ceci-duvida) até acertar, e comemorando (ceci-acerto)
           no acerto. A fala vem de: erro/acerto/pular → ceciMessage; antes
-          da 1ª tentativa → msgs.waiting (algo curto e sem pressão). */}
-        {falaCeci && (
+          da 1ª tentativa → msgs.waiting (algo curto e sem pressão).
+          Quando a página já exibe a Ceci na coluna lateral (ex.:
+          LicaoHabilidade), showCeciFeedback={false} evita repetir a fala. */}
+        {showCeciFeedback && falaCeci && (
             <div className={styles.ceciFeedback} data-variante={varianteCeci}>
               <div className={styles.ceciAvatar} aria-hidden>
                 <Mascote variante={varianteCeci} />

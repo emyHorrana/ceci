@@ -15,6 +15,7 @@ import Conquistas from './pages/Conquistas';
 import Perfil     from './pages/Perfil';
 import Laboratorio from './pages/Laboratorio';
 import MiniModulo from './pages/MiniModulo';
+import LicaoHabilidade from './pages/LicaoHabilidade';
 import UnidadeCheckpoint from './pages/UnidadeCheckpoint';
 import BoasVindas from './pages/BoasVindas';
 import SobreNos from './pages/SobreNos';
@@ -69,6 +70,7 @@ const TITULOS = {
 function tituloDaRota(pathname) {
   if (TITULOS[pathname]) return TITULOS[pathname];
   if (pathname.startsWith('/mini-modulo/')) return 'Lição | CECI';
+  if (pathname.startsWith('/trilha/')) return 'Lição | CECI';
   if (pathname.startsWith('/unidade/')) return 'Desafio da unidade | CECI';
   return 'CECI';
 }
@@ -179,6 +181,10 @@ function App() {
                 {/* Mini-módulo: estudo de uma lição específica */}
                 {/* Ex: /mini-modulo/1-1  →  módulo 1, mini-módulo 1 */}
                 <Route path="/mini-modulo/:miniModuloId" element={<MiniModulo />} />
+
+                {/* Nova trilha adaptativa por habilidade (atrás de feature flag) */}
+                <Route path="/trilha/:modulo" element={<LicaoHabilidade />} />
+                <Route path="/trilha/:modulo/:licaoId" element={<LicaoHabilidade />} />
 
                 <Route path="/sobre-nos" element={<SobreNos />} />
 

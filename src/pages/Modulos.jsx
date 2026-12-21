@@ -21,7 +21,7 @@ import { MODULOS } from '../data/modulos';
 import { UNIDADES } from '../data/unidades';
 import { getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
-import { NOVO_MOUSE_ENABLED } from '../config/features';
+import { isModuloHabilidadesAtivo } from '../config/features';
 import { getCatalogoModulo } from '../data/habilidadesCatalogo';
 import { ModuleCard } from '../components/Cards/ModuleCard';
 import { AppLayout, PageHeader } from '../components/Layout/AppLayout';
@@ -91,7 +91,10 @@ export default function Modulos() {
     return acc;
   }, {});
 
-  const catalogoMouse = NOVO_MOUSE_ENABLED ? getCatalogoModulo('mouse') : null;
+  const modulosHabilidadesPorId = {
+    '1': isModuloHabilidadesAtivo('mouse') ? { chave: 'mouse', catalogo: getCatalogoModulo('mouse') } : null,
+    '2': isModuloHabilidadesAtivo('teclado') ? { chave: 'teclado', catalogo: getCatalogoModulo('teclado') } : null,
+  };
 
   return (
       <AppLayout>
@@ -107,18 +110,19 @@ export default function Modulos() {
         <div className={appStyles.pageContent}>
           <div className={styles.grid}>
             {MODULOS.map((modulo, index) => {
-              if (NOVO_MOUSE_ENABLED && modulo.id === '1') {
+              const novoModulo = modulosHabilidadesPorId[modulo.id];
+              if (novoModulo?.catalogo) {
                 return (
                   <ModuleCard
-                    key="mouse"
-                    title={catalogoMouse?.titulo || modulo.titulo}
-                    emoji={catalogoMouse?.emoji || modulo.emoji}
+                    key={novoModulo.chave}
+                    title={novoModulo.catalogo.titulo || modulo.titulo}
+                    emoji={novoModulo.catalogo.emoji || modulo.emoji}
                     progress={0}
-                    lessonCount={catalogoMouse?.licoes?.length || 0}
-                    status="featured"
+                    lessonCount={novoModulo.catalogo.licoes?.length || 0}
+                    status={index === 0 ? 'featured' : 'inprogress'}
                     headingLevel={2}
-                    onClick={() => navigate('/trilha/mouse')}
-                    onContinueClick={() => navigate('/trilha/mouse')}
+                    onClick={() => navigate(`/trilha/${novoModulo.chave}`)}
+                    onContinueClick={() => navigate(`/trilha/${novoModulo.chave}`)}
                     data-tour={index === 0 ? 'modulos-disponivel' : undefined}
                   />
                 );

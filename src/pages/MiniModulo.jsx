@@ -15,7 +15,7 @@ import { getMiniModulo } from '../data/modulos';
 import { getUnidadeByMiniModulo } from '../data/unidades';
 import { UserContext } from '../context/UserContext';
 import { ProgressContext } from '../context/ProgressContext';
-import { NOVO_MOUSE_ENABLED } from '../config/features';
+import { isModuloHabilidadesAtivo } from '../config/features';
 import { getPerfisAluno, responderQuestao } from '../services/algorithmService';
 import { getTempoIdealMs } from '../utils/jogoTempoIdeal';
 import { reformularExplicacao } from '../services/aiService';
@@ -118,8 +118,10 @@ export default function MiniModulo() {
   const unidade = getUnidadeByMiniModulo(miniModuloId);
 
   useEffect(() => {
-    if (NOVO_MOUSE_ENABLED && resultado?.modulo?.id === '1') {
-      navigate('/trilha/mouse', { replace: true });
+    const mapaTrilha = { '1': 'mouse', '2': 'teclado' };
+    const chave = mapaTrilha[resultado?.modulo?.id];
+    if (chave && isModuloHabilidadesAtivo(chave)) {
+      navigate(`/trilha/${chave}`, { replace: true });
     }
   }, [resultado?.modulo?.id, navigate]);
 

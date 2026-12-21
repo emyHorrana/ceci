@@ -10,7 +10,7 @@ import { ButtonPrimary } from '../components/Buttons/ButtonPrimary';
 import { ButtonOutline } from '../components/Buttons/ButtonOutline';
 import { MODULOS } from '../data/modulos';
 import { UNIDADES, UNIDADES_POR_MODULO } from '../data/unidades';
-import { NOVO_MOUSE_ENABLED } from '../config/features';
+import { isModuloHabilidadesAtivo } from '../config/features';
 import { getCatalogoModulo } from '../data/habilidadesCatalogo';
 import { getProximaUnidade, getPerfisAluno } from '../services/algorithmService';
 import { isAdmin } from '../utils/roles';
@@ -89,44 +89,49 @@ export default function Dashboard() {
       ? UNIDADES.find((u) => u.id === recomendacao.unidade.id)
       : null;
 
-  const catalogoMouse = NOVO_MOUSE_ENABLED ? getCatalogoModulo('mouse') : null;
+  const modulosHabilidadesPorId = {
+    '1': isModuloHabilidadesAtivo('mouse') ? { chave: 'mouse', catalogo: getCatalogoModulo('mouse') } : null,
+    '2': isModuloHabilidadesAtivo('teclado') ? { chave: 'teclado', catalogo: getCatalogoModulo('teclado') } : null,
+  };
 
-  const unidadesPorModulo = NOVO_MOUSE_ENABLED && catalogoMouse
-    ? UNIDADES_POR_MODULO.map((grupo) => {
-        if (grupo.moduloId !== '1') return grupo;
-        const partesMap = new Map();
-        catalogoMouse.licoes.forEach((licao) => {
-          const num = licao.parteNumero || 1;
-          if (!partesMap.has(num)) {
-            partesMap.set(num, {
-              id: `mouse-parte-${num}`,
-              titulo: licao.parteTitulo || `Parte ${num}`,
-              moduloId: '1',
-              prerequisitos: num > 1 ? [`mouse-parte-${num - 1}`] : [],
-              miniModulos: [],
-            });
-          }
-          partesMap.get(num).miniModulos.push({
-            id: licao.id,
-            titulo: licao.titulo,
-            rota: `/trilha/mouse/${licao.id}`,
-          });
+  const unidadesPorModulo = UNIDADES_POR_MODULO.map((grupo) => {
+    const novoModulo = modulosHabilidadesPorId[grupo.moduloId];
+    if (!novoModulo?.catalogo) return grupo;
+    const partesMap = new Map();
+    novoModulo.catalogo.licoes.forEach((licao) => {
+      const num = licao.parteNumero || 1;
+      if (!partesMap.has(num)) {
+        partesMap.set(num, {
+          id: `${novoModulo.chave}-parte-${num}`,
+          titulo: licao.parteTitulo || `Parte ${num}`,
+          moduloId: grupo.moduloId,
+          prerequisitos: num > 1 ? [`${novoModulo.chave}-parte-${num - 1}`] : [],
+          miniModulos: [],
         });
-        return {
-          ...grupo,
-          unidades: [...partesMap.values()],
-        };
-      })
-    : UNIDADES_POR_MODULO;
+      }
+      partesMap.get(num).miniModulos.push({
+        id: licao.id,
+        titulo: licao.titulo,
+        rota: `/trilha/${novoModulo.chave}/${licao.id}`,
+      });
+    });
+    return {
+      ...grupo,
+      unidades: [...partesMap.values()],
+    };
+  });
 
-  const proximaAulaDestino = NOVO_MOUSE_ENABLED && (!unidadeRecomendada || unidadeRecomendada.moduloId === '1')
-      ? '/trilha/mouse'
+  const moduloAlvoId = unidadeRecomendada?.moduloId || '1';
+  const novoModuloAlvo = modulosHabilidadesPorId[moduloAlvoId];
+
+  const proximaAulaDestino = novoModuloAlvo?.catalogo
+      ? `/trilha/${novoModuloAlvo.chave}`
       : unidadeRecomendada?.miniModulos?.[0]?.id
           ? `/mini-modulo/${unidadeRecomendada.miniModulos[0].id}`
           : `/mini-modulo/${MODULOS[0].miniModulos[0].id}`;
 
-  const unidadeRecomendadaTrilha = NOVO_MOUSE_ENABLED && (!unidadeRecomendada || unidadeRecomendada.moduloId === '1')
-      ? unidadesPorModulo.find((g) => g.moduloId === '1')?.unidades?.[0] || unidadeRecomendada
+  const unidadeRecomendadaTrilha = novoModuloAlvo?.catalogo
+      ? unidadesPorModulo.find((g) => g.moduloId === moduloAlvoId)?.unidades?.[0] || unidadeRecomendada
       : unidadeRecomendada;
 
   const proximaAulaLabel = recomendacao?.motivo === 'reforco' ? 'Praticar' : 'Próxima aula';

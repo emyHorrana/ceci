@@ -8,6 +8,7 @@
 // essas divisões para manter a experiência simples e acolhedora.
 
 import mouseRaw from '../../server/data/habilidades-mouse.json';
+import tecladoRaw from '../../server/data/habilidades-teclado.json';
 
 const FONTES_CATALOGO = {
   mouse: {
@@ -15,11 +16,16 @@ const FONTES_CATALOGO = {
     emoji: '🖱️',
     raw: mouseRaw,
   },
+  teclado: {
+    titulo: 'Teclado',
+    emoji: '⌨️',
+    raw: tecladoRaw,
+  },
 };
 
 function extrairCodigoArea(areaStr) {
   if (!areaStr) return null;
-  const m = String(areaStr).match(/^(D\d+)/i);
+  const m = String(areaStr).match(/^([DT]\d+)/i);
   return m ? m[1].toUpperCase() : null;
 }
 

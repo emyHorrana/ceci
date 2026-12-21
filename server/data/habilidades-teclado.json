@@ -14,7 +14,7 @@
   },
   "estatisticas": {
     "partes": 7,
-    "licoes": 97,
+    "licoes": 74,
     "habilidades": 181,
     "idsDuplicados": [],
     "prereqsNaoResolvidos": []
@@ -25,22 +25,16 @@
       "titulo": "1. Conhecer o teclado e sentar bem",
       "licaoIds": [
         "teclado-t01.1",
-        "teclado-t01.3",
         "teclado-t01.4",
         "teclado-t02.1",
-        "teclado-t02.3",
         "teclado-t02.4",
         "teclado-t02.5",
         "teclado-t02.6",
-        "teclado-t02.8",
         "teclado-t03.1",
-        "teclado-t03.3",
         "teclado-t03.4",
         "teclado-t03.5",
         "teclado-t03.6",
-        "teclado-t04.1",
-        "teclado-t04.2",
-        "teclado-t04.5"
+        "teclado-t04.1"
       ]
     },
     {
@@ -48,19 +42,13 @@
       "titulo": "2. Onde a escrita aparece e as primeiras palavras",
       "licaoIds": [
         "teclado-t12.1",
-        "teclado-t12.2",
-        "teclado-t12.5",
         "teclado-t12.7",
         "teclado-t05.1",
         "teclado-t05.2",
-        "teclado-t05.5",
-        "teclado-t05.7",
-        "teclado-t05.9",
         "teclado-t06.1",
         "teclado-t06.4",
         "teclado-t06.6",
-        "teclado-t06.8",
-        "teclado-t06.9"
+        "teclado-t06.8"
       ]
     },
     {
@@ -103,8 +91,7 @@
         "teclado-t14.8",
         "teclado-t21.1",
         "teclado-t21.3",
-        "teclado-t21.4",
-        "teclado-t21.7"
+        "teclado-t21.4"
       ]
     },
     {
@@ -118,8 +105,6 @@
         "teclado-t15.9",
         "teclado-t15.10",
         "teclado-t16.1",
-        "teclado-t16.3",
-        "teclado-t16.4",
         "teclado-t17.1",
         "teclado-t17.2",
         "teclado-t17.4",
@@ -131,10 +116,7 @@
       "titulo": "6. Digitação fluente",
       "licaoIds": [
         "teclado-t18.1",
-        "teclado-t18.3",
-        "teclado-t18.5",
-        "teclado-t18.7",
-        "teclado-t18.9"
+        "teclado-t18.5"
       ]
     },
     {
@@ -147,16 +129,11 @@
         "teclado-t19.7",
         "teclado-t19.8",
         "teclado-t20.1",
-        "teclado-t20.2",
         "teclado-t20.4",
         "teclado-t22.1",
-        "teclado-t22.3",
         "teclado-t22.4",
-        "teclado-t22.6",
         "teclado-t23.1",
-        "teclado-t23.2",
-        "teclado-t23.4",
-        "teclado-t23.6"
+        "teclado-t23.4"
       ]
     }
   ],
@@ -168,10 +145,10 @@
       "teclado-t01.1"
     ],
     "T01.3": [
-      "teclado-t01.3"
+      "teclado-t01.1"
     ],
     "T01.5": [
-      "teclado-t01.3"
+      "teclado-t01.1"
     ],
     "T01.4": [
       "teclado-t01.4"
@@ -186,12 +163,18 @@
       "teclado-t02.1"
     ],
     "T02.3": [
-      "teclado-t02.3"
+      "teclado-t02.1"
     ],
     "T02.4": [
       "teclado-t02.4"
     ],
     "T02.5": [
+      "teclado-t02.5"
+    ],
+    "T02.8": [
+      "teclado-t02.5"
+    ],
+    "T02.9": [
       "teclado-t02.5"
     ],
     "T02.6": [
@@ -200,12 +183,6 @@
     "T02.7": [
       "teclado-t02.6"
     ],
-    "T02.8": [
-      "teclado-t02.8"
-    ],
-    "T02.9": [
-      "teclado-t02.8"
-    ],
     "T03.1": [
       "teclado-t03.1"
     ],
@@ -213,7 +190,7 @@
       "teclado-t03.1"
     ],
     "T03.3": [
-      "teclado-t03.3"
+      "teclado-t03.1"
     ],
     "T03.4": [
       "teclado-t03.4"
@@ -234,16 +211,16 @@
       "teclado-t04.1"
     ],
     "T04.2": [
-      "teclado-t04.2"
+      "teclado-t04.1"
     ],
     "T04.4": [
-      "teclado-t04.2"
+      "teclado-t04.1"
     ],
     "T04.5": [
-      "teclado-t04.5"
+      "teclado-t04.1"
     ],
     "T04.6": [
-      "teclado-t04.5"
+      "teclado-t04.1"
     ],
     "T12.1": [
       "teclado-t12.1"
@@ -252,16 +229,16 @@
       "teclado-t12.1"
     ],
     "T12.2": [
-      "teclado-t12.2"
+      "teclado-t12.1"
     ],
     "T12.3": [
-      "teclado-t12.2"
+      "teclado-t12.1"
     ],
     "T12.5": [
-      "teclado-t12.5"
+      "teclado-t12.1"
     ],
     "T12.6": [
-      "teclado-t12.5"
+      "teclado-t12.1"
     ],
     "T12.7": [
       "teclado-t12.7"
@@ -279,19 +256,19 @@
       "teclado-t05.2"
     ],
     "T05.5": [
-      "teclado-t05.5"
+      "teclado-t05.2"
     ],
     "T05.6": [
-      "teclado-t05.5"
+      "teclado-t05.2"
     ],
     "T05.7": [
-      "teclado-t05.7"
+      "teclado-t05.2"
     ],
     "T05.8": [
-      "teclado-t05.7"
+      "teclado-t05.2"
     ],
     "T05.9": [
-      "teclado-t05.9"
+      "teclado-t05.2"
     ],
     "T06.1": [
       "teclado-t06.1"
@@ -318,10 +295,10 @@
       "teclado-t06.8"
     ],
     "T06.9": [
-      "teclado-t06.9"
+      "teclado-t06.8"
     ],
     "T06.10": [
-      "teclado-t06.9"
+      "teclado-t06.8"
     ],
     "T07.1": [
       "teclado-t07.1"
@@ -497,17 +474,17 @@
     "T21.5": [
       "teclado-t21.3"
     ],
+    "T21.7": [
+      "teclado-t21.3"
+    ],
+    "T21.8": [
+      "teclado-t21.3"
+    ],
     "T21.4": [
       "teclado-t21.4"
     ],
     "T21.6": [
       "teclado-t21.4"
-    ],
-    "T21.7": [
-      "teclado-t21.7"
-    ],
-    "T21.8": [
-      "teclado-t21.7"
     ],
     "T15.1": [
       "teclado-t15.1"
@@ -549,16 +526,16 @@
       "teclado-t16.1"
     ],
     "T16.3": [
-      "teclado-t16.3"
+      "teclado-t16.1"
     ],
     "T16.5": [
-      "teclado-t16.3"
+      "teclado-t16.1"
     ],
     "T16.4": [
-      "teclado-t16.4"
+      "teclado-t16.1"
     ],
     "T16.6": [
-      "teclado-t16.4"
+      "teclado-t16.1"
     ],
     "T17.1": [
       "teclado-t17.1"
@@ -591,10 +568,10 @@
       "teclado-t18.1"
     ],
     "T18.3": [
-      "teclado-t18.3"
+      "teclado-t18.1"
     ],
     "T18.4": [
-      "teclado-t18.3"
+      "teclado-t18.1"
     ],
     "T18.5": [
       "teclado-t18.5"
@@ -603,13 +580,13 @@
       "teclado-t18.5"
     ],
     "T18.7": [
-      "teclado-t18.7"
+      "teclado-t18.5"
     ],
     "T18.8": [
-      "teclado-t18.7"
+      "teclado-t18.5"
     ],
     "T18.9": [
-      "teclado-t18.9"
+      "teclado-t18.5"
     ],
     "T19.1": [
       "teclado-t19.1"
@@ -645,10 +622,10 @@
       "teclado-t20.1"
     ],
     "T20.2": [
-      "teclado-t20.2"
+      "teclado-t20.1"
     ],
     "T20.6": [
-      "teclado-t20.2"
+      "teclado-t20.1"
     ],
     "T20.4": [
       "teclado-t20.4"
@@ -663,10 +640,10 @@
       "teclado-t22.1"
     ],
     "T22.3": [
-      "teclado-t22.3"
+      "teclado-t22.1"
     ],
     "T22.8": [
-      "teclado-t22.3"
+      "teclado-t22.1"
     ],
     "T22.4": [
       "teclado-t22.4"
@@ -675,10 +652,10 @@
       "teclado-t22.4"
     ],
     "T22.6": [
-      "teclado-t22.6"
+      "teclado-t22.4"
     ],
     "T22.7": [
-      "teclado-t22.6"
+      "teclado-t22.4"
     ],
     "T23.1": [
       "teclado-t23.1"
@@ -687,10 +664,10 @@
       "teclado-t23.1"
     ],
     "T23.2": [
-      "teclado-t23.2"
+      "teclado-t23.1"
     ],
     "T23.7": [
-      "teclado-t23.2"
+      "teclado-t23.1"
     ],
     "T23.4": [
       "teclado-t23.4"
@@ -699,10 +676,10 @@
       "teclado-t23.4"
     ],
     "T23.6": [
-      "teclado-t23.6"
+      "teclado-t23.4"
     ],
     "T23.8": [
-      "teclado-t23.6"
+      "teclado-t23.4"
     ]
   },
   "licoes": [
@@ -713,7 +690,7 @@
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T01 O teclado",
       "areaCodigo": "T01",
-      "titulo": "Para que serve e que tipos há",
+      "titulo": "O que é o teclado, tipos e modelos (ABNT2 e notebook)",
       "habilidades": [
         {
           "codigo": "T01.1",
@@ -726,64 +703,7 @@
           "descricao": "Reconhecer os tipos: de mesa, de notebook, com fio, sem fio, compacto, ergonômico",
           "nivel": "Início",
           "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue dizer para que serve o teclado e diferenciá-lo do mouse e da tela e reconhecer os tipos: de mesa, de notebook, com fio, sem fio, compacto, ergonômico.",
-      "teoria": [
-        "O teclado serve para escrever e dar comandos ao computador. A tela mostra o resultado e o mouse aponta. Há teclados de mesa e de notebook, com fio e sem fio. O sem fio precisa de pilha ou bateria."
-      ],
-      "exemplo_dia_a_dia": "O teclado é a sua caneta, e a tela é o papel.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: para que serve e que tipos há.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
-      },
-      "travas": [
-        {
-          "trava": "Achar que o teclado “liga” o computador ou que escreve direto na tela",
-          "dica": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
         },
-        {
-          "trava": "Não perceber que o teclado sem fio precisa de pilha ou de receptor ou Bluetooth",
-          "dica": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Qual destes serve para escrever letras e números no computador?",
-        "reforco_se_travar": "Aperte uma tecla e olhe onde o resultado aparece: na tela.",
-        "confirmacao_alternativas": [
-          {
-            "id": "teclado",
-            "texto": "O teclado",
-            "correta": true
-          },
-          {
-            "id": "mouse",
-            "texto": "O mouse (a setinha na tela)",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t01.3",
-      "ordem": 2,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T01 O teclado",
-      "areaCodigo": "T01",
-      "titulo": "Modelos diferentes",
-      "habilidades": [
         {
           "codigo": "T01.3",
           "descricao": "Reconhecer o layout ABNT2 e diferenciá-lo do internacional",
@@ -798,18 +718,27 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue reconhecer o layout ABNT2 e diferenciá-lo do internacional e perceber as diferenças entre teclado de mesa e de notebook.",
+      "objetivo": "Ao final, a pessoa consegue dizer para que serve o teclado e diferenciá-lo do mouse e da tela e reconhecer os tipos: de mesa, de notebook, com fio, sem fio, compacto, ergonômico. Ao final, a pessoa consegue reconhecer o layout ABNT2 e diferenciá-lo do internacional e perceber as diferenças entre teclado de mesa e de notebook.",
       "teoria": [
+        "O teclado serve para escrever e dar comandos ao computador. A tela mostra o resultado e o mouse aponta. Há teclados de mesa e de notebook, com fio e sem fio. O sem fio precisa de pilha ou bateria.",
         "O teclado brasileiro, chamado ABNT2, tem a tecla Ç. Teclados de outros países podem não ter. Notebooks costumam ter menos teclas que os teclados de mesa."
       ],
-      "exemplo_dia_a_dia": "É como o controle remoto: cada aparelho tem o seu, parecido mas não igual.",
+      "exemplo_dia_a_dia": "O teclado é a sua caneta, e a tela é o papel. É como o controle remoto: cada aparelho tem o seu, parecido mas não igual.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: modelos diferentes.",
+        "abertura": "Vamos ver com calma: o que é o teclado, tipos e modelos (ABNT2 e notebook).",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Procure o Ç, à direita do L. Se ele estiver lá, o teclado provavelmente é brasileiro."
+        "travou": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
       },
       "travas": [
+        {
+          "trava": "Achar que o teclado “liga” o computador ou que escreve direto na tela",
+          "dica": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
+        },
+        {
+          "trava": "Não perceber que o teclado sem fio precisa de pilha ou de receptor ou Bluetooth",
+          "dica": "Aperte uma tecla e olhe onde o resultado aparece: na tela."
+        },
         {
           "trava": "Procurar o Ç onde ele não existe",
           "dica": "Procure o Ç, à direita do L. Se ele estiver lá, o teclado provavelmente é brasileiro."
@@ -828,17 +757,17 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Qual tecla é característica do teclado brasileiro (ABNT2)?",
-        "reforco_se_travar": "Procure o Ç, à direita do L. Se ele estiver lá, o teclado provavelmente é brasileiro.",
+        "confirmacao_pergunta": "Qual destes serve para escrever letras e números no computador?",
+        "reforco_se_travar": "Aperte uma tecla e olhe onde o resultado aparece: na tela.",
         "confirmacao_alternativas": [
           {
-            "id": "cedilha",
-            "texto": "A tecla Ç",
+            "id": "teclado",
+            "texto": "O teclado",
             "correta": true
           },
           {
-            "id": "enter",
-            "texto": "A tecla Enter (só existe no Brasil)",
+            "id": "mouse",
+            "texto": "O mouse (a setinha na tela)",
             "correta": false
           }
         ]
@@ -916,7 +845,7 @@
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T02 Partes do teclado",
       "areaCodigo": "T02",
-      "titulo": "O mapa do teclado",
+      "titulo": "O mapa do teclado e as fileiras de letras",
       "habilidades": [
         {
           "codigo": "T02.1",
@@ -929,16 +858,23 @@
           "descricao": "Localizar a fileira de números, acima das letras",
           "nivel": "Início",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T02.3",
+          "descricao": "Localizar as três fileiras de letras",
+          "nivel": "Início",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue localizar as quatro áreas: letras e números, teclas de função, teclas de edição e setas, teclado numérico e localizar a fileira de números, acima das letras.",
+      "objetivo": "Ao final, a pessoa consegue localizar as quatro áreas: letras e números, teclas de função, teclas de edição e setas, teclado numérico e localizar a fileira de números, acima das letras. Ao final, a pessoa consegue localizar as três fileiras de letras.",
       "teoria": [
-        "O teclado é dividido em regiões, como os cômodos de uma casa. No meio ficam as letras. Acima delas há uma fileira de números. No alto ficam as teclas F1 a F12. À direita ficam as setas e as teclas de edição. Alguns teclados têm ainda um bloco só de números no canto direito."
+        "O teclado é dividido em regiões, como os cômodos de uma casa. No meio ficam as letras. Acima delas há uma fileira de números. No alto ficam as teclas F1 a F12. À direita ficam as setas e as teclas de edição. Alguns teclados têm ainda um bloco só de números no canto direito.",
+        "As letras ficam em três fileiras. A de cima começa com Q, W, E. A do meio começa com A, S, D. A de baixo começa com Z, X, C. Elas não seguem a ordem do alfabeto."
       ],
-      "exemplo_dia_a_dia": "Para escrever sua idade, você pode usar a fileira de números que fica logo acima das letras.",
+      "exemplo_dia_a_dia": "Para escrever sua idade, você pode usar a fileira de números que fica logo acima das letras. É como um mercado: os produtos não estão em ordem alfabética, mas cada um tem seu lugar, e com o tempo você sabe onde ir.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: o mapa do teclado.",
+        "abertura": "Vamos ver com calma: o mapa do teclado e as fileiras de letras.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Não precisa decorar tudo. Comece por duas regiões: as letras no meio e os números logo acima."
@@ -951,6 +887,10 @@
         {
           "trava": "Achar que os números só ficam à direita",
           "dica": "Não precisa decorar tudo. Comece por duas regiões: as letras no meio e os números logo acima."
+        },
+        {
+          "trava": "Procurar as letras em ordem alfabética (A, B, C...), que não é a ordem do teclado",
+          "dica": "Procure uma fileira de cada vez. Olhe da esquerda para a direita, sem pressa, até achar a letra."
         }
       ],
       "demonstracao": null,
@@ -969,65 +909,6 @@
           {
             "id": "baixo",
             "texto": "Os números ficam embaixo e as letras no alto (F1 a F12)",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t02.3",
-      "ordem": 5,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T02 Partes do teclado",
-      "areaCodigo": "T02",
-      "titulo": "As três fileiras de letras",
-      "habilidades": [
-        {
-          "codigo": "T02.3",
-          "descricao": "Localizar as três fileiras de letras",
-          "nivel": "Início",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue localizar as três fileiras de letras.",
-      "teoria": [
-        "As letras ficam em três fileiras. A de cima começa com Q, W, E. A do meio começa com A, S, D. A de baixo começa com Z, X, C. Elas não seguem a ordem do alfabeto."
-      ],
-      "exemplo_dia_a_dia": "É como um mercado: os produtos não estão em ordem alfabética, mas cada um tem seu lugar, e com o tempo você sabe onde ir.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: as três fileiras de letras.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Procure uma fileira de cada vez. Olhe da esquerda para a direita, sem pressa, até achar a letra."
-      },
-      "travas": [
-        {
-          "trava": "Procurar as letras em ordem alfabética (A, B, C...), que não é a ordem do teclado",
-          "dica": "Procure uma fileira de cada vez. Olhe da esquerda para a direita, sem pressa, até achar a letra."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "As letras do teclado seguem a ordem do alfabeto (A, B, C, D...)?",
-        "reforco_se_travar": "Procure uma fileira de cada vez. Olhe da esquerda para a direita, sem pressa, até achar a letra.",
-        "confirmacao_alternativas": [
-          {
-            "id": "nao",
-            "texto": "Não, ficam em três fileiras (Q-W-E, A-S-D, Z-X-C)",
-            "correta": true
-          },
-          {
-            "id": "sim",
-            "texto": "Sim, começam com A, B, C na primeira fileira",
             "correta": false
           }
         ]
@@ -1091,23 +972,36 @@
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T02 Partes do teclado",
       "areaCodigo": "T02",
-      "titulo": "Teclas que ajudam outras",
+      "titulo": "Teclas ajudantes, luzes e marcas de orientação",
       "habilidades": [
         {
           "codigo": "T02.5",
           "descricao": "Localizar Shift, Ctrl, Alt, AltGr e a tecla Windows",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T02.8",
+          "descricao": "Reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock",
+          "nivel": "Início",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T02.9",
+          "descricao": "Achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico",
+          "nivel": "Início",
+          "como_saber": "Pessoa"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue localizar Shift, Ctrl, Alt, AltGr e a tecla Windows.",
+      "objetivo": "Ao final, a pessoa consegue localizar Shift, Ctrl, Alt, AltGr e a tecla Windows. Ao final, a pessoa consegue reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock e achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico.",
       "teoria": [
-        "Shift, Ctrl, Alt e AltGr quase nunca fazem algo sozinhas: elas mudam o que outra tecla faz. A tecla Windows, com o desenho de uma janela, abre o menu Iniciar. Algumas existem dos dois lados do teclado."
+        "Shift, Ctrl, Alt e AltGr quase nunca fazem algo sozinhas: elas mudam o que outra tecla faz. A tecla Windows, com o desenho de uma janela, abre o menu Iniciar. Algumas existem dos dois lados do teclado.",
+        "Alguns teclados têm luzinhas que avisam quando uma função está ligada, como o Caps Lock (tudo maiúsculo) e o Num Lock (números do teclado numérico). As teclas F e J têm um risquinho em relevo, e o 5 do teclado numérico também."
       ],
-      "exemplo_dia_a_dia": "Elas são como ajudantes: você chama o ajudante e ele muda o resultado da tecla seguinte.",
+      "exemplo_dia_a_dia": "Elas são como ajudantes: você chama o ajudante e ele muda o resultado da tecla seguinte. O risquinho é como o piso tátil da calçada: ajuda a se achar sem olhar.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: teclas que ajudam outras.",
+        "abertura": "Vamos ver com calma: teclas ajudantes, luzes e marcas de orientação.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt."
@@ -1116,6 +1010,18 @@
         {
           "trava": "Esquecer que há uma de cada lado do teclado",
           "dica": "Comece procurando no canto de baixo, à esquerda. Ali ficam Ctrl, Windows e Alt."
+        },
+        {
+          "trava": "Não notar a luz acesa",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
+        },
+        {
+          "trava": "Não saber que existem",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
+        },
+        {
+          "trava": "olhar para o teclado em vez de sentir",
+          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
         }
       ],
       "demonstracao": null,
@@ -1201,86 +1107,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t02.8",
-      "ordem": 9,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T02 Partes do teclado",
-      "areaCodigo": "T02",
-      "titulo": "Luzes e marcas de orientação",
-      "habilidades": [
-        {
-          "codigo": "T02.8",
-          "descricao": "Reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock",
-          "nivel": "Início",
-          "como_saber": "Site + pergunta"
-        },
-        {
-          "codigo": "T02.9",
-          "descricao": "Achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico",
-          "nivel": "Início",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue reconhecer as luzes indicadoras, como as de Caps Lock e Num Lock e achar as marcas em relevo das teclas F e J, e do 5 do teclado numérico.",
-      "teoria": [
-        "Alguns teclados têm luzinhas que avisam quando uma função está ligada, como o Caps Lock (tudo maiúsculo) e o Num Lock (números do teclado numérico). As teclas F e J têm um risquinho em relevo, e o 5 do teclado numérico também."
-      ],
-      "exemplo_dia_a_dia": "O risquinho é como o piso tátil da calçada: ajuda a se achar sem olhar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: luzes e marcas de orientação.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-      },
-      "travas": [
-        {
-          "trava": "Não notar a luz acesa",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        },
-        {
-          "trava": "Não saber que existem",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        },
-        {
-          "trava": "olhar para o teclado em vez de sentir",
-          "dica": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Para que servem os risquinhos em relevo nas teclas F e J?",
-        "reforco_se_travar": "Passe o dedo devagar sobre o F e depois sobre o J. Sentiu o relevo? É ali que os dedos indicadores descansam.",
-        "confirmacao_alternativas": [
-          {
-            "id": "guiar",
-            "texto": "Para ajudar a achar a posição das mãos pelo tato, sem olhar",
-            "correta": true
-          },
-          {
-            "id": "enfeite",
-            "texto": "São apenas um detalhe de fábrica, sem função prática",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t03.1",
       "ordem": 10,
       "parteNumero": 1,
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T03 Reconhecer as teclas",
       "areaCodigo": "T03",
-      "titulo": "Achar letras e números",
+      "titulo": "Achar letras, números e teclas que confundem",
       "habilidades": [
         {
           "codigo": "T03.1",
@@ -1293,16 +1126,23 @@
           "descricao": "Achar o número pedido",
           "nivel": "Início",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T03.3",
+          "descricao": "Distinguir teclas parecidas: I e L, O e zero, M e N, B e V",
+          "nivel": "Início",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue achar a letra pedida no teclado e achar o número pedido.",
+      "objetivo": "Ao final, a pessoa consegue achar a letra pedida no teclado e achar o número pedido. Ao final, a pessoa consegue distinguir teclas parecidas: I e L, O e zero, M e N, B e V.",
       "teoria": [
-        "Cada tecla tem desenhado o que ela escreve. Para achar uma letra, procure nas três fileiras do meio. Para achar um número, procure na fileira de cima ou no teclado numérico."
+        "Cada tecla tem desenhado o que ela escreve. Para achar uma letra, procure nas três fileiras do meio. Para achar um número, procure na fileira de cima ou no teclado numérico.",
+        "Algumas teclas parecem iguais ou são vizinhas. A letra O fica na fileira de letras; o zero fica com os números. A letra I, a letra L e o número 1 também se parecem. M e N são vizinhas, assim como B e V."
       ],
-      "exemplo_dia_a_dia": "Comece pelas letras do seu nome. São as que você mais vai querer encontrar.",
+      "exemplo_dia_a_dia": "Comece pelas letras do seu nome. São as que você mais vai querer encontrar. Em um endereço de e-mail, trocar o zero pela letra O faz a mensagem não chegar.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: achar letras e números.",
+        "abertura": "Vamos ver com calma: achar letras, números e teclas que confundem.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Diga a letra em voz alta e procure uma fileira por vez. Demorar no começo é normal."
@@ -1315,6 +1155,10 @@
         {
           "trava": "Confundir a fileira de cima com o teclado numérico",
           "dica": "Diga a letra em voz alta e procure uma fileira por vez. Demorar no começo é normal."
+        },
+        {
+          "trava": "Apertar a tecla vizinha",
+          "dica": "Pergunte: é letra ou número? Se for número, vá para a fileira de cima."
         }
       ],
       "demonstracao": null,
@@ -1333,65 +1177,6 @@
           {
             "id": "f1-f12",
             "texto": "Na fileira bem de cima (F1 a F12)",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t03.3",
-      "ordem": 11,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T03 Reconhecer as teclas",
-      "areaCodigo": "T03",
-      "titulo": "Teclas que confundem",
-      "habilidades": [
-        {
-          "codigo": "T03.3",
-          "descricao": "Distinguir teclas parecidas: I e L, O e zero, M e N, B e V",
-          "nivel": "Início",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue distinguir teclas parecidas: I e L, O e zero, M e N, B e V.",
-      "teoria": [
-        "Algumas teclas parecem iguais ou são vizinhas. A letra O fica na fileira de letras; o zero fica com os números. A letra I, a letra L e o número 1 também se parecem. M e N são vizinhas, assim como B e V."
-      ],
-      "exemplo_dia_a_dia": "Em um endereço de e-mail, trocar o zero pela letra O faz a mensagem não chegar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: teclas que confundem.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Pergunte: é letra ou número? Se for número, vá para a fileira de cima."
-      },
-      "travas": [
-        {
-          "trava": "Apertar a tecla vizinha",
-          "dica": "Pergunte: é letra ou número? Se for número, vá para a fileira de cima."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Ao digitar um endereço de e-mail, qual é a diferença entre a letra O e o zero (0)?",
-        "reforco_se_travar": "Pergunte: é letra ou número? Se for número, vá para a fileira de cima.",
-        "confirmacao_alternativas": [
-          {
-            "id": "diferentes",
-            "texto": "São teclas diferentes: O fica nas letras e 0 fica nos números",
-            "correta": true
-          },
-          {
-            "id": "iguais",
-            "texto": "São a mesma tecla, o computador entende igual",
             "correta": false
           }
         ]
@@ -1571,7 +1356,7 @@
       "parteTitulo": "1. Conhecer o teclado e sentar bem",
       "area": "T04 Postura e conforto",
       "areaCodigo": "T04",
-      "titulo": "Sentar e organizar a mesa",
+      "titulo": "Postura na mesa, punhos leves, descanso e visão",
       "habilidades": [
         {
           "codigo": "T04.1",
@@ -1584,52 +1369,7 @@
           "descricao": "Posicionar o teclado e a tela à frente, na altura certa",
           "nivel": "Início",
           "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue sentar com as costas apoiadas e os pés no chão e posicionar o teclado e a tela à frente, na altura certa.",
-      "teoria": [
-        "Apoie as costas na cadeira e os pés no chão. Deixe o teclado à sua frente e a tela na direção dos olhos, sem precisar virar o pescoço."
-      ],
-      "exemplo_dia_a_dia": "Sente como em uma conversa longa e confortável, sem ficar na beirada.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: sentar e organizar a mesa.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
-      },
-      "travas": [
-        {
-          "trava": "Cadeira baixa ou alta demais, sentar na ponta",
-          "dica": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
         },
-        {
-          "trava": "Teclado alto demais, tela muito perto ou muito de lado",
-          "dica": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu ajustar sua cadeira, o teclado à sua frente e a tela na altura dos olhos?",
-        "reforco_se_travar": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t04.2",
-      "ordem": 16,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T04 Postura e conforto",
-      "areaCodigo": "T04",
-      "titulo": "Punhos e toque leve",
-      "habilidades": [
         {
           "codigo": "T04.2",
           "descricao": "Deixar os antebraços e punhos retos, sem apoiar o punho enquanto digita",
@@ -1641,52 +1381,7 @@
           "descricao": "Apertar as teclas com leveza, sem força excessiva",
           "nivel": "Início",
           "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue deixar os antebraços e punhos retos, sem apoiar o punho enquanto digita e apertar as teclas com leveza, sem força excessiva.",
-      "teoria": [
-        "Deixe os punhos retos, sem apoiar na quina da mesa enquanto digita. As teclas não precisam de força."
-      ],
-      "exemplo_dia_a_dia": "Toque a tecla como quem toca a tela do celular, com um pouco mais de firmeza.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: punhos e toque leve.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Solte os ombros e experimente apertar cada vez mais de leve."
-      },
-      "travas": [
-        {
-          "trava": "Punhos dobrados para cima ou apoiados na quina da mesa",
-          "dica": "Solte os ombros e experimente apertar cada vez mais de leve."
         },
-        {
-          "trava": "Bater nas teclas com força",
-          "dica": "Solte os ombros e experimente apertar cada vez mais de leve."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você conseguiu manter os punhos retos e digitar com toque leve, sem fazer força?",
-        "reforco_se_travar": "Solte os ombros e experimente apertar cada vez mais de leve."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t04.5",
-      "ordem": 17,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o teclado e sentar bem",
-      "area": "T04 Postura e conforto",
-      "areaCodigo": "T04",
-      "titulo": "Descanso e visão",
-      "habilidades": [
         {
           "codigo": "T04.5",
           "descricao": "Fazer pausas e pequenos alongamentos",
@@ -1701,18 +1396,36 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue fazer pausas e pequenos alongamentos e ajustar a luz do ambiente e o tamanho das letras na tela.",
+      "objetivo": "Ao final, a pessoa consegue sentar com as costas apoiadas e os pés no chão e posicionar o teclado e a tela à frente, na altura certa. Ao final, a pessoa consegue deixar os antebraços e punhos retos, sem apoiar o punho enquanto digita e apertar as teclas com leveza, sem força excessiva. Ao final, a pessoa consegue fazer pausas e pequenos alongamentos e ajustar a luz do ambiente e o tamanho das letras na tela.",
       "teoria": [
+        "Apoie as costas na cadeira e os pés no chão. Deixe o teclado à sua frente e a tela na direção dos olhos, sem precisar virar o pescoço.",
+        "Deixe os punhos retos, sem apoiar na quina da mesa enquanto digita. As teclas não precisam de força.",
         "Faça pausas, levante e mexa as mãos. Evite reflexo na tela e aumente as letras se precisar. Se dor ou formigamento continuarem, procure um profissional de saúde."
       ],
-      "exemplo_dia_a_dia": "Ao terminar uma lição, olhe para longe por alguns instantes.",
+      "exemplo_dia_a_dia": "Sente como em uma conversa longa e confortável, sem ficar na beirada. Toque a tecla como quem toca a tela do celular, com um pouco mais de firmeza. Ao terminar uma lição, olhe para longe por alguns instantes.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: descanso e visão.",
+        "abertura": "Vamos ver com calma: postura na mesa, punhos leves, descanso e visão.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Está franzindo os olhos ou chegando perto da tela? Aumente o texto ou peça ajuda para isso."
+        "travou": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
       },
       "travas": [
+        {
+          "trava": "Cadeira baixa ou alta demais, sentar na ponta",
+          "dica": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
+        },
+        {
+          "trava": "Teclado alto demais, tela muito perto ou muito de lado",
+          "dica": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
+        },
+        {
+          "trava": "Punhos dobrados para cima ou apoiados na quina da mesa",
+          "dica": "Solte os ombros e experimente apertar cada vez mais de leve."
+        },
+        {
+          "trava": "Bater nas teclas com força",
+          "dica": "Solte os ombros e experimente apertar cada vez mais de leve."
+        },
         {
           "trava": "Seguir digitando mesmo cansado",
           "dica": "Está franzindo os olhos ou chegando perto da tela? Aumente o texto ou peça ajuda para isso."
@@ -1731,8 +1444,8 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "pessoa",
       "adaptativo": {
-        "confirmacao_pergunta": "Você ajustou o brilho/posição da tela para evitar reflexos e lembrou de fazer pequenas pausas?",
-        "reforco_se_travar": "Está franzindo os olhos ou chegando perto da tela? Aumente o texto ou peça ajuda para isso."
+        "confirmacao_pergunta": "Você conseguiu ajustar sua cadeira, o teclado à sua frente e a tela na altura dos olhos?",
+        "reforco_se_travar": "Confira três pontos: costas apoiadas, pés apoiados, tela em frente."
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -1746,7 +1459,7 @@
       "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
       "area": "T12 Onde o texto aparece",
       "areaCodigo": "T12",
-      "titulo": "Seta e barrinha",
+      "titulo": "Onde o texto aparece: barrinha que pisca e clicar no campo certo",
       "habilidades": [
         {
           "codigo": "T12.1",
@@ -1759,16 +1472,42 @@
           "descricao": "Entender que o texto aparece onde a barra piscando está",
           "nivel": "Início",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T12.2",
+          "descricao": "Entender que é preciso clicar no campo antes de digitar",
+          "nivel": "Início",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T12.3",
+          "descricao": "Perceber se o campo está ativo: borda destacada, barra piscando",
+          "nivel": "Início",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T12.5",
+          "descricao": "Colocar a barra no meio de um texto com um clique",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T12.6",
+          "descricao": "Perceber para qual janela ou campo vai o que está digitando",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue distinguir a seta do mouse da barra piscando do texto e entender que o texto aparece onde a barra piscando está.",
+      "objetivo": "Ao final, a pessoa consegue distinguir a seta do mouse da barra piscando do texto e entender que o texto aparece onde a barra piscando está. Ao final, a pessoa consegue entender que é preciso clicar no campo antes de digitar e perceber se o campo está ativo: borda destacada, barra piscando. Ao final, a pessoa consegue colocar a barra no meio de um texto com um clique e perceber para qual janela ou campo vai o que está digitando.",
       "teoria": [
-        "Há duas marcas na tela. A seta é do mouse e serve para apontar. A barrinha em pé que pisca é o cursor de texto e mostra onde as letras vão aparecer."
+        "Há duas marcas na tela. A seta é do mouse e serve para apontar. A barrinha em pé que pisca é o cursor de texto e mostra onde as letras vão aparecer.",
+        "Campo é o espaço onde se escreve, como a caixa de pesquisa. Antes de digitar, clique dentro dele. A barrinha começa a piscar e, muitas vezes, a borda muda de cor.",
+        "Você pode clicar no meio de um texto para levar a barrinha até lá. Quando há várias janelas abertas, o que você digita vai só para a janela e o campo escolhidos por último."
       ],
-      "exemplo_dia_a_dia": "A barrinha é a ponta da sua caneta: a escrita sai de onde ela está.",
+      "exemplo_dia_a_dia": "A barrinha é a ponta da sua caneta: a escrita sai de onde ela está. Em um formulário de papel, você primeiro põe a caneta na linha certa e depois escreve. Faltou uma letra no nome? Clique onde ela deveria estar e digite só essa letra.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: seta e barrinha.",
+        "abertura": "Vamos ver com calma: onde o texto aparece: barrinha que pisca e clicar no campo certo.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Antes de digitar, procure o que está piscando. É ali que você vai escrever."
@@ -1781,6 +1520,22 @@
         {
           "trava": "Esperar que as letras apareçam no começo ou no fim, em vez de no ponto da barra",
           "dica": "Antes de digitar, procure o que está piscando. É ali que você vai escrever."
+        },
+        {
+          "trava": "Digitar sem clicar e achar que o teclado quebrou",
+          "dica": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo."
+        },
+        {
+          "trava": "Não notar o destaque",
+          "dica": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo."
+        },
+        {
+          "trava": "Clicar um pouco ao lado e escrever no lugar errado",
+          "dica": "Clique, pare e olhe onde a barrinha ficou. Só depois digite."
+        },
+        {
+          "trava": "Digitar em uma janela que não é a ativa",
+          "dica": "Clique, pare e olhe onde a barrinha ficou. Só depois digite."
         }
       ],
       "demonstracao": null,
@@ -1799,144 +1554,6 @@
           {
             "id": "seta",
             "texto": "A seta do mouse",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t12.2",
-      "ordem": 19,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T12 Onde o texto aparece",
-      "areaCodigo": "T12",
-      "titulo": "Escolher o campo antes",
-      "habilidades": [
-        {
-          "codigo": "T12.2",
-          "descricao": "Entender que é preciso clicar no campo antes de digitar",
-          "nivel": "Início",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T12.3",
-          "descricao": "Perceber se o campo está ativo: borda destacada, barra piscando",
-          "nivel": "Início",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue entender que é preciso clicar no campo antes de digitar e perceber se o campo está ativo: borda destacada, barra piscando.",
-      "teoria": [
-        "Campo é o espaço onde se escreve, como a caixa de pesquisa. Antes de digitar, clique dentro dele. A barrinha começa a piscar e, muitas vezes, a borda muda de cor."
-      ],
-      "exemplo_dia_a_dia": "Em um formulário de papel, você primeiro põe a caneta na linha certa e depois escreve.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: escolher o campo antes.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo."
-      },
-      "travas": [
-        {
-          "trava": "Digitar sem clicar e achar que o teclado quebrou",
-          "dica": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo."
-        },
-        {
-          "trava": "Não notar o destaque",
-          "dica": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você clicou em um campo de texto e nada apareceu ao digitar. O que fazer primeiro?",
-        "reforco_se_travar": "Digitou e nada apareceu? O teclado provavelmente está bem. Clique dentro do campo e tente de novo.",
-        "confirmacao_alternativas": [
-          {
-            "id": "clicar",
-            "texto": "Clicar dentro do campo até a barrinha começar a piscar",
-            "correta": true
-          },
-          {
-            "id": "reiniciar",
-            "texto": "Desligar o computador porque o teclado quebrou",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t12.5",
-      "ordem": 20,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T12 Onde o texto aparece",
-      "areaCodigo": "T12",
-      "titulo": "Levar a barrinha ao lugar certo",
-      "habilidades": [
-        {
-          "codigo": "T12.5",
-          "descricao": "Colocar a barra no meio de um texto com um clique",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T12.6",
-          "descricao": "Perceber para qual janela ou campo vai o que está digitando",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue colocar a barra no meio de um texto com um clique e perceber para qual janela ou campo vai o que está digitando.",
-      "teoria": [
-        "Você pode clicar no meio de um texto para levar a barrinha até lá. Quando há várias janelas abertas, o que você digita vai só para a janela e o campo escolhidos por último."
-      ],
-      "exemplo_dia_a_dia": "Faltou uma letra no nome? Clique onde ela deveria estar e digite só essa letra.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: levar a barrinha ao lugar certo.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Clique, pare e olhe onde a barrinha ficou. Só depois digite."
-      },
-      "travas": [
-        {
-          "trava": "Clicar um pouco ao lado e escrever no lugar errado",
-          "dica": "Clique, pare e olhe onde a barrinha ficou. Só depois digite."
-        },
-        {
-          "trava": "Digitar em uma janela que não é a ativa",
-          "dica": "Clique, pare e olhe onde a barrinha ficou. Só depois digite."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Se faltou uma letra no meio de um nome já digitado, o que você pode fazer?",
-        "reforco_se_travar": "Clique, pare e olhe onde a barrinha ficou. Só depois digite.",
-        "confirmacao_alternativas": [
-          {
-            "id": "clicar-meio",
-            "texto": "Clicar bem no lugar onde faltou a letra e digitar só ela",
-            "correta": true
-          },
-          {
-            "id": "apagar-tudo",
-            "texto": "Apagar o nome inteiro e começar do zero",
             "correta": false
           }
         ]
@@ -2069,7 +1686,7 @@
       "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
       "area": "T05 Mãos e dedos",
       "areaCodigo": "T05",
-      "titulo": "Cada dedo, sua região",
+      "titulo": "Cada dedo na sua região, toque curto e ritmo confortável",
       "habilidades": [
         {
           "codigo": "T05.2",
@@ -2082,16 +1699,49 @@
           "descricao": "Usar as duas mãos, de acordo com a divisão do teclado",
           "nivel": "Meio",
           "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T05.5",
+          "descricao": "Apertar uma tecla por vez e soltá-la",
+          "nivel": "Início",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T05.6",
+          "descricao": "Evitar letras repetidas por segurar a tecla",
+          "nivel": "Início",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T05.7",
+          "descricao": "Fazer movimentos curtos e voltar à posição de partida",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T05.8",
+          "descricao": "Alternar as mãos em sequências de letras",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T05.9",
+          "descricao": "Digitar com uma técnica própria, de um ou dois dedos, com conforto e sem erros",
+          "nivel": "Início",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue dizer qual dedo cuida de cada grupo de teclas e usar as duas mãos, de acordo com a divisão do teclado.",
+      "objetivo": "Ao final, a pessoa consegue dizer qual dedo cuida de cada grupo de teclas e usar as duas mãos, de acordo com a divisão do teclado. Ao final, a pessoa consegue apertar uma tecla por vez e soltá-la e evitar letras repetidas por segurar a tecla. Ao final, a pessoa consegue fazer movimentos curtos e voltar à posição de partida e alternar as mãos em sequências de letras. Ao final, a pessoa consegue digitar com uma técnica própria, de um ou dois dedos, com conforto e sem erros.",
       "teoria": [
-        "Na técnica tradicional, a mão esquerda cuida do lado esquerdo e a direita do lado direito. Cada dedo alcança as teclas acima e abaixo do seu lugar de descanso. Os indicadores cuidam de duas colunas cada um."
+        "Na técnica tradicional, a mão esquerda cuida do lado esquerdo e a direita do lado direito. Cada dedo alcança as teclas acima e abaixo do seu lugar de descanso. Os indicadores cuidam de duas colunas cada um.",
+        "Aperte uma tecla e solte logo. Se ficar segurando, a letra se repete várias vezes.",
+        "Mova só o dedo necessário e volte à posição de descanso. Quando as mãos se revezam, a digitação costuma ficar mais leve.",
+        "Digitar com um ou dois dedos não é errado. Se o texto sai certo e você está confortável, está funcionando. Usar mais dedos é uma possibilidade para quando você quiser."
       ],
-      "exemplo_dia_a_dia": "É como dividir tarefas em casa: cada um faz a sua parte e ninguém fica sobrecarregado.",
+      "exemplo_dia_a_dia": "É como dividir tarefas em casa: cada um faz a sua parte e ninguém fica sobrecarregado. O toque é como o de uma campainha: rápido e leve. Na palavra pai, a mão direita faz o P, a esquerda o A e a direita o I. Muita gente escreve mensagens todos os dias com dois dedos.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: cada dedo, sua região.",
+        "abertura": "Vamos ver com calma: cada dedo na sua região, toque curto e ritmo confortável.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Comece apenas dividindo o teclado ao meio: letra da esquerda, mão esquerda; letra da direita, mão direita."
@@ -2104,6 +1754,26 @@
         {
           "trava": "Usar sempre a mesma mão para tudo",
           "dica": "Comece apenas dividindo o teclado ao meio: letra da esquerda, mão esquerda; letra da direita, mão direita."
+        },
+        {
+          "trava": "Apertar duas teclas juntas, ou segurar",
+          "dica": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace."
+        },
+        {
+          "trava": "Escrever “aaaaa” sem querer",
+          "dica": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace."
+        },
+        {
+          "trava": "Mãos que “viajam” pelo teclado e perdem a referência",
+          "dica": "Vá devagar: aperte, volte, e só então procure a próxima letra."
+        },
+        {
+          "trava": "Tropeçar quando duas letras seguidas ficam na mesma mão",
+          "dica": "Vá devagar: aperte, volte, e só então procure a próxima letra."
+        },
+        {
+          "trava": "Sentir que “está fazendo errado” e desistir",
+          "dica": "Escolha o jeito mais confortável e concentre-se em acertar. A rapidez pode vir depois."
         }
       ],
       "demonstracao": null,
@@ -2122,203 +1792,6 @@
           {
             "id": "mindinho",
             "texto": "O dedo mindinho",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t05.5",
-      "ordem": 24,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T05 Mãos e dedos",
-      "areaCodigo": "T05",
-      "titulo": "Toque curto",
-      "habilidades": [
-        {
-          "codigo": "T05.5",
-          "descricao": "Apertar uma tecla por vez e soltá-la",
-          "nivel": "Início",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T05.6",
-          "descricao": "Evitar letras repetidas por segurar a tecla",
-          "nivel": "Início",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue apertar uma tecla por vez e soltá-la e evitar letras repetidas por segurar a tecla.",
-      "teoria": [
-        "Aperte uma tecla e solte logo. Se ficar segurando, a letra se repete várias vezes."
-      ],
-      "exemplo_dia_a_dia": "O toque é como o de uma campainha: rápido e leve.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: toque curto.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace."
-      },
-      "travas": [
-        {
-          "trava": "Apertar duas teclas juntas, ou segurar",
-          "dica": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace."
-        },
-        {
-          "trava": "Escrever “aaaaa” sem querer",
-          "dica": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "O que acontece se você ficar segurando uma tecla de letra sem soltar?",
-        "reforco_se_travar": "Saiu uma fila de letras iguais? Solte a tecla e apague as que sobraram com o Backspace.",
-        "confirmacao_alternativas": [
-          {
-            "id": "repete",
-            "texto": "A letra se repete várias vezes na tela",
-            "correta": true
-          },
-          {
-            "id": "maiuscula",
-            "texto": "A letra vira maiúscula sozinha",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t05.7",
-      "ordem": 25,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T05 Mãos e dedos",
-      "areaCodigo": "T05",
-      "titulo": "Ir e voltar",
-      "habilidades": [
-        {
-          "codigo": "T05.7",
-          "descricao": "Fazer movimentos curtos e voltar à posição de partida",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "T05.8",
-          "descricao": "Alternar as mãos em sequências de letras",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue fazer movimentos curtos e voltar à posição de partida e alternar as mãos em sequências de letras.",
-      "teoria": [
-        "Mova só o dedo necessário e volte à posição de descanso. Quando as mãos se revezam, a digitação costuma ficar mais leve."
-      ],
-      "exemplo_dia_a_dia": "Na palavra pai, a mão direita faz o P, a esquerda o A e a direita o I.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: ir e voltar.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Vá devagar: aperte, volte, e só então procure a próxima letra."
-      },
-      "travas": [
-        {
-          "trava": "Mãos que “viajam” pelo teclado e perdem a referência",
-          "dica": "Vá devagar: aperte, volte, e só então procure a próxima letra."
-        },
-        {
-          "trava": "Tropeçar quando duas letras seguidas ficam na mesma mão",
-          "dica": "Vá devagar: aperte, volte, e só então procure a próxima letra."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Por que ajuda voltar os dedos à posição de descanso depois de apertar uma tecla?",
-        "reforco_se_travar": "Vá devagar: aperte, volte, e só então procure a próxima letra.",
-        "confirmacao_alternativas": [
-          {
-            "id": "referencia",
-            "texto": "Porque mantém sua referência no teclado sem precisar procurar tudo de novo",
-            "correta": true
-          },
-          {
-            "id": "desligar",
-            "texto": "Porque o teclado desliga se o dedo sair do lugar",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t05.9",
-      "ordem": 26,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T05 Mãos e dedos",
-      "areaCodigo": "T05",
-      "titulo": "O seu jeito também vale",
-      "habilidades": [
-        {
-          "codigo": "T05.9",
-          "descricao": "Digitar com uma técnica própria, de um ou dois dedos, com conforto e sem erros",
-          "nivel": "Início",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar com uma técnica própria, de um ou dois dedos, com conforto e sem erros.",
-      "teoria": [
-        "Digitar com um ou dois dedos não é errado. Se o texto sai certo e você está confortável, está funcionando. Usar mais dedos é uma possibilidade para quando você quiser."
-      ],
-      "exemplo_dia_a_dia": "Muita gente escreve mensagens todos os dias com dois dedos.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: o seu jeito também vale.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Escolha o jeito mais confortável e concentre-se em acertar. A rapidez pode vir depois."
-      },
-      "travas": [
-        {
-          "trava": "Sentir que “está fazendo errado” e desistir",
-          "dica": "Escolha o jeito mais confortável e concentre-se em acertar. A rapidez pode vir depois."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Digitar com um ou dois dedos é errado?",
-        "reforco_se_travar": "Escolha o jeito mais confortável e concentre-se em acertar. A rapidez pode vir depois.",
-        "confirmacao_alternativas": [
-          {
-            "id": "nao",
-            "texto": "Não! Se o texto sai certo e você está confortável, o seu jeito também vale",
-            "correta": true
-          },
-          {
-            "id": "sim",
-            "texto": "Sim, o computador só aceita se usar os dez dedos",
             "correta": false
           }
         ]
@@ -2520,71 +1993,14 @@
       "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
       "area": "T06 Digitação básica",
       "areaCodigo": "T06",
-      "titulo": "Copiar um texto",
+      "titulo": "Do copiar um texto ao escrever com suas palavras",
       "habilidades": [
         {
           "codigo": "T06.8",
           "descricao": "Copiar um texto do papel ou da tela, olhando alternadamente",
           "nivel": "Meio",
           "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue copiar um texto do papel ou da tela, olhando alternadamente.",
-      "teoria": [
-        "Copiar é ler um pedaço, digitar e voltar ao texto. Leia poucas palavras de cada vez."
-      ],
-      "exemplo_dia_a_dia": "Ao passar uma receita do caderno para o computador, um dedo ou uma régua no papel marca a linha.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: copiar um texto.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Copie uma palavra por vez e marque onde parou."
-      },
-      "travas": [
-        {
-          "trava": "Perder a linha ao voltar os olhos",
-          "dica": "Copie uma palavra por vez e marque onde parou."
         },
-        {
-          "trava": "pular palavras",
-          "dica": "Copie uma palavra por vez e marque onde parou."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Qual é a melhor forma de copiar um texto sem se perder?",
-        "reforco_se_travar": "Copie uma palavra por vez e marque onde parou.",
-        "confirmacao_alternativas": [
-          {
-            "id": "pedacos",
-            "texto": "Ler poucas palavras de cada vez, digitar e voltar ao texto",
-            "correta": true
-          },
-          {
-            "id": "decorar",
-            "texto": "Decorar o texto inteiro antes de olhar para o teclado",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t06.9",
-      "ordem": 31,
-      "parteNumero": 2,
-      "parteTitulo": "2. Onde a escrita aparece e as primeiras palavras",
-      "area": "T06 Digitação básica",
-      "areaCodigo": "T06",
-      "titulo": "Escrever com suas palavras",
-      "habilidades": [
         {
           "codigo": "T06.9",
           "descricao": "Escrever um texto próprio, pensando e digitando ao mesmo tempo",
@@ -2599,18 +2015,27 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue escrever um texto próprio, pensando e digitando ao mesmo tempo e digitar um parágrafo curto em ritmo confortável.",
+      "objetivo": "Ao final, a pessoa consegue copiar um texto do papel ou da tela, olhando alternadamente. Ao final, a pessoa consegue escrever um texto próprio, pensando e digitando ao mesmo tempo e digitar um parágrafo curto em ritmo confortável.",
       "teoria": [
+        "Copiar é ler um pedaço, digitar e voltar ao texto. Leia poucas palavras de cada vez.",
         "Escrever o que se pensa pede duas tarefas ao mesmo tempo. Pense numa frase curta, diga-a para si e depois digite. Faça uma pausa quando cansar."
       ],
-      "exemplo_dia_a_dia": "Comece contando em duas frases o que você fez hoje.",
+      "exemplo_dia_a_dia": "Ao passar uma receita do caderno para o computador, um dedo ou uma régua no papel marca a linha. Comece contando em duas frases o que você fez hoje.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: escrever com suas palavras.",
+        "abertura": "Vamos ver com calma: do copiar um texto ao escrever com suas palavras.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Escreva só três palavras sobre a ideia. Depois complete a frase."
+        "travou": "Copie uma palavra por vez e marque onde parou."
       },
       "travas": [
+        {
+          "trava": "Perder a linha ao voltar os olhos",
+          "dica": "Copie uma palavra por vez e marque onde parou."
+        },
+        {
+          "trava": "pular palavras",
+          "dica": "Copie uma palavra por vez e marque onde parou."
+        },
         {
           "trava": "Parar para pensar e esquecer onde estava",
           "dica": "Escreva só três palavras sobre a ideia. Depois complete a frase."
@@ -2629,17 +2054,17 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "O que ajuda quando você quer escrever uma frase com suas próprias palavras?",
-        "reforco_se_travar": "Escreva só três palavras sobre a ideia. Depois complete a frase.",
+        "confirmacao_pergunta": "Qual é a melhor forma de copiar um texto sem se perder?",
+        "reforco_se_travar": "Copie uma palavra por vez e marque onde parou.",
         "confirmacao_alternativas": [
           {
-            "id": "pensar-antes",
-            "texto": "Pensar numa frase curta, dizer para si mesmo e depois digitar",
+            "id": "pedacos",
+            "texto": "Ler poucas palavras de cada vez, digitar e voltar ao texto",
             "correta": true
           },
           {
-            "id": "correr",
-            "texto": "Digitar o mais rápido possível sem parar para pensar",
+            "id": "decorar",
+            "texto": "Decorar o texto inteiro antes de olhar para o teclado",
             "correta": false
           }
         ]
@@ -4493,7 +3918,7 @@
       "parteTitulo": "4. Corrigir e editar",
       "area": "T21 Quando o teclado muda",
       "areaCodigo": "T21",
-      "titulo": "Lugar errado e tela lenta",
+      "titulo": "Texto no lugar errado, tela lenta e calma ao conferir",
       "habilidades": [
         {
           "codigo": "T21.3",
@@ -4506,16 +3931,29 @@
           "descricao": "Perceber que a tela não responde antes de repetir as teclas",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T21.7",
+          "descricao": "Manter a calma diante de um erro e seguir um caminho de recuperação",
+          "nivel": "Avançado",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T21.8",
+          "descricao": "Conferir o que foi digitado antes de enviar ou confirmar",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue perceber que está digitando no lugar errado e corrigir e perceber que a tela não responde antes de repetir as teclas.",
+      "objetivo": "Ao final, a pessoa consegue perceber que está digitando no lugar errado e corrigir e perceber que a tela não responde antes de repetir as teclas. Ao final, a pessoa consegue manter a calma diante de um erro e seguir um caminho de recuperação e conferir o que foi digitado antes de enviar ou confirmar.",
       "teoria": [
-        "Pare assim que perceber que o texto foi para outro lugar, apague e clique no campo certo. Se a tela não responder, espere um pouco antes de apertar de novo."
+        "Pare assim que perceber que o texto foi para outro lugar, apague e clique no campo certo. Se a tela não responder, espere um pouco antes de apertar de novo.",
+        "A maioria dos erros tem conserto. Pare, olhe a tela e tente uma ação por vez. Antes de enviar, releia."
       ],
-      "exemplo_dia_a_dia": "É como o elevador: apertar muitas vezes não o faz chegar antes.",
+      "exemplo_dia_a_dia": "É como o elevador: apertar muitas vezes não o faz chegar antes. Antes de mandar uma mensagem, confira o nome de quem vai receber e o que escreveu.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: lugar errado e tela lenta.",
+        "abertura": "Vamos ver com calma: texto no lugar errado, tela lenta e calma ao conferir.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Pare, olhe o cursor e só então continue."
@@ -4528,6 +3966,14 @@
         {
           "trava": "Apertar a mesma tecla várias vezes e ver tudo aparecer de uma vez",
           "dica": "Pare, olhe o cursor e só então continue."
+        },
+        {
+          "trava": "Entrar em pânico e apertar teclas ao acaso",
+          "dica": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar."
+        },
+        {
+          "trava": "Enviar com erro por pressa",
+          "dica": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar."
         }
       ],
       "demonstracao": null,
@@ -4606,75 +4052,6 @@
       "adaptativo": {
         "confirmacao_pergunta": "Você conseguiu usar Ctrl + Z para desfazer?",
         "reforco_se_travar": "Apareceu algo estranho? Tente Esc. Sumiu algo? Tente Ctrl + Z."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t21.7",
-      "ordem": 63,
-      "parteNumero": 4,
-      "parteTitulo": "4. Corrigir e editar",
-      "area": "T21 Quando o teclado muda",
-      "areaCodigo": "T21",
-      "titulo": "Calma e conferência",
-      "habilidades": [
-        {
-          "codigo": "T21.7",
-          "descricao": "Manter a calma diante de um erro e seguir um caminho de recuperação",
-          "nivel": "Avançado",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "T21.8",
-          "descricao": "Conferir o que foi digitado antes de enviar ou confirmar",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue manter a calma diante de um erro e seguir um caminho de recuperação e conferir o que foi digitado antes de enviar ou confirmar.",
-      "teoria": [
-        "A maioria dos erros tem conserto. Pare, olhe a tela e tente uma ação por vez. Antes de enviar, releia."
-      ],
-      "exemplo_dia_a_dia": "Antes de mandar uma mensagem, confira o nome de quem vai receber e o que escreveu.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: calma e conferência.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar."
-      },
-      "travas": [
-        {
-          "trava": "Entrar em pânico e apertar teclas ao acaso",
-          "dica": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar."
-        },
-        {
-          "trava": "Enviar com erro por pressa",
-          "dica": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Diante de um erro inesperado no texto, qual é a melhor atitude?",
-        "reforco_se_travar": "Tire as mãos do teclado, respire e leia o que a tela mostra. Se não entender, peça ajuda antes de confirmar.",
-        "confirmacao_alternativas": [
-          {
-            "id": "calma",
-            "texto": "Parar, olhar a tela e tentar uma ação por vez (quase tudo tem conserto)",
-            "correta": true
-          },
-          {
-            "id": "fechar",
-            "texto": "Fechar tudo imediatamente sem salvar",
-            "correta": false
-          }
-        ]
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -5056,7 +4433,7 @@
       "parteTitulo": "5. Atalhos, teclas especiais e navegação",
       "area": "T16 Teclas de função",
       "areaCodigo": "T16",
-      "titulo": "F1 a F12",
+      "titulo": "Teclas F1–F12, tecla Fn e controles de som, brilho e tela",
       "habilidades": [
         {
           "codigo": "T16.1",
@@ -5069,16 +4446,42 @@
           "descricao": "Usar as mais comuns, em muitos programas: F1 (ajuda), F2 (renomear), F5 (atualizar), F11 (tela cheia)",
           "nivel": "Avançado",
           "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T16.3",
+          "descricao": "Entender a tecla Fn e as teclas com segunda função em notebooks",
+          "nivel": "Meio",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T16.5",
+          "descricao": "Alternar entre teclas de função e de multimídia, quando houver essa opção",
+          "nivel": "Avançado",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T16.4",
+          "descricao": "Controlar volume, brilho e Wi-Fi pelas teclas de multimídia",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T16.6",
+          "descricao": "Usar a tecla Print Screen para copiar a imagem da tela",
+          "nivel": "Avançado",
+          "como_saber": "Site + pergunta"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue saber que as teclas F1 a F12 fazem coisas diferentes conforme o programa e usar as mais comuns, em muitos programas: F1 (ajuda), F2 (renomear), F5 (atualizar), F11 (tela cheia).",
+      "objetivo": "Ao final, a pessoa consegue saber que as teclas F1 a F12 fazem coisas diferentes conforme o programa e usar as mais comuns, em muitos programas: F1 (ajuda), F2 (renomear), F5 (atualizar), F11 (tela cheia). Ao final, a pessoa consegue entender a tecla Fn e as teclas com segunda função em notebooks e alternar entre teclas de função e de multimídia, quando houver essa opção. Ao final, a pessoa consegue controlar volume, brilho e Wi-Fi pelas teclas de multimídia e usar a tecla Print Screen para copiar a imagem da tela.",
       "teoria": [
-        "Essas teclas fazem coisas diferentes em cada programa. Em muitos, F1 abre a ajuda, F2 renomeia, F5 atualiza e F11 liga ou desliga a tela cheia."
+        "Essas teclas fazem coisas diferentes em cada programa. Em muitos, F1 abre a ajuda, F2 renomeia, F5 atualiza e F11 liga ou desliga a tela cheia.",
+        "Em notebooks, muitas teclas têm duas funções. A tecla Fn troca entre elas. Em alguns modelos, Fn com Esc muda qual função vem primeiro.",
+        "Desenhos de alto-falante mudam o volume, o sol muda o brilho e as ondas ou o avião controlam a conexão sem fio. Print Screen copia a imagem da tela; depois, use Ctrl + V para colar."
       ],
-      "exemplo_dia_a_dia": "F5 recarrega uma página da internet que não carregou bem.",
+      "exemplo_dia_a_dia": "F5 recarrega uma página da internet que não carregou bem. Se o F5 mudou o brilho, tente Fn + F5. A imagem da tela ajuda a mostrar um problema a quem vai socorrer você. Confira se não há dados pessoais nela.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: f1 a F12.",
+        "abertura": "Vamos ver com calma: teclas F1–F12, tecla Fn e controles de som, brilho e tela.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Abriu algo inesperado? Tente Esc ou aperte a mesma tecla outra vez."
@@ -5091,6 +4494,22 @@
         {
           "trava": "Esperar o mesmo efeito em todo programa",
           "dica": "Abriu algo inesperado? Tente Esc ou aperte a mesma tecla outra vez."
+        },
+        {
+          "trava": "Apertar a tecla F e não ter o efeito esperado",
+          "dica": "Segure o Fn antes de apertar a outra tecla."
+        },
+        {
+          "trava": "O F5 muda o brilho em vez de atualizar",
+          "dica": "Segure o Fn antes de apertar a outra tecla."
+        },
+        {
+          "trava": "Não reconhecer os desenhos nas teclas",
+          "dica": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura."
+        },
+        {
+          "trava": "Apertar e achar que nada aconteceu, porque a imagem fica na memória",
+          "dica": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura."
         }
       ],
       "demonstracao": null,
@@ -5109,144 +4528,6 @@
           {
             "id": "desligar",
             "texto": "Desligar o computador",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t16.3",
-      "ordem": 71,
-      "parteNumero": 5,
-      "parteTitulo": "5. Atalhos, teclas especiais e navegação",
-      "area": "T16 Teclas de função",
-      "areaCodigo": "T16",
-      "titulo": "A tecla Fn",
-      "habilidades": [
-        {
-          "codigo": "T16.3",
-          "descricao": "Entender a tecla Fn e as teclas com segunda função em notebooks",
-          "nivel": "Meio",
-          "como_saber": "Site + pergunta"
-        },
-        {
-          "codigo": "T16.5",
-          "descricao": "Alternar entre teclas de função e de multimídia, quando houver essa opção",
-          "nivel": "Avançado",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue entender a tecla Fn e as teclas com segunda função em notebooks e alternar entre teclas de função e de multimídia, quando houver essa opção.",
-      "teoria": [
-        "Em notebooks, muitas teclas têm duas funções. A tecla Fn troca entre elas. Em alguns modelos, Fn com Esc muda qual função vem primeiro."
-      ],
-      "exemplo_dia_a_dia": "Se o F5 mudou o brilho, tente Fn + F5.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: a tecla Fn.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Segure o Fn antes de apertar a outra tecla."
-      },
-      "travas": [
-        {
-          "trava": "Apertar a tecla F e não ter o efeito esperado",
-          "dica": "Segure o Fn antes de apertar a outra tecla."
-        },
-        {
-          "trava": "O F5 muda o brilho em vez de atualizar",
-          "dica": "Segure o Fn antes de apertar a outra tecla."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Para que serve a tecla Fn em muitos notebooks?",
-        "reforco_se_travar": "Segure o Fn antes de apertar a outra tecla.",
-        "confirmacao_alternativas": [
-          {
-            "id": "alternar",
-            "texto": "Alternar entre as duas funções desenhadas nas teclas de cima (como F1–F12 e volume/brilho)",
-            "correta": true
-          },
-          {
-            "id": "finalizar",
-            "texto": "Finalizar e fechar o Windows",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t16.4",
-      "ordem": 72,
-      "parteNumero": 5,
-      "parteTitulo": "5. Atalhos, teclas especiais e navegação",
-      "area": "T16 Teclas de função",
-      "areaCodigo": "T16",
-      "titulo": "Som, brilho e imagem da tela",
-      "habilidades": [
-        {
-          "codigo": "T16.4",
-          "descricao": "Controlar volume, brilho e Wi-Fi pelas teclas de multimídia",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "T16.6",
-          "descricao": "Usar a tecla Print Screen para copiar a imagem da tela",
-          "nivel": "Avançado",
-          "como_saber": "Site + pergunta"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue controlar volume, brilho e Wi-Fi pelas teclas de multimídia e usar a tecla Print Screen para copiar a imagem da tela.",
-      "teoria": [
-        "Desenhos de alto-falante mudam o volume, o sol muda o brilho e as ondas ou o avião controlam a conexão sem fio. Print Screen copia a imagem da tela; depois, use Ctrl + V para colar."
-      ],
-      "exemplo_dia_a_dia": "A imagem da tela ajuda a mostrar um problema a quem vai socorrer você. Confira se não há dados pessoais nela.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: som, brilho e imagem da tela.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura."
-      },
-      "travas": [
-        {
-          "trava": "Não reconhecer os desenhos nas teclas",
-          "dica": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura."
-        },
-        {
-          "trava": "Apertar e achar que nada aconteceu, porque a imagem fica na memória",
-          "dica": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Depois de apertar Print Screen para copiar a imagem da tela, qual atalho você usa para colá-la?",
-        "reforco_se_travar": "Parece que nada aconteceu? Abra um documento e cole. Alguns computadores abrem uma ferramenta de captura.",
-        "confirmacao_alternativas": [
-          {
-            "id": "ctrl-v",
-            "texto": "Ctrl + V",
-            "correta": true
-          },
-          {
-            "id": "ctrl-z",
-            "texto": "Ctrl + Z",
             "correta": false
           }
         ]
@@ -5531,7 +4812,7 @@
       "parteTitulo": "6. Digitação fluente",
       "area": "T18 Digitação fluente",
       "areaCodigo": "T18",
-      "titulo": "Olhar menos para as teclas",
+      "titulo": "Olhar mais para a tela e priorizar o acerto",
       "habilidades": [
         {
           "codigo": "T18.1",
@@ -5544,16 +4825,29 @@
           "descricao": "Digitar sem olhar para o teclado",
           "nivel": "Avançado",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T18.3",
+          "descricao": "Usar os dedos conforme a técnica convencional, como forma de ganhar fluência",
+          "nivel": "Avançado",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T18.4",
+          "descricao": "Manter a precisão ao aumentar o ritmo",
+          "nivel": "Avançado",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar olhando pouco para o teclado e digitar sem olhar para o teclado.",
+      "objetivo": "Ao final, a pessoa consegue digitar olhando pouco para o teclado e digitar sem olhar para o teclado. Ao final, a pessoa consegue usar os dedos conforme a técnica convencional, como forma de ganhar fluência e manter a precisão ao aumentar o ritmo.",
       "teoria": [
-        "Use os risquinhos do F e do J para se localizar e olhe mais para a tela. Comece com poucas letras."
+        "Use os risquinhos do F e do J para se localizar e olhe mais para a tela. Comece com poucas letras.",
+        "Usar o dedo indicado para cada tecla pode ajudar na fluência. Primeiro acerte, depois aumente o ritmo."
       ],
-      "exemplo_dia_a_dia": "É como subir a escada de casa sem olhar cada degrau: vem com a prática.",
+      "exemplo_dia_a_dia": "É como subir a escada de casa sem olhar cada degrau: vem com a prática. Uma mensagem certa vale mais que uma mensagem rápida.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: olhar menos para as teclas.",
+        "abertura": "Vamos ver com calma: olhar mais para a tela e priorizar o acerto.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Pode olhar, achar a tecla e voltar para a tela."
@@ -5566,6 +4860,14 @@
         {
           "trava": "Perder a posição das mãos e voltar a olhar",
           "dica": "Pode olhar, achar a tecla e voltar para a tela."
+        },
+        {
+          "trava": "Voltar ao jeito antigo quando tem pressa",
+          "dica": "Errou mais? Diminua a velocidade."
+        },
+        {
+          "trava": "Errar mais assim que acelera",
+          "dica": "Errou mais? Diminua a velocidade."
         }
       ],
       "demonstracao": null,
@@ -5594,82 +4896,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t18.3",
-      "ordem": 78,
-      "parteNumero": 6,
-      "parteTitulo": "6. Digitação fluente",
-      "area": "T18 Digitação fluente",
-      "areaCodigo": "T18",
-      "titulo": "Técnica e precisão",
-      "habilidades": [
-        {
-          "codigo": "T18.3",
-          "descricao": "Usar os dedos conforme a técnica convencional, como forma de ganhar fluência",
-          "nivel": "Avançado",
-          "como_saber": "Site + pergunta"
-        },
-        {
-          "codigo": "T18.4",
-          "descricao": "Manter a precisão ao aumentar o ritmo",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue usar os dedos conforme a técnica convencional, como forma de ganhar fluência e manter a precisão ao aumentar o ritmo.",
-      "teoria": [
-        "Usar o dedo indicado para cada tecla pode ajudar na fluência. Primeiro acerte, depois aumente o ritmo."
-      ],
-      "exemplo_dia_a_dia": "Uma mensagem certa vale mais que uma mensagem rápida.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: técnica e precisão.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Errou mais? Diminua a velocidade."
-      },
-      "travas": [
-        {
-          "trava": "Voltar ao jeito antigo quando tem pressa",
-          "dica": "Errou mais? Diminua a velocidade."
-        },
-        {
-          "trava": "Errar mais assim que acelera",
-          "dica": "Errou mais? Diminua a velocidade."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Na prática de digitação fluente, o que vem primeiro: velocidade ou acerto?",
-        "reforco_se_travar": "Errou mais? Diminua a velocidade.",
-        "confirmacao_alternativas": [
-          {
-            "id": "acerto",
-            "texto": "Primeiro o acerto e o conforto; o ritmo vem depois naturalmente",
-            "correta": true
-          },
-          {
-            "id": "velocidade",
-            "texto": "Primeiro a velocidade, mesmo errando bastante",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t18.5",
       "ordem": 79,
       "parteNumero": 6,
       "parteTitulo": "6. Digitação fluente",
       "area": "T18 Digitação fluente",
       "areaCodigo": "T18",
-      "titulo": "Ritmo em textos longos",
+      "titulo": "Ritmo em textos longos, sinais difíceis e retomada",
       "habilidades": [
         {
           "codigo": "T18.5",
@@ -5682,16 +4915,36 @@
           "descricao": "Digitar um texto longo sem perder a posição nem pular linhas",
           "nivel": "Avançado",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T18.7",
+          "descricao": "Manter o desempenho com letras difíceis, acentos e símbolos misturados",
+          "nivel": "Avançado",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T18.8",
+          "descricao": "Corrigir um erro sem perder o ritmo",
+          "nivel": "Avançado",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T18.9",
+          "descricao": "Manter o desempenho depois de uma pausa e em outro dia",
+          "nivel": "Avançado",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue manter um ritmo regular, sem pausas longas no meio e digitar um texto longo sem perder a posição nem pular linhas.",
+      "objetivo": "Ao final, a pessoa consegue manter um ritmo regular, sem pausas longas no meio e digitar um texto longo sem perder a posição nem pular linhas. Ao final, a pessoa consegue manter o desempenho com letras difíceis, acentos e símbolos misturados e corrigir um erro sem perder o ritmo. Ao final, a pessoa consegue manter o desempenho depois de uma pausa e em outro dia.",
       "teoria": [
-        "Digite em um passo constante e leia poucas palavras de cada vez. Marque a linha se precisar."
+        "Digite em um passo constante e leia poucas palavras de cada vez. Marque a linha se precisar.",
+        "Descubra quais sinais fazem você parar e treine esses. Ao errar, corrija com calma e continue.",
+        "Depois de uns dias sem usar, é normal ficar mais lento. Uma revisão curta ajuda a lembrar."
       ],
-      "exemplo_dia_a_dia": "É como caminhar: passos regulares cansam menos.",
+      "exemplo_dia_a_dia": "É como caminhar: passos regulares cansam menos. Todo mundo tem uma tecla que demora a achar. Praticar um pouco em vários dias costuma ajudar mais do que muito de uma vez.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: ritmo em textos longos.",
+        "abertura": "Vamos ver com calma: ritmo em textos longos, sinais difíceis e retomada.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Divida o texto em partes e descanse entre elas."
@@ -5704,6 +4957,18 @@
         {
           "trava": "Perder a linha ao voltar os olhos para o texto",
           "dica": "Divida o texto em partes e descanse entre elas."
+        },
+        {
+          "trava": "Hesitar sempre nas mesmas teclas",
+          "dica": "Treine uma dificuldade por vez."
+        },
+        {
+          "trava": "Parar e ficar nervoso depois de errar",
+          "dica": "Treine uma dificuldade por vez."
+        },
+        {
+          "trava": "Voltar ao início depois de alguns dias sem praticar",
+          "dica": "Recomece por uma lição que você já conhece."
         }
       ],
       "demonstracao": null,
@@ -5722,134 +4987,6 @@
           {
             "id": "sem-pausa",
             "texto": "Não parar em momento nenhum até terminar",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t18.7",
-      "ordem": 80,
-      "parteNumero": 6,
-      "parteTitulo": "6. Digitação fluente",
-      "area": "T18 Digitação fluente",
-      "areaCodigo": "T18",
-      "titulo": "Teclas difíceis e erros",
-      "habilidades": [
-        {
-          "codigo": "T18.7",
-          "descricao": "Manter o desempenho com letras difíceis, acentos e símbolos misturados",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T18.8",
-          "descricao": "Corrigir um erro sem perder o ritmo",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue manter o desempenho com letras difíceis, acentos e símbolos misturados e corrigir um erro sem perder o ritmo.",
-      "teoria": [
-        "Descubra quais sinais fazem você parar e treine esses. Ao errar, corrija com calma e continue."
-      ],
-      "exemplo_dia_a_dia": "Todo mundo tem uma tecla que demora a achar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: teclas difíceis e erros.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Treine uma dificuldade por vez."
-      },
-      "travas": [
-        {
-          "trava": "Hesitar sempre nas mesmas teclas",
-          "dica": "Treine uma dificuldade por vez."
-        },
-        {
-          "trava": "Parar e ficar nervoso depois de errar",
-          "dica": "Treine uma dificuldade por vez."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "O que fazer quando perceber que sempre erra ou trava em uma mesma tecla ou sinal?",
-        "reforco_se_travar": "Treine uma dificuldade por vez.",
-        "confirmacao_alternativas": [
-          {
-            "id": "treinar-sinal",
-            "texto": "Identificar esse sinal e treinar ele com calma algumas vezes",
-            "correta": true
-          },
-          {
-            "id": "evitar",
-            "texto": "Nunca mais usar essa tecla",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t18.9",
-      "ordem": 81,
-      "parteNumero": 6,
-      "parteTitulo": "6. Digitação fluente",
-      "area": "T18 Digitação fluente",
-      "areaCodigo": "T18",
-      "titulo": "Voltar a praticar",
-      "habilidades": [
-        {
-          "codigo": "T18.9",
-          "descricao": "Manter o desempenho depois de uma pausa e em outro dia",
-          "nivel": "Avançado",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue manter o desempenho depois de uma pausa e em outro dia.",
-      "teoria": [
-        "Depois de uns dias sem usar, é normal ficar mais lento. Uma revisão curta ajuda a lembrar."
-      ],
-      "exemplo_dia_a_dia": "Praticar um pouco em vários dias costuma ajudar mais do que muito de uma vez.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: voltar a praticar.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Recomece por uma lição que você já conhece."
-      },
-      "travas": [
-        {
-          "trava": "Voltar ao início depois de alguns dias sem praticar",
-          "dica": "Recomece por uma lição que você já conhece."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Se você ficar alguns dias sem digitar e sentir que ficou mais lento, isso é normal?",
-        "reforco_se_travar": "Recomece por uma lição que você já conhece.",
-        "confirmacao_alternativas": [
-          {
-            "id": "sim",
-            "texto": "Sim, é completamente normal e uma revisão curta logo ajuda a lembrar",
-            "correta": true
-          },
-          {
-            "id": "nao",
-            "texto": "Não, significa que esqueceu tudo e precisa recomeçar do zero",
             "correta": false
           }
         ]
@@ -6201,7 +5338,7 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T20 Segurança",
       "areaCodigo": "T20",
-      "titulo": "Senha escondida",
+      "titulo": "Senhas escondidas e códigos sem erro",
       "habilidades": [
         {
           "codigo": "T20.1",
@@ -6214,16 +5351,29 @@
           "descricao": "Usar “mostrar senha” para conferir o que digitou",
           "nivel": "Meio",
           "como_saber": "Site"
+        },
+        {
+          "codigo": "T20.2",
+          "descricao": "Digitar a senha com cuidado: atenção ao Caps Lock, às maiúsculas e aos símbolos",
+          "nivel": "Meio",
+          "como_saber": "Site"
+        },
+        {
+          "codigo": "T20.6",
+          "descricao": "Digitar códigos de verificação com calma e conferir os números",
+          "nivel": "Meio",
+          "como_saber": "Site"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue reconhecer campos de senha e saber que o que se digita fica oculto e usar “mostrar senha” para conferir o que digitou.",
+      "objetivo": "Ao final, a pessoa consegue reconhecer campos de senha e saber que o que se digita fica oculto e usar “mostrar senha” para conferir o que digitou. Ao final, a pessoa consegue digitar a senha com cuidado: atenção ao Caps Lock, às maiúsculas e aos símbolos e digitar códigos de verificação com calma e conferir os números.",
       "teoria": [
-        "A senha aparece como pontinhos para ninguém ler. Alguns campos têm um botão, muitas vezes um olho, para mostrá-la."
+        "A senha aparece como pontinhos para ninguém ler. Alguns campos têm um botão, muitas vezes um olho, para mostrá-la.",
+        "Confira o Caps Lock, as maiúsculas e os símbolos. Digite códigos de verificação com calma, em grupos."
       ],
-      "exemplo_dia_a_dia": "Os pontinhos mostram que o teclado está funcionando.",
+      "exemplo_dia_a_dia": "Os pontinhos mostram que o teclado está funcionando. Se o código vencer, é possível pedir outro. Não há por que correr.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: senha escondida.",
+        "abertura": "Vamos ver com calma: senhas escondidas e códigos sem erro.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Só mostre a senha se não houver ninguém olhando e esconda depois."
@@ -6236,6 +5386,14 @@
         {
           "trava": "Não achar o botão, ou mostrar a senha com gente olhando",
           "dica": "Só mostre a senha se não houver ninguém olhando e esconda depois."
+        },
+        {
+          "trava": "Errar a senha por causa do Caps Lock e bloquear a conta",
+          "dica": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha."
+        },
+        {
+          "trava": "Trocar dígitos ou apressar-se por medo de o código expirar",
+          "dica": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha."
         }
       ],
       "demonstracao": null,
@@ -6254,75 +5412,6 @@
           {
             "id": "erro",
             "texto": "Porque o teclado está com defeito",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t20.2",
-      "ordem": 88,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T20 Segurança",
-      "areaCodigo": "T20",
-      "titulo": "Senhas e códigos sem erro",
-      "habilidades": [
-        {
-          "codigo": "T20.2",
-          "descricao": "Digitar a senha com cuidado: atenção ao Caps Lock, às maiúsculas e aos símbolos",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        },
-        {
-          "codigo": "T20.6",
-          "descricao": "Digitar códigos de verificação com calma e conferir os números",
-          "nivel": "Meio",
-          "como_saber": "Site"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue digitar a senha com cuidado: atenção ao Caps Lock, às maiúsculas e aos símbolos e digitar códigos de verificação com calma e conferir os números.",
-      "teoria": [
-        "Confira o Caps Lock, as maiúsculas e os símbolos. Digite códigos de verificação com calma, em grupos."
-      ],
-      "exemplo_dia_a_dia": "Se o código vencer, é possível pedir outro. Não há por que correr.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: senhas e códigos sem erro.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha."
-      },
-      "travas": [
-        {
-          "trava": "Errar a senha por causa do Caps Lock e bloquear a conta",
-          "dica": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha."
-        },
-        {
-          "trava": "Trocar dígitos ou apressar-se por medo de o código expirar",
-          "dica": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Se uma senha com letras maiúsculas e minúsculas der \"senha incorreta\", o que vale conferir primeiro?",
-        "reforco_se_travar": "Senha recusada? Não insista várias vezes. Confira o Caps Lock ou use a opção de recuperar a senha.",
-        "confirmacao_alternativas": [
-          {
-            "id": "capslock",
-            "texto": "Se o Caps Lock está ligado ou se o símbolo foi digitado corretamente",
-            "correta": true
-          },
-          {
-            "id": "internet",
-            "texto": "Desligar o monitor",
             "correta": false
           }
         ]
@@ -6396,7 +5485,7 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T22 Ajustar o teclado",
       "areaCodigo": "T22",
-      "titulo": "Layout e idioma",
+      "titulo": "Layout e idioma do teclado: quando os sinais mudam",
       "habilidades": [
         {
           "codigo": "T22.1",
@@ -6409,52 +5498,7 @@
           "descricao": "Trocar o layout ou o idioma do teclado",
           "nivel": "Meio",
           "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue descobrir qual layout e idioma o teclado está usando e trocar o layout ou o idioma do teclado.",
-      "teoria": [
-        "O layout diz o que cada tecla escreve. No Windows, o idioma em uso aparece perto do relógio quando há mais de um. A tecla Windows com a barra de espaço troca entre eles."
-      ],
-      "exemplo_dia_a_dia": "Para um teclado brasileiro, procure a opção ABNT2.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: layout e idioma.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
-      },
-      "travas": [
-        {
-          "trava": "Não saber que essa opção existe",
-          "dica": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
         },
-        {
-          "trava": "Trocar sem querer por um atalho e as teclas passarem a escrever outra coisa",
-          "dica": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você sabe onde conferir o idioma/layout do teclado perto do relógio do Windows e que Windows + Espaço alterna entre eles?",
-        "reforco_se_travar": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t22.3",
-      "ordem": 91,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T22 Ajustar o teclado",
-      "areaCodigo": "T22",
-      "titulo": "Sinais de erro e volta",
-      "habilidades": [
         {
           "codigo": "T22.3",
           "descricao": "Reconhecer os sinais de layout errado",
@@ -6469,18 +5513,27 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue reconhecer os sinais de layout errado e voltar à configuração original.",
+      "objetivo": "Ao final, a pessoa consegue descobrir qual layout e idioma o teclado está usando e trocar o layout ou o idioma do teclado. Ao final, a pessoa consegue reconhecer os sinais de layout errado e voltar à configuração original.",
       "teoria": [
+        "O layout diz o que cada tecla escreve. No Windows, o idioma em uso aparece perto do relógio quando há mais de um. A tecla Windows com a barra de espaço troca entre eles.",
         "Se o Ç vira ponto e vírgula ou os sinais saem diferentes do desenho, o layout pode estar errado. Antes de mudar uma configuração, anote como estava."
       ],
-      "exemplo_dia_a_dia": "O teclado pode estar perfeito e apenas configurado para outro país.",
+      "exemplo_dia_a_dia": "Para um teclado brasileiro, procure a opção ABNT2. O teclado pode estar perfeito e apenas configurado para outro país.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: sinais de erro e volta.",
+        "abertura": "Vamos ver com calma: layout e idioma do teclado: quando os sinais mudam.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Volte à opção que você anotou."
+        "travou": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
       },
       "travas": [
+        {
+          "trava": "Não saber que essa opção existe",
+          "dica": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
+        },
+        {
+          "trava": "Trocar sem querer por um atalho e as teclas passarem a escrever outra coisa",
+          "dica": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
+        },
         {
           "trava": "As aspas viram arroba, o Ç vira ponto e vírgula, e o aluno culpa o teclado",
           "dica": "Volte à opção que você anotou."
@@ -6495,20 +5548,8 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Se ao apertar Ç sair ponto e vírgula (;), o que provavelmente aconteceu?",
-        "reforco_se_travar": "Volte à opção que você anotou.",
-        "confirmacao_alternativas": [
-          {
-            "id": "layout",
-            "texto": "O layout/idioma do teclado mudou (ex.: para inglês), não é defeito físico",
-            "correta": true
-          },
-          {
-            "id": "quebrou",
-            "texto": "A tecla Ç estragou para sempre",
-            "correta": false
-          }
-        ]
+        "confirmacao_pergunta": "Você sabe onde conferir o idioma/layout do teclado perto do relógio do Windows e que Windows + Espaço alterna entre eles?",
+        "reforco_se_travar": "As teclas saíram trocadas? Confira o idioma perto do relógio ou peça ajuda."
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -6522,7 +5563,7 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T22 Ajustar o teclado",
       "areaCodigo": "T22",
-      "titulo": "Repetição e apoio motor",
+      "titulo": "Acessibilidade: apoio motor, visão e teclado na tela",
       "habilidades": [
         {
           "codigo": "T22.4",
@@ -6535,16 +5576,29 @@
           "descricao": "Conhecer recursos de apoio: teclas de aderência (apertar uma tecla de cada vez nas combinações), filtro de teclas",
           "nivel": "Avançado",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T22.6",
+          "descricao": "Usar o teclado virtual da tela quando precisar",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "T22.7",
+          "descricao": "Ajustar o tamanho do texto e o contraste",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue ajustar o atraso e a velocidade de repetição das teclas e conhecer recursos de apoio: teclas de aderência (apertar uma tecla de cada vez nas combinações), filtro de teclas.",
+      "objetivo": "Ao final, a pessoa consegue ajustar o atraso e a velocidade de repetição das teclas e conhecer recursos de apoio: teclas de aderência (apertar uma tecla de cada vez nas combinações), filtro de teclas. Ao final, a pessoa consegue usar o teclado virtual da tela quando precisar e ajustar o tamanho do texto e o contraste.",
       "teoria": [
-        "As configurações do Windows permitem ajustar a repetição das teclas. As teclas de aderência deixam apertar uma de cada vez nos atalhos. As teclas de filtro ignoram toques repetidos ou muito breves."
+        "As configurações do Windows permitem ajustar a repetição das teclas. As teclas de aderência deixam apertar uma de cada vez nos atalhos. As teclas de filtro ignoram toques repetidos ou muito breves.",
+        "O teclado virtual aparece na tela e é usado com o mouse ou toque; Windows + Ctrl + O abre em muitos computadores. Nas configurações de acessibilidade dá para aumentar o texto e o contraste."
       ],
-      "exemplo_dia_a_dia": "Ajudam quem tem tremor ou dificuldade de segurar duas teclas.",
+      "exemplo_dia_a_dia": "Ajudam quem tem tremor ou dificuldade de segurar duas teclas. Não é preciso forçar a vista.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: repetição e apoio motor.",
+        "abertura": "Vamos ver com calma: acessibilidade: apoio motor, visão e teclado na tela.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Apareceu um aviso depois de apertar Shift várias vezes? É o convite para ligar a aderência. Você pode recusar."
@@ -6557,6 +5611,14 @@
         {
           "trava": "O recurso liga sozinho e o teclado passa a se comportar de modo estranho",
           "dica": "Apareceu um aviso depois de apertar Shift várias vezes? É o convite para ligar a aderência. Você pode recusar."
+        },
+        {
+          "trava": "Não saber que existe ou como abrir",
+          "dica": "Digite teclado virtual na busca do menu Iniciar."
+        },
+        {
+          "trava": "Não saber onde fica o ajuste",
+          "dica": "Digite teclado virtual na busca do menu Iniciar."
         }
       ],
       "demonstracao": null,
@@ -6573,70 +5635,13 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "teclado-t22.6",
-      "ordem": 93,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T22 Ajustar o teclado",
-      "areaCodigo": "T22",
-      "titulo": "Ver melhor e teclado na tela",
-      "habilidades": [
-        {
-          "codigo": "T22.6",
-          "descricao": "Usar o teclado virtual da tela quando precisar",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "T22.7",
-          "descricao": "Ajustar o tamanho do texto e o contraste",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue usar o teclado virtual da tela quando precisar e ajustar o tamanho do texto e o contraste.",
-      "teoria": [
-        "O teclado virtual aparece na tela e é usado com o mouse ou toque; Windows + Ctrl + O abre em muitos computadores. Nas configurações de acessibilidade dá para aumentar o texto e o contraste."
-      ],
-      "exemplo_dia_a_dia": "Não é preciso forçar a vista.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: ver melhor e teclado na tela.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Digite teclado virtual na busca do menu Iniciar."
-      },
-      "travas": [
-        {
-          "trava": "Não saber que existe ou como abrir",
-          "dica": "Digite teclado virtual na busca do menu Iniciar."
-        },
-        {
-          "trava": "Não saber onde fica o ajuste",
-          "dica": "Digite teclado virtual na busca do menu Iniciar."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "confirmacao_pergunta": "Você sabe que pode abrir o Teclado Virtual na tela (inclusive digitando \"teclado virtual\" no menu Iniciar) quando precisar?",
-        "reforco_se_travar": "Digite teclado virtual na busca do menu Iniciar."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
       "id": "teclado-t23.1",
       "ordem": 94,
       "parteNumero": 7,
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T23 Autonomia",
       "areaCodigo": "T23",
-      "titulo": "Teclado que não responde",
+      "titulo": "Teclado não responde: o que conferir e como pedir ajuda",
       "habilidades": [
         {
           "codigo": "T23.1",
@@ -6649,52 +5654,7 @@
           "descricao": "Lidar com uma tecla que falha ou emperra",
           "nivel": "Avançado",
           "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue conferir o básico quando o teclado não responde: conexão, pilha, outra porta USB, reiniciar e lidar com uma tecla que falha ou emperra.",
-      "teoria": [
-        "Confira conexão, botão de ligar e pilha, tente outra porta USB e reinicie. Se uma tecla falha, não force."
-      ],
-      "exemplo_dia_a_dia": "Como numa lâmpada que não acende, primeiro se olha o mais simples.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: teclado que não responde.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Use o teclado virtual enquanto pede ajuda."
-      },
-      "travas": [
-        {
-          "trava": "Achar que o computador quebrou",
-          "dica": "Use o teclado virtual enquanto pede ajuda."
         },
-        {
-          "trava": "Apertar com mais força",
-          "dica": "Use o teclado virtual enquanto pede ajuda."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "confirmacao_pergunta": "Quando o teclado não responde, você sabe conferir o básico (conexão USB, botão de ligar, pilha e testar outra porta) sem forçar as teclas?",
-        "reforco_se_travar": "Use o teclado virtual enquanto pede ajuda."
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t23.2",
-      "ordem": 95,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T23 Autonomia",
-      "areaCodigo": "T23",
-      "titulo": "Descobrir a causa e explicar",
-      "habilidades": [
         {
           "codigo": "T23.2",
           "descricao": "Separar o que é questão de técnica, de configuração e de equipamento",
@@ -6709,18 +5669,27 @@
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue separar o que é questão de técnica, de configuração e de equipamento e descrever o problema com as palavras certas ao pedir ajuda.",
+      "objetivo": "Ao final, a pessoa consegue conferir o básico quando o teclado não responde: conexão, pilha, outra porta USB, reiniciar e lidar com uma tecla que falha ou emperra. Ao final, a pessoa consegue separar o que é questão de técnica, de configuração e de equipamento e descrever o problema com as palavras certas ao pedir ajuda.",
       "teoria": [
+        "Confira conexão, botão de ligar e pilha, tente outra porta USB e reinicie. Se uma tecla falha, não force.",
         "Pergunte: eu sei a tecla certa? O modo ou idioma mudou? A tecla funciona em outro programa? Ao pedir ajuda, diga o que queria, o que aconteceu e o que tentou."
       ],
-      "exemplo_dia_a_dia": "Quando aperto o Ç sai outro sinal explica mais do que não funciona.",
+      "exemplo_dia_a_dia": "Como numa lâmpada que não acende, primeiro se olha o mais simples. Quando aperto o Ç sai outro sinal explica mais do que não funciona.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: descobrir a causa e explicar.",
+        "abertura": "Vamos ver com calma: teclado não responde: o que conferir e como pedir ajuda.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Complete: eu queria..., mas apareceu..."
+        "travou": "Use o teclado virtual enquanto pede ajuda."
       },
       "travas": [
+        {
+          "trava": "Achar que o computador quebrou",
+          "dica": "Use o teclado virtual enquanto pede ajuda."
+        },
+        {
+          "trava": "Apertar com mais força",
+          "dica": "Use o teclado virtual enquanto pede ajuda."
+        },
         {
           "trava": "Culpar a si mesmo por uma tecla com defeito",
           "dica": "Complete: eu queria..., mas apareceu..."
@@ -6735,20 +5704,8 @@
       "componenteSugerido": "pendente",
       "modoAvaliacao": "site_e_pergunta",
       "adaptativo": {
-        "confirmacao_pergunta": "Ao pedir ajuda com um problema de teclado, qual forma explica melhor a situação?",
-        "reforco_se_travar": "Complete: eu queria..., mas apareceu...",
-        "confirmacao_alternativas": [
-          {
-            "id": "claro",
-            "texto": "Dizer o que queria fazer, o que apareceu na tela e o que já tentou",
-            "correta": true
-          },
-          {
-            "id": "vago",
-            "texto": "Dizer apenas \"o teclado não funciona\"",
-            "correta": false
-          }
-        ]
+        "confirmacao_pergunta": "Quando o teclado não responde, você sabe conferir o básico (conexão USB, botão de ligar, pilha e testar outra porta) sem forçar as teclas?",
+        "reforco_se_travar": "Use o teclado virtual enquanto pede ajuda."
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
@@ -6762,7 +5719,7 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "T23 Autonomia",
       "areaCodigo": "T23",
-      "titulo": "Adaptar e escolher",
+      "titulo": "Adaptar-se a outro teclado, planejar e reforçar",
       "habilidades": [
         {
           "codigo": "T23.4",
@@ -6775,16 +5732,29 @@
           "descricao": "Escolher o teclado ou o mouse conforme o que for mais eficiente",
           "nivel": "Avançado",
           "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T23.6",
+          "descricao": "Planejar a sequência de ações de uma tarefa nova",
+          "nivel": "Avançado",
+          "como_saber": "Site + pergunta"
+        },
+        {
+          "codigo": "T23.8",
+          "descricao": "Avaliar a própria dificuldade e escolher uma atividade de reforço",
+          "nivel": "Avançado",
+          "como_saber": "Pessoa"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue adaptar-se a um teclado de outro modelo, com teclas em lugares diferentes e escolher o teclado ou o mouse conforme o que for mais eficiente.",
+      "objetivo": "Ao final, a pessoa consegue adaptar-se a um teclado de outro modelo, com teclas em lugares diferentes e escolher o teclado ou o mouse conforme o que for mais eficiente. Ao final, a pessoa consegue planejar a sequência de ações de uma tarefa nova e avaliar a própria dificuldade e escolher uma atividade de reforço.",
       "teoria": [
-        "Em um teclado novo, procure antes Enter, Backspace, Shift e Ç. Depois escolha teclado ou mouse, o que for melhor para a tarefa."
+        "Em um teclado novo, procure antes Enter, Backspace, Shift e Ç. Depois escolha teclado ou mouse, o que for melhor para a tarefa.",
+        "Antes de uma tarefa nova, diga onde quer chegar e quais são os passos. Depois, veja em qual deles teve dificuldade e revise."
       ],
-      "exemplo_dia_a_dia": "É como entrar em um carro diferente e olhar os comandos antes de sair.",
+      "exemplo_dia_a_dia": "É como entrar em um carro diferente e olhar os comandos antes de sair. Para enviar um e-mail: abrir, escolher o destinatário, escrever, conferir e enviar.",
       "falas_ceci": {
-        "abertura": "Vamos ver com calma: adaptar e escolher.",
+        "abertura": "Vamos ver com calma: adaptar-se a outro teclado, planejar e reforçar.",
         "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
         "acerto": "Muito bem! Você avançou mais um passo.",
         "travou": "Faça um pequeno teste escrevendo seu nome."
@@ -6797,6 +5767,14 @@
         {
           "trava": "Usar sempre a mesma forma",
           "dica": "Faça um pequeno teste escrevendo seu nome."
+        },
+        {
+          "trava": "Começar sem saber aonde chegar",
+          "dica": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender."
+        },
+        {
+          "trava": "Desistir em vez de pedir reforço",
+          "dica": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender."
         }
       ],
       "demonstracao": null,
@@ -6815,75 +5793,6 @@
           {
             "id": "f12",
             "texto": "Todas as teclas de F1 a F12 primeiro",
-            "correta": false
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [],
-      "preRequisitosHabilidades": []
-    },
-    {
-      "id": "teclado-t23.6",
-      "ordem": 97,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "T23 Autonomia",
-      "areaCodigo": "T23",
-      "titulo": "Planejar e reforçar",
-      "habilidades": [
-        {
-          "codigo": "T23.6",
-          "descricao": "Planejar a sequência de ações de uma tarefa nova",
-          "nivel": "Avançado",
-          "como_saber": "Site + pergunta"
-        },
-        {
-          "codigo": "T23.8",
-          "descricao": "Avaliar a própria dificuldade e escolher uma atividade de reforço",
-          "nivel": "Avançado",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue planejar a sequência de ações de uma tarefa nova e avaliar a própria dificuldade e escolher uma atividade de reforço.",
-      "teoria": [
-        "Antes de uma tarefa nova, diga onde quer chegar e quais são os passos. Depois, veja em qual deles teve dificuldade e revise."
-      ],
-      "exemplo_dia_a_dia": "Para enviar um e-mail: abrir, escolher o destinatário, escrever, conferir e enviar.",
-      "falas_ceci": {
-        "abertura": "Vamos ver com calma: planejar e reforçar.",
-        "durante": "Sem pressa. Leia no seu ritmo e observe no teclado.",
-        "acerto": "Muito bem! Você avançou mais um passo.",
-        "travou": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender."
-      },
-      "travas": [
-        {
-          "trava": "Começar sem saber aonde chegar",
-          "dica": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender."
-        },
-        {
-          "trava": "Desistir em vez de pedir reforço",
-          "dica": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender."
-        }
-      ],
-      "demonstracao": null,
-      "jogo": null,
-      "componenteSugerido": "pendente",
-      "modoAvaliacao": "site_e_pergunta",
-      "adaptativo": {
-        "confirmacao_pergunta": "Antes de fazer uma tarefa nova no computador (como enviar um e-mail), o que ajuda mais?",
-        "reforco_se_travar": "Faça só o primeiro passo. Depois pense no próximo. Pedir reforço faz parte de aprender.",
-        "confirmacao_alternativas": [
-          {
-            "id": "planejar",
-            "texto": "Definir onde quer chegar, dividir em passos e fazer um passo de cada vez",
-            "correta": true
-          },
-          {
-            "id": "adivinhar",
-            "texto": "Ir clicando rápido sem pensar nos passos",
             "correta": false
           }
         ]

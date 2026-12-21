@@ -23,7 +23,7 @@
   },
   "estatisticas": {
     "partes": 7,
-    "licoes": 121,
+    "licoes": 115,
     "habilidades": 176,
     "idsDuplicados": [],
     "prereqsNaoResolvidos": []
@@ -42,9 +42,7 @@
         "mouse-d02.4",
         "mouse-d02.6",
         "mouse-d03.1",
-        "mouse-d03.2",
-        "mouse-d03.5",
-        "mouse-d03.6"
+        "mouse-d03.5"
       ]
     },
     {
@@ -173,18 +171,14 @@
         "mouse-d24.1",
         "mouse-d24.3",
         "mouse-d19.1",
-        "mouse-d19.2",
         "mouse-d19.3",
-        "mouse-d19.4",
         "mouse-d19.5",
-        "mouse-d19.6",
         "mouse-d19.7",
         "mouse-d24.4",
         "mouse-d24.6",
         "mouse-d18.1",
         "mouse-d18.3",
         "mouse-d18.4",
-        "mouse-d19.8",
         "mouse-d24.5",
         "mouse-d24.7",
         "mouse-d18.5",
@@ -234,16 +228,16 @@
       "mouse-d03.1"
     ],
     "D03.2": [
-      "mouse-d03.2"
+      "mouse-d03.1"
     ],
     "D03.3": [
-      "mouse-d03.2"
+      "mouse-d03.1"
     ],
     "D03.5": [
       "mouse-d03.5"
     ],
     "D03.6": [
-      "mouse-d03.6"
+      "mouse-d03.5"
     ],
     "D20.1": [
       "mouse-d20.1"
@@ -663,22 +657,25 @@
       "mouse-d19.1"
     ],
     "D19.2": [
-      "mouse-d19.2"
+      "mouse-d19.1"
     ],
     "D19.9": [
-      "mouse-d19.2"
+      "mouse-d19.1"
     ],
     "D19.3": [
       "mouse-d19.3"
     ],
     "D19.4": [
-      "mouse-d19.4"
+      "mouse-d19.3"
+    ],
+    "D19.6": [
+      "mouse-d19.3"
     ],
     "D19.5": [
       "mouse-d19.5"
     ],
-    "D19.6": [
-      "mouse-d19.6"
+    "D19.8": [
+      "mouse-d19.5"
     ],
     "D19.7": [
       "mouse-d19.7"
@@ -700,9 +697,6 @@
     ],
     "D18.4": [
       "mouse-d18.4"
-    ],
-    "D19.8": [
-      "mouse-d19.8"
     ],
     "D24.5": [
       "mouse-d24.5"
@@ -821,9 +815,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue apontar e nomear o botão esquerdo, o botão direito, a roda, o corpo, o sensor e o cabo (quando houver).",
       "teoria": [
         "Vamos olhar o mouse por inteiro. Na parte de cima, na frente, ficam dois botões: o esquerdo e o direito. Entre eles fica a roda, que gira e também pode ser apertada.",
@@ -887,12 +879,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d01.3",
@@ -910,9 +898,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece os cinco tipos de mouse e sabe que o mouse sem fio precisa de pilha ou bateria e, em alguns casos, de um receptor encaixado.",
       "teoria": [
         "Nem todo mouse é igual, mas todos fazem o mesmo trabalho. Os mais comuns são cinco.",
@@ -977,12 +963,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d01.4",
@@ -1006,10 +988,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.2",
-        "D01.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue conferir se o mouse está conectado e alimentado, escolher uma superfície adequada e fazer uma limpeza simples.",
       "teoria": [
         "Quando o cursor não se mexe, muita gente acha que o mouse quebrou. Na maioria das vezes é algo simples. Vale conferir três coisas, nesta ordem.",
@@ -1072,14 +1051,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "Habilidades “Pessoa” não devem travar o avanço: o site pergunta, registra o autorrelato e segue.",
-      "preRequisitosLicoes": [
-        "mouse-d01.2",
-        "mouse-d01.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.2",
-        "D01.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d02.1",
@@ -1097,9 +1070,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa aponta corretamente o botão esquerdo e o direito, mesmo quando o mouse está girado.",
       "teoria": [
         "O botão esquerdo é o que fica do lado esquerdo de quem está usando o mouse, com o mouse na posição de uso: a parte da frente, onde ficam os botões, aponta para a tela.",
@@ -1162,12 +1133,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d02.2",
@@ -1191,9 +1158,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que o esquerdo é o botão do dia a dia (escolher, abrir, ativar) e que o direito abre uma lista de opções, sem se assustar com ela.",
       "teoria": [
         "O botão esquerdo é o botão do dia a dia. Com ele você escolhe, abre e ativa as coisas: um botão na tela, um link, um ícone.",
@@ -1259,12 +1224,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d02.4",
@@ -1288,9 +1249,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que a roda gira para rolar a página e também pode ser apertada, e reconhece os botões laterais (se o mouse tiver) como atalhos para voltar e avançar.",
       "teoria": [
         "A roda no meio do mouse tem duas funções. Girando para a frente ou para trás, ela faz a página rolar para cima ou para baixo, para você ver o que está fora da tela.",
@@ -1354,12 +1313,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d02.6",
@@ -1377,9 +1332,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa entende que o botão principal pode ficar do lado direito do mouse (configuração para canhotos) e sabe acompanhar instruções que dizem “principal” e “secundário”.",
       "teoria": [
         "Muita gente usa o mouse com a mão esquerda. Para essas pessoas, o computador permite trocar a função dos botões: o da direita passa a ser o principal, e o da esquerda passa a ser o secundário.",
@@ -1437,12 +1390,8 @@
       },
       "nota_tecnica": "Validar em Windows, macOS e Linux como o navegador reporta o botão (event.button) quando o sistema está com botões trocados antes de depender disso para a medição. Até confirmar, tratar o resultado como sinal que precisa de confirmação pela pergunta.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d03.1",
@@ -1451,7 +1400,7 @@
       "parteTitulo": "1. Conhecer o mouse e sentar bem",
       "area": "D03 Postura e posição da mão",
       "areaCodigo": "D03",
-      "titulo": "Sentar bem e arrumar a mesa",
+      "titulo": "Postura na mesa e posição da mão",
       "habilidades": [
         {
           "codigo": "D03.1",
@@ -1464,17 +1413,33 @@
           "descricao": "Deixar o mouse ao lado do teclado, com espaço para deslizar",
           "nivel": "Início",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D03.2",
+          "descricao": "Manter o punho reto, alinhado ao antebraço",
+          "nivel": "Início",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D03.3",
+          "descricao": "Segurar o mouse com a palma sobre o corpo e os dedos sobre os botões, sem apertar",
+          "nivel": "Início",
+          "como_saber": "Pessoa"
         }
       ],
       "preRequisitosRaw": [],
-      "objetivo": "Ao final, a pessoa consegue se sentar com apoio nas costas e antebraço apoiado, e deixar o mouse ao lado do teclado, com espaço livre para deslizar.",
+      "objetivo": "Ao final, a pessoa consegue se sentar com apoio nas costas e antebraço apoiado, e deixar o mouse ao lado do teclado, com espaço livre para deslizar. Ao final, a pessoa segura o mouse com a palma sobre o corpo, os dedos sobre os botões e o punho reto, sem apertar.",
       "teoria": [
         "Cansaço e desconforto atrapalham o aprendizado e muita gente conclui que “não leva jeito”. Antes de começar a mexer o mouse, vale arrumar o lugar onde você vai sentar.",
         "Sente com as costas apoiadas no encosto da cadeira e os pés apoiados no chão (ou em um apoio, se faltar altura). Deixe os ombros soltos, sem levantá-los.",
         "A mesa deve ficar em uma altura em que o seu antebraço, do cotovelo à mão, possa descansar sem esforço. Se a mesa estiver alta, ajude com uma cadeira mais alta e um apoio para os pés. Se estiver baixa, uma almofada na cadeira pode ajudar.",
-        "O mouse deve ficar ao lado do teclado, perto o bastante para você não esticar o braço. Deixe um espaço livre ao redor dele, para que ele possa deslizar sem esbarrar no teclado, em copos ou em papéis."
+        "O mouse deve ficar ao lado do teclado, perto o bastante para você não esticar o braço. Deixe um espaço livre ao redor dele, para que ele possa deslizar sem esbarrar no teclado, em copos ou em papéis.",
+        "A mão deve ficar sobre o mouse, não agarrando o mouse. A palma descansa sobre o corpo do mouse, os dedos repousam sobre os botões e o polegar (e às vezes o dedo mínimo) segura as laterais com leveza.",
+        "O punho fica reto, como uma continuação do antebraço. Evite dobrar o punho para cima e evite apoiá-lo na quina da mesa.",
+        "Um teste simples: com a mão sobre o mouse, tente balançar o mouse de leve para os lados. Se ele se move com facilidade, você não está apertando demais.",
+        "Os dedos ficam sobre os botões, sem pressioná-los. Só quando quiser clicar é que o dedo aperta. Usar só a ponta dos dedos deixa o movimento instável e cansa mais rápido."
       ],
-      "exemplo_dia_a_dia": "É como sentar para costurar ou escrever uma carta: se a cadeira e a mesa não combinam, o corpo reclama depois de pouco tempo. Arrumar antes economiza cansaço depois.",
+      "exemplo_dia_a_dia": "É como sentar para costurar ou escrever uma carta: se a cadeira e a mesa não combinam, o corpo reclama depois de pouco tempo. Arrumar antes economiza cansaço depois. É como segurar um passarinho ou um ovo cru: firme o bastante para não deixar cair, e solto o bastante para não machucar. Quem aperta demais cansa sem necessidade.",
       "falas_ceci": {
         "abertura": "Antes de mexer o mouse, vamos deixar o seu lugar confortável. Isso faz toda a diferença.",
         "durante": "Vá no seu ritmo. Não precisa ficar perfeito: o importante é você estar bem apoiado.",
@@ -1489,6 +1454,14 @@
         {
           "trava": "Mouse longe, apoiado em área pequena, teclado atrapalhando",
           "dica": "Pedir que a pessoa afaste teclado e objetos até o mouse deslizar livremente por uma área do tamanho de uma folha de caderno."
+        },
+        {
+          "trava": "Dobrar o punho para cima ou apoiá-lo na quina da mesa",
+          "dica": "Sugerir mover o mouse um pouco para dentro da mesa, de modo que o antebraço apoie e o punho fique alinhado."
+        },
+        {
+          "trava": "Apertar demais ou usar só a ponta dos dedos",
+          "dica": "Propor o teste do balanço leve e a imagem do “passarinho na mão”. Reforçar que apertar mais não ajuda o clique a acertar."
         }
       ],
       "demonstracao": "Duas imagens lado a lado: “pode melhorar” (ombros levantados, braço esticado, mouse longe) e “mais confortável” (costas apoiadas, antebraço apoiado, mouse ao lado do teclado). Legenda curta em cada detalhe. A pessoa pode ampliar as imagens.",
@@ -1531,126 +1504,42 @@
       "preRequisitosHabilidades": []
     },
     {
-      "id": "mouse-d03.2",
-      "ordem": 10,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o mouse e sentar bem",
-      "area": "D03 Postura e posição da mão",
-      "areaCodigo": "D03",
-      "titulo": "Punho reto e mão solta",
-      "habilidades": [
-        {
-          "codigo": "D03.2",
-          "descricao": "Manter o punho reto, alinhado ao antebraço",
-          "nivel": "Início",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "D03.3",
-          "descricao": "Segurar o mouse com a palma sobre o corpo e os dedos sobre os botões, sem apertar",
-          "nivel": "Início",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D03.1"
-      ],
-      "objetivo": "Ao final, a pessoa segura o mouse com a palma sobre o corpo, os dedos sobre os botões e o punho reto, sem apertar.",
-      "teoria": [
-        "A mão deve ficar sobre o mouse, não agarrando o mouse. A palma descansa sobre o corpo do mouse, os dedos repousam sobre os botões e o polegar (e às vezes o dedo mínimo) segura as laterais com leveza.",
-        "O punho fica reto, como uma continuação do antebraço. Evite dobrar o punho para cima e evite apoiá-lo na quina da mesa.",
-        "Um teste simples: com a mão sobre o mouse, tente balançar o mouse de leve para os lados. Se ele se move com facilidade, você não está apertando demais.",
-        "Os dedos ficam sobre os botões, sem pressioná-los. Só quando quiser clicar é que o dedo aperta. Usar só a ponta dos dedos deixa o movimento instável e cansa mais rápido."
-      ],
-      "exemplo_dia_a_dia": "É como segurar um passarinho ou um ovo cru: firme o bastante para não deixar cair, e solto o bastante para não machucar. Quem aperta demais cansa sem necessidade.",
-      "falas_ceci": {
-        "abertura": "A mão repousa sobre o mouse, sem apertar. Vamos encontrar essa posição juntos.",
-        "durante": "Se sentir a mão tensa, solte e abra os dedos por um instante, e depois volte.",
-        "acerto": "Isso! Uma mão solta é uma mão que aprende mais fácil.",
-        "travou": "Sem problema. Tente deixar o peso da mão cair sobre o mouse, como quem descansa. Vamos tentar de novo?"
-      },
-      "travas": [
-        {
-          "trava": "Dobrar o punho para cima ou apoiá-lo na quina da mesa",
-          "dica": "Sugerir mover o mouse um pouco para dentro da mesa, de modo que o antebraço apoie e o punho fique alinhado."
-        },
-        {
-          "trava": "Apertar demais ou usar só a ponta dos dedos",
-          "dica": "Propor o teste do balanço leve e a imagem do “passarinho na mão”. Reforçar que apertar mais não ajuda o clique a acertar."
-        }
-      ],
-      "demonstracao": "Foto ou ilustração da mão sobre o mouse em três versões: correta, com o punho dobrado e com a mão agarrando. Indicação de cada detalhe com setas simples. O vídeo curto mostra o “teste do balanço”.",
-      "jogo": {
-        "mecanica": "Interação de confirmação (autorrelato)",
-        "status": "a criar (componente simples, sem coleta de movimento)",
-        "descricao": "A Ceci propõe três gestos para tentar com o mouse real (“deixe a mão cair sobre o mouse”, “balance de leve”, “deixe os dedos sobre os botões sem apertar”) e a pessoa marca “consegui” ou “ainda não”.",
-        "parametros_adaptativos": {
-          "lembrete_posterior": "se aparecerem erros de clique em que o cursor se move ao clicar (D04.3, D07.3), a Ceci sugere rever esta lição"
-        }
-      },
-      "componenteSugerido": "checklist",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Autorrelato",
-          "Pista indireta: o cursor se desloca no momento do clique (D04.3, D07.3), que pode vir de dedo que aperta demais",
-          "Pista indireta: cliques que falham ao final de séries longas (D11.5), que podem indicar cansaço"
-        ],
-        "confirmacao_pergunta": "Você sente a mão tensa ou cansada agora?",
-        "reforco_se_travar": "Mostrar a demonstração de novo e sugerir intervalos. Não concluir tensão a partir do movimento: o site só levanta a pergunta.",
-        "avancar_quando": "Sempre avança. Esta lição é retomada quando o diagnóstico de D04 ou D07 indicar mão que escorrega ou aperta.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "relaxada",
-            "label": "Não, está relaxada"
-          },
-          {
-            "valor": "pouco_tensa",
-            "label": "Um pouco tensa"
-          },
-          {
-            "valor": "cansada",
-            "label": "Sim, preciso descansar um pouco"
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d03.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D03.1"
-      ]
-    },
-    {
       "id": "mouse-d03.5",
       "ordem": 11,
       "parteNumero": 1,
       "parteTitulo": "1. Conhecer o mouse e sentar bem",
       "area": "D03 Postura e posição da mão",
       "areaCodigo": "D03",
-      "titulo": "Enxergar a tela sem esforço",
+      "titulo": "Conforto visual, pausas e sinais do corpo",
       "habilidades": [
         {
           "codigo": "D03.5",
           "descricao": "Ajustar distância, brilho e ângulo da tela para enxergar o cursor sem esforço",
           "nivel": "Início",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D03.6",
+          "descricao": "Reconhecer cansaço ou desconforto e fazer pausas",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D03.1"
-      ],
-      "objetivo": "Ao final, a pessoa ajusta a distância, o brilho e o ângulo da tela para ver o cursor e as letras com conforto.",
+      "preRequisitosRaw": [],
+      "objetivo": "Ao final, a pessoa ajusta a distância, o brilho e o ângulo da tela para ver o cursor e as letras com conforto. Ao final, a pessoa percebe quando está cansada ou desconfortável, faz pausas sem culpa e sabe que dor ou formigamento que persiste merece a orientação de um profissional de saúde.",
       "teoria": [
         "Se você precisa se inclinar para enxergar a tela, forçar os olhos ou procurar o cursor, a tela precisa de um ajuste. Isso não é falha sua.",
         "Distância: uma boa referência é ficar mais ou menos à distância do braço esticado da tela. Se precisar chegar muito perto para ler, pode ser que o tamanho das letras precise aumentar.",
         "Ângulo: a tela deve estar de frente para você, com a parte de cima mais ou menos na altura dos olhos. Se houver reflexo de janela ou lâmpada, mude a tela de lugar ou incline um pouco.",
         "Brilho: tela muito escura ou muito clara cansa. Ajuste até as letras ficarem nítidas sem machucar os olhos.",
-        "Se o cursor ou as letras ainda estiverem pequenos, existem ajustes no computador para aumentá-los. Você aprenderá a fazê-los na área de configurações."
+        "Se o cursor ou as letras ainda estiverem pequenos, existem ajustes no computador para aumentá-los. Você aprenderá a fazê-los na área de configurações.",
+        "Aprender uma coisa nova cansa o corpo e a atenção, principalmente no começo. Fazer pausas não é perder tempo: é parte do aprendizado.",
+        "Fique atento a alguns sinais: mão ou ombro tensos, dedos cansados, olhos ardendo, vontade de desistir. São avisos de que é hora de parar um pouco.",
+        "Em uma pausa, solte o mouse, abra e feche as mãos devagar, solte os ombros, olhe para longe e levante-se se quiser. Depois volte com calma.",
+        "Se o desconforto desaparece com a pausa, está tudo certo. Mas se houver dor ou formigamento que não passa ou que volta sempre, vale conversar com um profissional de saúde. A Ceci não substitui essa orientação.",
+        "A plataforma pode lembrar você de fazer pausas, e você pode parar quando quiser. O seu progresso fica guardado."
       ],
-      "exemplo_dia_a_dia": "É como ler um livro: com pouca luz ou o livro muito longe, você se curva e cansa. Ajustar a luz e a distância faz a leitura ficar leve.",
+      "exemplo_dia_a_dia": "É como ler um livro: com pouca luz ou o livro muito longe, você se curva e cansa. Ajustar a luz e a distância faz a leitura ficar leve. É como caminhar uma longa distância: quem para para descansar e beber água chega mais longe e com mais ânimo do que quem insiste sem parar.",
       "falas_ceci": {
         "abertura": "Para usar o mouse bem, você precisa enxergar bem o cursor. Vamos ajustar a tela para ficar confortável.",
         "durante": "Se você usa óculos, use-os agora, como faria para ler.",
@@ -1661,6 +1550,14 @@
         {
           "trava": "Reflexo na tela, letras e cursor pequenos, inclinar o corpo para ver",
           "dica": "Orientar a mudar a tela de lugar ou ajustar o ângulo. Se o problema for o tamanho, encaminhar para D19.5 e para o zoom do navegador."
+        },
+        {
+          "trava": "Continuar mesmo cansado",
+          "dica": "Normalizar a pausa e deixar o botão “fazer uma pausa” sempre visível. Nunca penalizar o tempo parado."
+        },
+        {
+          "trava": "Dor ou formigamento que persiste",
+          "dica": "Orientar a procurar um profissional de saúde. A plataforma não diagnostica e não tira conclusões sobre o corpo da pessoa."
         }
       ],
       "demonstracao": "Ilustração de uma pessoa diante da tela em duas versões: inclinada, com reflexo, e confortável, com a tela de frente e a distância de um braço. Legendas curtas.",
@@ -1700,99 +1597,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d03.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D03.1"
-      ]
-    },
-    {
-      "id": "mouse-d03.6",
-      "ordem": 12,
-      "parteNumero": 1,
-      "parteTitulo": "1. Conhecer o mouse e sentar bem",
-      "area": "D03 Postura e posição da mão",
-      "areaCodigo": "D03",
-      "titulo": "Pausas e sinais do corpo",
-      "habilidades": [
-        {
-          "codigo": "D03.6",
-          "descricao": "Reconhecer cansaço ou desconforto e fazer pausas",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D03.1",
-        "D03.2"
-      ],
-      "objetivo": "Ao final, a pessoa percebe quando está cansada ou desconfortável, faz pausas sem culpa e sabe que dor ou formigamento que persiste merece a orientação de um profissional de saúde.",
-      "teoria": [
-        "Aprender uma coisa nova cansa o corpo e a atenção, principalmente no começo. Fazer pausas não é perder tempo: é parte do aprendizado.",
-        "Fique atento a alguns sinais: mão ou ombro tensos, dedos cansados, olhos ardendo, vontade de desistir. São avisos de que é hora de parar um pouco.",
-        "Em uma pausa, solte o mouse, abra e feche as mãos devagar, solte os ombros, olhe para longe e levante-se se quiser. Depois volte com calma.",
-        "Se o desconforto desaparece com a pausa, está tudo certo. Mas se houver dor ou formigamento que não passa ou que volta sempre, vale conversar com um profissional de saúde. A Ceci não substitui essa orientação.",
-        "A plataforma pode lembrar você de fazer pausas, e você pode parar quando quiser. O seu progresso fica guardado."
-      ],
-      "exemplo_dia_a_dia": "É como caminhar uma longa distância: quem para para descansar e beber água chega mais longe e com mais ânimo do que quem insiste sem parar.",
-      "falas_ceci": {
-        "abertura": "Aprender cansa, e tudo bem. Vamos combinar que você pode fazer uma pausa a qualquer momento?",
-        "durante": "Que tal soltar o mouse por um minuto e esticar as mãos?",
-        "acerto": "Boa! Cuidar de você também faz parte de aprender.",
-        "travou": "Se algo estiver incomodando, pare um pouco. Seu progresso fica guardado e eu espero você."
-      },
-      "travas": [
-        {
-          "trava": "Continuar mesmo cansado",
-          "dica": "Normalizar a pausa e deixar o botão “fazer uma pausa” sempre visível. Nunca penalizar o tempo parado."
-        },
-        {
-          "trava": "Dor ou formigamento que persiste",
-          "dica": "Orientar a procurar um profissional de saúde. A plataforma não diagnostica e não tira conclusões sobre o corpo da pessoa."
-        }
-      ],
-      "demonstracao": "Sequência curta e repetível de três gestos de pausa: soltar o mouse e abrir e fechar as mãos devagar, soltar os ombros, olhar para longe. Cada gesto dura poucos segundos.",
-      "jogo": {
-        "mecanica": "Lembrete de pausa + interação de confirmação (autorrelato)",
-        "status": "a criar",
-        "descricao": "Um aviso gentil, que aparece de tempos em tempos e pode ser adiado, convida para a pausa com a Ceci. Ao voltar, uma pergunta opcional e curta: “Como você está agora?”, com respostas simples. O aviso nunca bloqueia a lição.",
-        "parametros_adaptativos": {
-          "intervalo_do_lembrete": "configurável; valor inicial a definir pela equipe",
-          "areas_de_maior_risco_de_cansaco": "D11 (cliques repetidos) e D14 (arrastar): séries curtas e pausa livre, como o mapa de habilidades pede"
-        }
-      },
-      "componenteSugerido": "checklist",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Autorrelato opcional ao fim da atividade",
-          "Pausas longas ou abandono no meio de uma atividade (sinal fraco, nunca conclusivo)"
-        ],
-        "confirmacao_pergunta": "Como estão suas mãos e seus olhos agora?",
-        "reforco_se_travar": "Reduzir a duração das séries, aumentar alvos e oferecer pausa. Se a pessoa relatar dor persistente, repetir a orientação de procurar um profissional.",
-        "avancar_quando": "Sempre avança. Evitar concluir emoções ou saúde a partir do movimento.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "bem",
-            "label": "Estão bem, podemos seguir"
-          },
-          {
-            "valor": "pausa",
-            "label": "Quero fazer uma pausa rápida"
-          }
-        ]
-      },
-      "nota_tecnica": null,
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d03.1",
-        "mouse-d03.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D03.1",
-        "D03.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d20.1",
@@ -1810,9 +1616,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa entende que mover o mouse sobre a mesa move o cursor na tela, em escala diferente, e que o cursor só anda quando o mouse anda.",
       "teoria": [
         "O maior choque do primeiro contato com o mouse é este: a sua mão trabalha em um lugar (a mesa) e o resultado aparece em outro (a tela). Isso estranha no começo, e é normal precisar de um tempo para ligar uma coisa à outra.",
@@ -1880,12 +1684,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d20.2",
@@ -1903,9 +1703,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa identifica e nomeia tela, área de trabalho, ícone, janela, menu e barra.",
       "teoria": [
         "A tela é tudo o que você vê no monitor. Dentro dela, o fundo onde ficam os desenhinhos pequenos se chama área de trabalho.",
@@ -1968,12 +1766,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d20.3",
@@ -1991,9 +1785,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece e nomeia as formas do cursor: seta, mão, barra de texto, carregando, redimensionar e proibido.",
       "teoria": [
         "O cursor muda de desenho conforme o lugar onde está. Essa mudança é um aviso do computador sobre o que dá para fazer ali.",
@@ -2057,12 +1849,8 @@
       },
       "nota_tecnica": "O desenho exato de cada forma varia entre sistemas, versões e com o tamanho e a cor configurados (D19.5). Conferir como as formas aparecem em Windows, macOS e Linux e se o halo ajuda ou atrapalha.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d20.5",
@@ -2080,11 +1868,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.1",
-        "D02.2",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que o clique acontece na ponta da seta, e não no meio do desenho, e leva a ponta até o alvo.",
       "teoria": [
         "A seta tem uma ponta. É nela que o clique acontece, e não no meio do desenho nem na base.",
@@ -2142,16 +1926,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "Esta é a primeira vez que o aluno clica. O clique completo (apertar e soltar no mesmo lugar) é ensinado em D07; aqui basta o aluno entender onde a ponta fica.",
-      "preRequisitosLicoes": [
-        "mouse-d02.1",
-        "mouse-d02.2",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.1",
-        "D02.2",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d04.1",
@@ -2175,11 +1951,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.1",
-        "D03.2",
-        "D03.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa desliza o mouse usando o braço e o punho, e não só a ponta dos dedos, e olha para a tela enquanto a mão se move.",
       "teoria": [
         "Para mover o cursor, deslize o mouse com o braço e o punho, de forma suave. Mover só com a ponta dos dedos produz movimentos curtos e travados.",
@@ -2243,15 +2015,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.1",
-        "mouse-d03.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.1",
-        "D03.2",
-        "D03.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d04.3",
@@ -2269,11 +2034,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.5",
-        "D02.2",
-        "D03.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa aperta o botão sem deslocar o mouse, de modo que o clique cai onde a ponta da seta estava.",
       "teoria": [
         "Ao apertar o botão, a mão pode empurrar o mouse sem querer. O cursor se desloca um pouco, e o clique cai ao lado do alvo.",
@@ -2333,16 +2094,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.5",
-        "mouse-d02.2",
-        "mouse-d03.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.5",
-        "D02.2",
-        "D03.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d04.4",
@@ -2360,10 +2113,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D04.1",
-        "D03.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa levanta o mouse e o reposiciona quando chega ao limite do espaço na mesa, em vez de esticar o braço ou achar que o cursor “acabou”.",
       "teoria": [
         "Às vezes, o cursor ainda não chegou aonde você quer, mas o mouse já chegou ao fim do espaço livre sobre a mesa. Você não precisa esticar o braço até o limite.",
@@ -2423,14 +2173,8 @@
       },
       "nota_tecnica": "O site só consegue deduzir o reposicionamento por uma pausa seguida de movimento. A velocidade do cursor configurada no sistema (D19.2) muda quantos reposicionamentos são necessários; considerar isso antes de concluir sobre a habilidade.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d04.1",
-        "mouse-d03.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D04.1",
-        "D03.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d05.1",
@@ -2448,10 +2192,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.1",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa encontra o cursor na tela depois de uma pausa ou distração, movendo o mouse e olhando a tela toda.",
       "teoria": [
         "Todo mundo perde o cursor de vez em quando, depois de uma pausa, de uma distração ou quando a tela é grande.",
@@ -2511,14 +2252,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.1",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.1",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d05.2",
@@ -2542,12 +2277,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D04.1",
-        "D04.2",
-        "D05.1",
-        "D20.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue levar o cursor em linha reta para a direita e para a esquerda, e para cima e para baixo, sem desviar.",
       "teoria": [
         "Vamos começar com os movimentos mais simples: para os lados. Deslize o mouse devagar para a direita e para a esquerda sobre a mesa, e acompanhe o cursor na tela. Ele acompanha o seu movimento.",
@@ -2613,17 +2343,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d04.1",
-        "mouse-d05.1",
-        "mouse-d20.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D04.1",
-        "D04.2",
-        "D05.1",
-        "D20.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d05.4",
@@ -2647,10 +2368,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.2",
-        "D05.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue mover o cursor na diagonal em um traço contínuo e chegar a um alvo grande por um caminho direto.",
       "teoria": [
         "Na diagonal, o cursor sobe ou desce e anda para o lado ao mesmo tempo. Para isso, mova o mouse em um só movimento inclinado, e não em «degraus» (um pouco para o lado, depois um pouco para cima, e assim por diante).",
@@ -2715,13 +2433,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.2",
-        "D05.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d05.6",
@@ -2745,11 +2458,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.4",
-        "D05.5",
-        "D04.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa ajusta a velocidade à distância sem passar do alvo e percorre a tela inteira, inclusive cantos e bordas, sem medo.",
       "teoria": [
         "Para alvos longe, você pode mover o mouse mais depressa no começo e desacelerar ao se aproximar. Para alvos perto, o movimento é curto e calmo. Isso evita passar do ponto.",
@@ -2810,15 +2519,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.4",
-        "mouse-d04.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.4",
-        "D05.5",
-        "D04.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d05.8",
@@ -2842,11 +2544,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.6",
-        "D05.7",
-        "D04.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue seguir um trajeto guiado (linha, curva, labirinto simples) olhando para a tela, e não para o mouse.",
       "teoria": [
         "Agora vamos fazer o cursor seguir um caminho: uma linha, uma curva, um labirinto simples. É como desenhar com o mouse sem precisar apertar nenhum botão.",
@@ -2910,15 +2608,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.6",
-        "mouse-d04.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.6",
-        "D05.7",
-        "D04.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d06.1",
@@ -2948,11 +2639,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.6",
-        "D05.7",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa acerta alvos cada vez menores, mantém o cursor parado sobre um alvo pelo tempo pedido e acerta alvos em bordas e cantos.",
       "teoria": [
         "Precisão é acertar alvos pequenos sem se atrapalhar. Quanto menor e mais longe o alvo, mais difícil, e isso vale para todo mundo.",
@@ -3019,15 +2706,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.6",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.6",
-        "D05.7",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d21.1",
@@ -3051,11 +2731,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.5",
-        "D07.1",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa passa o cursor sobre um item sem clicar e percebe o que muda quando o cursor passa por cima (realce, cursor em forma de mão).",
       "teoria": [
         "Nem tudo exige um clique. Muitas coisas na tela reagem só quando o cursor passa por cima: o item muda de cor, aparece um realce, o cursor vira uma mãozinha.",
@@ -3114,16 +2790,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.4",
-        "mouse-d07.1",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.5",
-        "D07.1",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d04.5",
@@ -3141,11 +2809,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D04.2",
-        "D05.1",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue manter uma mão no mouse e a outra no teclado, e passar de um para o outro sem perder o cursor.",
       "teoria": [
         "Muitas tarefas usam as duas mãos ao mesmo tempo: uma no mouse, outra no teclado. Em geral, a mão que usa o mouse fica livre para mexer só nele, e a outra mão cuida de teclas como Ctrl, Shift e Enter.",
@@ -3199,16 +2863,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d04.1",
-        "mouse-d05.1",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D04.2",
-        "D05.1",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d04.6",
@@ -3232,11 +2888,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D03.3",
-        "D04.1",
-        "D06.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa relaxa a mão e dosa a força, sabe que tremor não é fracasso e que a atividade pode se adaptar, e considera usar a outra mão quando fizer sentido.",
       "teoria": [
         "Uma mão tensa aperta demais, e os movimentos ficam em solavancos. Solte os dedos, deixe o peso da mão descansar sobre o mouse e mova com o braço.",
@@ -3300,16 +2952,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "D04.7 é «Pessoa» e não trava a trilha. D04.6 mistura sinal do site e autorrelato; nenhuma conclusão sobre saúde deve ser tirada do movimento.",
-      "preRequisitosLicoes": [
-        "mouse-d03.2",
-        "mouse-d04.1",
-        "mouse-d06.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D03.3",
-        "D04.1",
-        "D06.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d21.3",
@@ -3333,11 +2977,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D21.1",
-        "D21.2",
-        "D06.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa deixa o cursor parado sobre um item para ver a dica e sabe quando basta passar e quando é preciso clicar.",
       "teoria": [
         "Alguns itens mostram uma dica quando você deixa o cursor parado sobre eles por um instante. É uma pequena etiqueta que explica o que o item faz.",
@@ -3398,15 +3038,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d21.1",
-        "mouse-d06.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D21.1",
-        "D21.2",
-        "D06.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d06.4",
@@ -3430,11 +3063,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D06.1",
-        "D06.2",
-        "D07.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa acerta um alvo pequeno cercado de outros e faz pequenos ajustes sem ficar oscilando em volta do alvo.",
       "teoria": [
         "Quando há muitos itens juntos, acertar um só exige mais calma. Antes de clicar, confira se o cursor está mesmo sobre o item certo: o realce ajuda.",
@@ -3495,15 +3124,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d06.1",
-        "mouse-d07.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D06.1",
-        "D06.2",
-        "D07.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d21.5",
@@ -3521,11 +3143,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D21.3",
-        "D21.4",
-        "D06.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa percorre menus e submenus que abrem ao passar o cursor, sem perder o caminho.",
       "teoria": [
         "Alguns menus abrem quando você passa o cursor sobre eles, sem clicar. Dentro deles, às vezes aparecem outros menus menores, chamados submenus.",
@@ -3584,15 +3202,8 @@
       },
       "nota_tecnica": "O tempo de tolerância dos menus de passar o cursor varia por sistema e programa; a simulação deve usar tempos parecidos com os reais, a conferir antes de publicar.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d21.3",
-        "mouse-d06.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D21.3",
-        "D21.4",
-        "D06.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d20.4",
@@ -3622,12 +3233,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D20.3",
-        "D20.5",
-        "D07.3",
-        "D22.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa liga a forma do cursor ao que pode fazer ali, percebe se um objeto está clicável, desativado ou selecionado, e espera sem clicar de novo quando a tela está carregando.",
       "teoria": [
         "O desenho do cursor muda conforme o lugar. Uma seta é o normal. Uma mãozinha indica que dá para clicar. Uma barra fina indica um campo de texto, onde você pode escrever. Uma ampulheta ou círculo girando indica que o computador está ocupado. Um círculo riscado indica que não dá para fazer aquilo ali.",
@@ -3694,18 +3300,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d20.3",
-        "mouse-d20.5",
-        "mouse-d07.1",
-        "mouse-d22.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D20.3",
-        "D20.5",
-        "D07.3",
-        "D22.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d06.6",
@@ -3729,11 +3325,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D06.4",
-        "D06.5",
-        "D23.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa mantém o mesmo nível de acerto em tentativas e dias diferentes, e na tela ampliada ou reduzida.",
       "teoria": [
         "Acertar um dia e errar no outro é normal. Cansaço, atenção e até a posição da mesa mudam o resultado. O que conta é o conjunto das tentativas.",
@@ -3792,15 +3384,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d06.4",
-        "mouse-d23.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D06.4",
-        "D06.5",
-        "D23.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d07.1",
@@ -3830,11 +3415,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.2",
-        "D05.5",
-        "D20.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica com o botão esquerdo (principal) sobre um alvo grande, completando o clique inteiro (apertar e soltar) sem mover o cursor entre uma coisa e outra.",
       "teoria": [
         "Um clique é feito de duas partes: apertar o botão e soltar o botão. Só quando as duas acontecem, no mesmo lugar, o computador entende que você clicou.",
@@ -3905,16 +3486,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.2",
-        "mouse-d05.4",
-        "mouse-d20.5"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.2",
-        "D05.5",
-        "D20.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d08.1",
@@ -3938,11 +3511,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.1",
-        "D07.2",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa explica que o duplo clique são dois cliques rápidos no mesmo ponto e consegue fazê-lo em um alvo grande.",
       "teoria": [
         "O duplo clique são dois cliques seguidos, rápidos, no mesmo lugar. Não é um clique mais forte, nem um clique mais demorado.",
@@ -4009,14 +3578,8 @@
       },
       "nota_tecnica": "O tempo que o sistema aceita entre os dois cliques é uma configuração (D19.3), e o navegador normalmente segue o sistema. Conferir em Windows, macOS e Linux como o evento de duplo clique se comporta antes de usá-lo para medir. Se a plataforma medir o intervalo por conta própria, tratar o resultado como sinal que precisa de confirmação.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.1",
-        "D07.2",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d08.3",
@@ -4040,9 +3603,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D08.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa faz o duplo clique em um ritmo regular, sem pressa excessiva, mantendo o cursor parado entre os dois cliques.",
       "teoria": [
         "Um bom duplo clique tem dois ingredientes: o ritmo e a mão parada.",
@@ -4108,12 +3669,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d08.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D08.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d09.1",
@@ -4143,11 +3700,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.3",
-        "D07.2",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que o clique direito abre um menu de opções, consegue abri-lo sobre um objeto e lê os itens para entender o que cada um faz.",
       "teoria": [
         "O botão direito abre uma lista de opções chamada menu. Abrir esse menu não é um erro: é só uma forma de ver o que dá para fazer com aquele objeto.",
@@ -4220,15 +3773,8 @@
       },
       "nota_tecnica": "Os itens do menu de clique direito variam por sistema, programa e versão. Em treino, usar um menu simulado e não prometer que o menu real terá as mesmas linhas.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.2",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.3",
-        "D07.2",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d10.1",
@@ -4252,9 +3798,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa distingue clicar (apertar e soltar), apertar e segurar, e mantém o botão apertado durante o tempo pedido.",
       "teoria": [
         "Até agora, você apertava e soltava o botão ao mesmo tempo, num clique. Existe outro gesto: apertar e continuar apertando. Isso se chama segurar.",
@@ -4320,12 +3864,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d10.3",
@@ -4349,9 +3889,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D10.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa solta o botão no momento indicado e mantém o cursor parado enquanto segura.",
       "teoria": [
         "Segurar bem tem duas partes: soltar no momento certo e manter o mouse quieto enquanto o botão está apertado.",
@@ -4417,12 +3955,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d10.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D10.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d07.4",
@@ -4446,11 +3980,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.3",
-        "D06.1",
-        "D20.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica com segurança em alvos pequenos e próximos uns dos outros e escolhe o objeto certo entre texto, ícone e botão.",
       "teoria": [
         "Quanto menor e mais perto dos vizinhos está o alvo, mais fácil é errar. Isso acontece com todo mundo, e não significa falta de jeito.",
@@ -4516,16 +4046,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d06.1",
-        "mouse-d20.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.3",
-        "D06.1",
-        "D20.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d07.5",
@@ -4549,10 +4071,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.3",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que um clique pode selecionar, abrir ou ativar algo, espera o resultado e evita cliques acidentais ou repetidos.",
       "teoria": [
         "Um clique pode ter efeitos diferentes. Sobre um botão, ele ativa. Sobre um link, ele abre. Sobre um ícone de arquivo, muitas vezes só seleciona, isto é, destaca o ícone sem abri-lo.",
@@ -4618,14 +4137,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.3",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d08.5",
@@ -4649,12 +4162,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D08.3",
-        "D08.4",
-        "D07.5",
-        "D06.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa distingue o clique simples (selecionar) do duplo (abrir) e faz duplo clique em arquivos e pastas de tamanho normal.",
       "teoria": [
         "Em arquivos e pastas, um clique e dois cliques têm efeitos diferentes. Um clique só seleciona, deixando o item destacado. Dois cliques rápidos abrem o item.",
@@ -4720,17 +4228,8 @@
       },
       "nota_tecnica": "Na área simulada, o duplo clique pode ser reconhecido pela plataforma. Em pastas reais do computador, o site não enxerga os arquivos, então a avaliação real depende de confirmação do aluno.",
       "observacao_equipe": "Esta lição usa a ideia de «selecionar» só como resultado de um clique simples; o treino próprio de seleção fica em D13.1.",
-      "preRequisitosLicoes": [
-        "mouse-d08.3",
-        "mouse-d07.5",
-        "mouse-d06.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D08.3",
-        "D08.4",
-        "D07.5",
-        "D06.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d08.7",
@@ -4748,10 +4247,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D08.5",
-        "D09.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que há mais de um caminho para abrir um item (selecionar e apertar Enter, botão direito e Abrir, clique único se estiver configurado) e escolhe o que mais lhe serve.",
       "teoria": [
         "O duplo clique é o jeito mais comum de abrir um arquivo ou pasta, mas não é o único. Se ele for difícil para você, existem alternativas.",
@@ -4811,14 +4307,8 @@
       },
       "nota_tecnica": "O nome e a forma da opção de abrir, assim como a configuração de clique único, variam por sistema e versão. Conferir em Windows, macOS e Linux antes de redigir instruções literais.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d08.5",
-        "mouse-d09.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D08.5",
-        "D09.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d09.4",
@@ -4848,10 +4338,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D09.3",
-        "D07.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa escolhe um item do menu sem fechá-lo por engano, fecha o menu sem escolher nada e percebe que o menu muda conforme o objeto clicado.",
       "teoria": [
         "Para escolher um item do menu, leve a seta até a linha desejada e clique com o esquerdo. O menu pode fechar se a seta sair dele ou se você clicar fora, então mova a seta com cuidado, de forma reta, dentro do menu.",
@@ -4924,14 +4411,8 @@
       },
       "nota_tecnica": "Em menus reais, o fechamento ao sair com o cursor depende do programa e do sistema. Em treino, o menu simulado deve ser tolerante, sem prometer o mesmo comportamento fora da plataforma.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d09.1",
-        "mouse-d07.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D09.3",
-        "D07.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d10.5",
@@ -4949,9 +4430,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D10.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa liga o gesto de segurar a tarefas reais: arrastar um objeto, mover a barra de rolagem e selecionar texto.",
       "teoria": [
         "Segurar o botão é a base de várias tarefas. Agora vamos ver onde esse gesto aparece no dia a dia.",
@@ -5017,12 +4496,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "Pode ser deslocada para depois de D14.1 a D14.4 e de D12.4 na ordem global da trilha, para o aluno encontrar o arrastar e a barra de rolagem logo depois desta introdução.",
-      "preRequisitosLicoes": [
-        "mouse-d10.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D10.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d11.1",
@@ -5046,10 +4521,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.3",
-        "D07.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica no mesmo alvo o número de vezes pedido, contando, e alterna cliques entre dois alvos.",
       "teoria": [
         "Esta é uma lição de calma e de regularidade. Você vai repetir cliques, contando, com séries curtas.",
@@ -5111,14 +4583,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d07.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.3",
-        "D07.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d11.3",
@@ -5142,9 +4608,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D11.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica em alvos numa ordem dada (1, 2, 3) e mantém um ritmo regular, sem pressa.",
       "teoria": [
         "Agora vamos juntar a ordem com o ritmo. Você vai clicar em alvos numerados, do 1 em diante, na ordem certa.",
@@ -5211,12 +4675,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d11.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D11.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d11.5",
@@ -5234,10 +4694,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D11.4",
-        "D07.6"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa mantém a precisão em séries mais longas de cliques, fazendo pausas quando precisar.",
       "teoria": [
         "Em séries longas, a mão cansa e os cliques ficam menos precisos. Isso acontece com todo mundo, e não é falta de habilidade.",
@@ -5299,14 +4756,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d11.3",
-        "mouse-d07.5"
-      ],
-      "preRequisitosHabilidades": [
-        "D11.4",
-        "D07.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d09.7",
@@ -5324,10 +4775,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D09.6",
-        "D16.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa usa o menu do botão direito em tarefas reais: copiar, colar, renomear e ver propriedades.",
       "teoria": [
         "O menu do botão direito é a porta de entrada para muitas tarefas do dia a dia. Quando não souber onde fica uma opção, o menu direito é um bom lugar para olhar.",
@@ -5389,14 +4837,8 @@
       },
       "nota_tecnica": "Nomes e posições das opções de copiar, colar, renomear e propriedades variam entre sistemas e versões (por exemplo, o nome da opção de informações). Usar descrições gerais e conferir antes de publicar passos literais. Para renomear, avalia-se só o gesto com o mouse para começar, como o mapa prevê.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d09.4",
-        "mouse-d16.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D09.6",
-        "D16.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d11.6",
@@ -5414,11 +4856,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D11.4",
-        "D08.5",
-        "D13.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa distingue cliques repetidos de duplo e triplo clique e evita selecionar texto sem querer ao clicar rápido.",
       "teoria": [
         "Quando os cliques são muito rápidos e no mesmo lugar, o computador pode juntá-los. Dois cliques rápidos viram um duplo clique. Três viram um triplo clique.",
@@ -5476,16 +4914,8 @@
       },
       "nota_tecnica": "Como o navegador identifica o duplo e o triplo clique depende do tempo aceito pelo sistema (D19.3). Conferir o comportamento em Windows, macOS e Linux antes de medir.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d11.3",
-        "mouse-d08.5",
-        "mouse-d13.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D11.4",
-        "D08.5",
-        "D13.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d12.1",
@@ -5503,10 +4933,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D02.4",
-        "D07.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa entende que o conteúdo de uma página ou janela pode ser maior do que a parte visível e sabe reconhecer os sinais de que há mais coisa para ver.",
       "teoria": [
         "A tela do computador é como uma janela da sua casa: você só vê o pedaço do mundo que cabe nela. Uma página da internet, um documento ou uma lista de arquivos muitas vezes são maiores do que a tela e continuam para baixo, fora do que você enxerga.",
@@ -5569,14 +4996,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d02.4",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D02.4",
-        "D07.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d12.2",
@@ -5600,10 +5021,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D12.1",
-        "D02.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa gira a roda do mouse, entende para que lado a página anda e controla quanto rola, um passo de cada vez, sem passar do ponto.",
       "teoria": [
         "A roda do mouse faz a página rolar. Cada pequeno clique que você sente ao girar a roda move a página um passo. Gire devagar, um passo de cada vez, e acompanhe com os olhos o que acontece na tela.",
@@ -5670,14 +5088,8 @@
       },
       "nota_tecnica": "Confirmar no navegador como cada tipo de dispositivo gera os eventos de rolagem (roda de mouse, touchpad, rolagem suave). O sentido da rolagem vem do sistema, então o site só vê o resultado. Não deduzir que o mouse está ao contrário a partir de um único evento.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d12.1",
-        "mouse-d02.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D12.1",
-        "D02.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d12.4",
@@ -5701,13 +5113,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D12.1",
-        "D12.3",
-        "D10.2",
-        "D10.4",
-        "D07.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa rola a página arrastando a barra de rolagem e usando as setas e o espaço vazio da própria barra.",
       "teoria": [
         "A roda não é o único jeito de rolar. Na lateral direita da janela existe a barra de rolagem. Dentro dela há uma parte mais escura, que mostra em que ponto da página você está.",
@@ -5774,20 +5180,8 @@
       },
       "nota_tecnica": "A barra de rolagem real do navegador não permite ajustes de tamanho e aparência por completo; para o treino, provavelmente será preciso uma barra simulada dentro do ScrollGame. Conferir também o comportamento de barras que só aparecem ao rolar (padrão em alguns sistemas).",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d12.1",
-        "mouse-d12.2",
-        "mouse-d10.1",
-        "mouse-d10.3",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D12.1",
-        "D12.3",
-        "D10.2",
-        "D10.4",
-        "D07.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d12.6",
@@ -5805,11 +5199,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D12.2",
-        "D12.3",
-        "D12.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa percorre uma lista longa com método, acha o item procurado e sabe voltar ao começo ou ir ao fim sem se perder.",
       "teoria": [
         "Listas compridas são comuns: contatos, arquivos, mensagens. Procurar um item sem método faz a pessoa ir e voltar sem parar, e é fácil se perder.",
@@ -5871,15 +5261,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "O mapa cita voltar ao começo ou ao fim. As teclas Início e Fim fazem isso em muitos programas; só incluir se a equipe quiser ensinar esse atalho, porque ele pertence ao teclado.",
-      "preRequisitosLicoes": [
-        "mouse-d12.2",
-        "mouse-d12.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D12.2",
-        "D12.3",
-        "D12.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d13.1",
@@ -5903,11 +5286,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.2",
-        "D07.5",
-        "D08.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa seleciona um item com um clique, reconhece o realce que mostra que a seleção funcionou e desfaz a seleção clicando em uma área vazia.",
       "teoria": [
         "Selecionar é dizer ao computador: «é neste item que eu vou mexer». Ainda não abre, não apaga e não move nada. Só marca.",
@@ -5976,16 +5355,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d07.5",
-        "mouse-d08.5"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.2",
-        "D07.5",
-        "D08.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d12.7",
@@ -6009,12 +5380,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D12.4",
-        "D12.6",
-        "D23.1",
-        "D02.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que a página também pode rolar para os lados e conhece três jeitos de fazer isso, além do clique da roda, quando ele existir.",
       "teoria": [
         "Algumas páginas e tabelas são mais largas do que a tela e continuam para a direita. Quando isso acontece, aparece uma barra de rolagem horizontal na parte de baixo da janela.",
@@ -6076,18 +5442,8 @@
       },
       "nota_tecnica": "A rolagem automática pelo clique da roda é um recurso de alguns sistemas e navegadores (comum no Windows, em geral ausente no macOS e no Linux). Conferir em cada ambiente antes de oferecer. Shift e roda também pode variar por programa. O gesto de dois dedos no touchpad é visto pelo site apenas como evento de rolagem.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d12.4",
-        "mouse-d12.6",
-        "mouse-d23.1",
-        "mouse-d02.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D12.4",
-        "D12.6",
-        "D23.1",
-        "D02.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d13.3",
@@ -6105,13 +5461,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D13.1",
-        "D10.4",
-        "D10.5",
-        "D08.4",
-        "D23.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa seleciona um trecho de texto arrastando o mouse, uma palavra com duplo clique e um parágrafo com triplo clique.",
       "teoria": [
         "Para selecionar um trecho de texto, aponte o cursor para o começo do trecho, aperte e segure o botão principal, mova o mouse até o fim do trecho e então solte. O trecho fica marcado com uma cor de fundo.",
@@ -6173,20 +5523,8 @@
       },
       "nota_tecnica": "O mapa coloca D23.1 (segurar Shift ou Ctrl enquanto clica) antes de D13.3 a D13.8. Esta lição não usa tecla, mas a ordem foi mantida conforme o mapa. Conferir como o site lê a seleção de texto em cada navegador e em telas de toque.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d13.1",
-        "mouse-d10.3",
-        "mouse-d10.5",
-        "mouse-d08.3",
-        "mouse-d23.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D13.1",
-        "D10.4",
-        "D10.5",
-        "D08.4",
-        "D23.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d13.4",
@@ -6210,11 +5548,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D13.1",
-        "D13.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa seleciona itens vizinhos com Shift e clique e itens separados com Ctrl e clique, sem perder a seleção.",
       "teoria": [
         "Quando você precisa mexer em vários itens de uma vez, não precisa repetir a ação um por um. Basta selecionar todos primeiro. Há dois jeitos, e cada um usa uma tecla.",
@@ -6283,15 +5617,8 @@
       },
       "nota_tecnica": "Em computadores Apple, a tecla correspondente ao Ctrl para selecionar itens separados costuma ser Command. Conferir também o comportamento do navegador em telas de toque, onde Shift e Ctrl podem não estar disponíveis.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d13.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D13.1",
-        "D13.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d13.6",
@@ -6309,13 +5636,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D13.1",
-        "D13.2",
-        "D10.4",
-        "D14.4",
-        "D23.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa seleciona vários itens desenhando um retângulo sobre eles, começando em uma área vazia.",
       "teoria": [
         "Um terceiro jeito de selecionar vários itens é desenhar um retângulo ao redor deles. Você aponta o cursor para um ponto vazio ao lado dos itens, aperta e segura o botão principal, move o mouse até cobrir os itens desejados e solta.",
@@ -6373,19 +5694,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d13.1",
-        "mouse-d10.3",
-        "mouse-d14.3",
-        "mouse-d23.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D13.1",
-        "D13.2",
-        "D10.4",
-        "D14.4",
-        "D23.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d13.7",
@@ -6409,11 +5719,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D13.4",
-        "D13.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa seleciona todos os itens de uma só vez e sabe juntar ou tirar um item da seleção sem recomeçar do zero.",
       "teoria": [
         "Quando você precisa marcar todos os itens de uma lista, clicar em um por um dá trabalho. Existe um atalho: apertar as teclas Ctrl e A ao mesmo tempo. Todos os itens ficam selecionados de uma vez.",
@@ -6479,15 +5785,8 @@
       },
       "nota_tecnica": "O caminho pelo menu (Editar, Selecionar tudo) varia entre programas e sistemas; no treino, usar um menu simulado e não depender do menu real do computador. Em computadores Apple, o atalho costuma usar Command no lugar de Ctrl. Conferir os dois.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d13.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D13.4",
-        "D13.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.1",
@@ -6511,12 +5810,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D05.5",
-        "D07.3",
-        "D10.2",
-        "D10.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa explica o gesto de arrastar em três tempos e arrasta um objeto grande até um alvo grande.",
       "teoria": [
         "Arrastar é um gesto em três tempos: pegar, levar e soltar. É assim que você muda um objeto de lugar na tela, como uma foto, um arquivo ou uma janela.",
@@ -6582,18 +5876,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d05.4",
-        "mouse-d07.1",
-        "mouse-d10.1",
-        "mouse-d10.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D05.5",
-        "D07.3",
-        "D10.2",
-        "D10.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.3",
@@ -6617,11 +5901,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.1",
-        "D14.2",
-        "D10.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa solta o objeto dentro da área certa e mantém o botão apertado durante todo o trajeto.",
       "teoria": [
         "Soltar também é uma habilidade. O destino tem uma área, e o objeto só fica no lugar certo se for solto dentro dela. Se você soltar um pouco antes ou um pouco depois, ele costuma voltar para onde estava.",
@@ -6686,15 +5966,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.1",
-        "mouse-d10.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.1",
-        "D14.2",
-        "D10.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.1",
@@ -6718,12 +5991,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.1",
-        "D07.2",
-        "D08.5",
-        "D20.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa identifica a barra de título, as bordas, o conteúdo e os botões de uma janela, e sabe abrir e fechar uma janela sem fechar o programa sem querer.",
       "teoria": [
         "Janela é a moldura em que cada programa aparece na tela. Você pode ter uma ou várias janelas abertas ao mesmo tempo.",
@@ -6789,17 +6057,8 @@
       },
       "nota_tecnica": "O navegador não enxerga janelas e programas reais do computador. Esta lição só pode ser medida dentro da área de trabalho simulada. Sem ela, a avaliação depende de o aluno confirmar o que fez. O lado e o desenho dos botões de janela variam entre Windows, macOS e Linux, e a simulação deve permitir escolher o estilo do sistema do aluno. Conferir o comportamento de fechar quando há trabalho não salvo em cada sistema.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d08.5",
-        "mouse-d20.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.1",
-        "D07.2",
-        "D08.5",
-        "D20.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.3",
@@ -6817,10 +6076,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D15.1",
-        "D07.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa minimiza, maximiza e restaura uma janela, e sabe que minimizar guarda a janela, não a fecha.",
       "teoria": [
         "Entre os botões da janela, três mudam o tamanho dela sem fechar o programa: minimizar, maximizar e restaurar.",
@@ -6879,14 +6135,8 @@
       },
       "nota_tecnica": "Os botões de minimizar, maximizar e restaurar mudam de lugar, forma e nome entre sistemas. Conferir como a barra de tarefas (Windows) e a Dock (macOS) tratam janelas minimizadas e adaptar as legendas da simulação. A avaliação só é automática na área simulada. Fora dela, depende do autorrelato do aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d15.1",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D15.1",
-        "D07.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.4",
@@ -6910,13 +6160,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.3",
-        "D14.4",
-        "D15.1",
-        "D15.3",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa move uma janela arrastando a barra de título e muda o tamanho dela pelas bordas e cantos.",
       "teoria": [
         "Para mover uma janela, use o arrastar que você já conhece, mas pegando pela barra de título, a faixa no topo da janela. Se você arrastar pelo conteúdo, a janela não se move.",
@@ -6978,19 +6222,8 @@
       },
       "nota_tecnica": "A medição só é possível na área simulada, porque o navegador não enxerga as janelas reais do sistema. A largura da borda sensível, a forma do cursor e o comportamento ao arrastar variam por sistema. Conferir em cada sistema se o cursor muda de forma nas bordas, e adaptar as dicas.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.3",
-        "mouse-d15.1",
-        "mouse-d15.3",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.3",
-        "D14.4",
-        "D15.1",
-        "D15.3",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.6",
@@ -7014,10 +6247,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D15.1",
-        "D15.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa alterna entre janelas abertas sem abrir o mesmo programa de novo e reconhece qual janela está ativa.",
       "teoria": [
         "Você pode ter várias janelas abertas ao mesmo tempo. Para passar de uma para outra, não abra o programa de novo: volte para a janela que já está aberta.",
@@ -7080,14 +6310,8 @@
       },
       "nota_tecnica": "Os atalhos para alternar janelas variam por sistema e não são medidos pelo site. O teclado captura essa tecla antes da página. Nesta lição, o atalho é apenas informativo. A aparência da janela ativa varia por sistema e tema. A avaliação real só ocorre na área simulada.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d15.1",
-        "mouse-d15.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D15.1",
-        "D15.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.8",
@@ -7105,11 +6329,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D15.3",
-        "D15.6",
-        "D20.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece os ícones da barra de tarefas ou da Dock e usa essa barra para abrir e alternar entre programas.",
       "teoria": [
         "A barra de tarefas (no Windows) ou a Dock (no macOS) é uma faixa na borda da tela com ícones. Ela tem dois usos: abrir programas e voltar aos programas que já estão abertos.",
@@ -7170,16 +6390,8 @@
       },
       "nota_tecnica": "A aparência, a posição (embaixo, lateral) e os sinais de programa aberto variam por sistema e por versão. A simulação deve oferecer os dois estilos e a pergunta inicial sobre qual o aluno usa. O site não enxerga a barra real. A medição é só na simulação, e o resto depende do autorrelato.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d15.3",
-        "mouse-d15.6",
-        "mouse-d20.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D15.3",
-        "D15.6",
-        "D20.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.1",
@@ -7203,11 +6415,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D08.5",
-        "D15.1",
-        "D20.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa distingue arquivo, pasta, ícone e atalho, e abre uma pasta, entra nela e volta sem se perder.",
       "teoria": [
         "Um arquivo é um documento guardado no computador: uma foto, uma carta, uma planilha. Uma pasta é um lugar onde você guarda arquivos e outras pastas, como uma gaveta ou uma caixa.",
@@ -7271,16 +6479,8 @@
       },
       "nota_tecnica": "O site não enxerga os arquivos reais do computador. A medição é feita na área de arquivos simulada. Sem ela, depende de o aluno confirmar o que fez. A aparência do ícone de atalho, do botão Voltar e do caminho no topo varia por sistema. Conferir em cada sistema e adaptar as imagens.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d08.5",
-        "mouse-d15.1",
-        "mouse-d20.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D08.5",
-        "D15.1",
-        "D20.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.3",
@@ -7298,9 +6498,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D16.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa acha um arquivo navegando pelas pastas Documentos, Imagens e Downloads.",
       "teoria": [
         "O computador costuma ter algumas pastas principais, onde cada tipo de arquivo é guardado. Saber o que fica em cada uma ajuda a achar as coisas.",
@@ -7364,12 +6562,8 @@
       },
       "nota_tecnica": "Os nomes dessas pastas variam por sistema, idioma e configuração (por exemplo, Imagens ou Fotos). O site não enxerga as pastas reais; a medição ocorre na área simulada e o resto depende do autorrelato. Conferir os nomes em cada sistema e adaptar o texto.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d16.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D16.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.5",
@@ -7393,12 +6587,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.3",
-        "D14.4",
-        "D06.1",
-        "D16.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa arrasta por trajetos longos e com obstáculos e solta sobre alvos pequenos, como uma pasta em uma lista.",
       "teoria": [
         "Agora o arrastar fica mais exigente: o caminho é mais longo, às vezes com curvas e obstáculos, e o destino é pequeno, como uma pasta no meio de uma lista.",
@@ -7466,17 +6655,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.3",
-        "mouse-d06.1",
-        "mouse-d16.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.3",
-        "D14.4",
-        "D06.1",
-        "D16.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.7",
@@ -7494,10 +6674,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.3",
-        "D09.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa cancela um arraste apertando Esc ou devolvendo o objeto ao lugar de origem.",
       "teoria": [
         "Às vezes você começa a arrastar e percebe que não era isso que queria. Dá para desistir, e nada de ruim acontece.",
@@ -7555,14 +6732,8 @@
       },
       "nota_tecnica": "O cancelamento com Esc depende de o navegador receber a tecla durante o arraste. Em arrastes feitos pelo sistema operacional (arquivos reais), a página não é avisada. A medição é na simulação. Conferir o comportamento da tecla Esc em Windows, macOS e Linux. Esta habilidade reforça D24.2.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.3",
-        "mouse-d09.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.3",
-        "D09.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d15.9",
@@ -7580,11 +6751,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D15.4",
-        "D15.5",
-        "D15.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa coloca duas janelas lado a lado usando o encaixe e distingue esse gesto de maximizar.",
       "teoria": [
         "Às vezes você precisa ver duas janelas ao mesmo tempo, por exemplo, para comparar um texto com uma foto. Dá para colocar as duas lado a lado, cada uma ocupando uma metade da tela.",
@@ -7644,15 +6811,8 @@
       },
       "nota_tecnica": "O encaixe (ou snap) varia bastante entre Windows, macOS e Linux, e entre versões, tanto no gesto quanto no resultado. O site não vê o comportamento real. Medir só na simulação e usar a pergunta de confirmação para o computador do aluno. Conferir em cada sistema o que acontece ao levar a janela ao topo ou às laterais.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d15.4",
-        "mouse-d15.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D15.4",
-        "D15.5",
-        "D15.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.4",
@@ -7676,11 +6836,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D09.2",
-        "D09.7",
-        "D16.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa cria uma pasta no lugar certo pelo clique direito e inicia a troca do nome de um arquivo ou pasta.",
       "teoria": [
         "Criar pastas é o primeiro passo para organizar. Para criar uma pasta, abra o lugar onde ela deve ficar, clique com o botão direito em uma área vazia e escolha Novo. Depois, escolha Pasta. A pasta aparece com um nome provisório.",
@@ -7741,16 +6897,8 @@
       },
       "nota_tecnica": "Renomear exige teclado: aqui só se avalia o gesto de começar a renomear. Os nomes das opções do menu (Novo, Pasta, Renomear) e o atalho para renomear variam por sistema. O site não vê as pastas reais, então a medição é na simulação, com pergunta de confirmação para o computador do aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d09.1",
-        "mouse-d09.7",
-        "mouse-d16.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D09.2",
-        "D09.7",
-        "D16.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.7",
@@ -7768,11 +6916,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D09.7",
-        "D16.2",
-        "D13.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa apaga um arquivo, sabe que ele vai para a Lixeira e consegue recuperá-lo de lá.",
       "teoria": [
         "Apagar um arquivo costuma dar medo, mas há uma boa notícia: em geral, o arquivo apagado não some na hora. Ele vai para a Lixeira, uma pasta especial onde ficam os itens apagados.",
@@ -7836,16 +6980,8 @@
       },
       "nota_tecnica": "O comportamento da Lixeira varia por sistema e por local. Por exemplo, arquivos em pen drives ou pastas de rede podem não ir para a Lixeira. Conferir isso em cada sistema antes de fixar a frase «dá para recuperar». A medição é só na simulação. Esta habilidade se conecta a D24.3.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d09.7",
-        "mouse-d16.1",
-        "mouse-d13.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D09.7",
-        "D16.2",
-        "D13.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.8",
@@ -7863,10 +6999,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D16.3",
-        "D09.7"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa muda a forma de ver os arquivos (ícones, lista, detalhes) e os ordena por nome, data ou outro critério.",
       "teoria": [
         "A mesma pasta pode ser mostrada de formas diferentes. Em ícones, você vê desenhos grandes, bons para fotos. Em lista, os itens aparecem um embaixo do outro. Em detalhes, aparecem também a data, o tipo e o tamanho.",
@@ -7925,14 +7058,8 @@
       },
       "nota_tecnica": "Os nomes dos modos de exibição, o menu e a forma de ordenar variam por sistema e por versão. O site não vê as pastas reais; a medição é feita na simulação.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d16.3",
-        "mouse-d09.7"
-      ],
-      "preRequisitosHabilidades": [
-        "D16.3",
-        "D09.7"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.10",
@@ -7950,11 +7077,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D16.2",
-        "D16.3",
-        "D22.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa acha o campo de busca e procura um arquivo digitando o nome, ou parte dele.",
       "teoria": [
         "Quando você não lembra em que pasta um arquivo está, o campo de busca ajuda. Ele costuma ficar no topo da janela de arquivos, muitas vezes com um desenho de lupa.",
@@ -8011,16 +7134,8 @@
       },
       "nota_tecnica": "Esta habilidade usa o teclado para digitar. Se o módulo de teclado ainda não tiver sido feito, oferecer palavras curtas e a mecânica de digitação assistida. A aparência e a posição do campo de busca variam por sistema. A medição é na simulação, e o restante depende de confirmação.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d16.1",
-        "mouse-d16.3",
-        "mouse-d22.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D16.2",
-        "D16.3",
-        "D22.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.8",
@@ -8038,11 +7153,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.6",
-        "D16.2",
-        "D23.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa distingue mover de copiar ao arrastar e sabe usar a tecla Ctrl para copiar.",
       "teoria": [
         "Quando você arrasta um arquivo para outra pasta, duas coisas podem acontecer: mover ou copiar. Mover leva o arquivo para o novo lugar, e ele deixa de estar no antigo. Copiar faz uma cópia, e o arquivo fica nos dois lugares.",
@@ -8102,16 +7213,8 @@
       },
       "nota_tecnica": "A tecla que faz a cópia durante o arraste varia por sistema (no macOS costuma ser Option), e o comportamento padrão entre discos e dentro do mesmo disco também. Conferir antes de escrever o texto final. O site não vê arquivos reais, então a medição é só na simulação, com pergunta de confirmação sobre o que o aluno observou.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.5",
-        "mouse-d16.1",
-        "mouse-d23.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.6",
-        "D16.2",
-        "D23.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d14.9",
@@ -8129,12 +7232,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.5",
-        "D14.8",
-        "D15.6",
-        "D15.9"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa arrasta um objeto de uma janela ou área para outra sem perder o objeto no caminho.",
       "teoria": [
         "Muitas tarefas pedem levar algo de uma janela para outra: uma foto de uma pasta para um e-mail, um arquivo de uma pasta para outra. É o arrastar que você já conhece, só que o caminho atravessa a borda de uma janela.",
@@ -8193,18 +7291,8 @@
       },
       "nota_tecnica": "O arraste de arquivos reais entre janelas do sistema é capturado pelo sistema e não pela página. A medição é somente dentro da simulação. Fora dela, depende de confirmação. Conferir o comportamento em cada sistema e o alinhamento com D16.6.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.5",
-        "mouse-d14.8",
-        "mouse-d15.6",
-        "mouse-d15.9"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.5",
-        "D14.8",
-        "D15.6",
-        "D15.9"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.6",
@@ -8222,12 +7310,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D14.6",
-        "D14.8",
-        "D09.7",
-        "D16.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa move e copia arquivos, arrastando ou usando copiar e colar, e sabe conferir onde o arquivo ficou.",
       "teoria": [
         "Você já sabe a diferença entre mover e copiar. Agora vamos usá-la para arrumar arquivos de verdade, por dois caminhos.",
@@ -8292,18 +7375,8 @@
       },
       "nota_tecnica": "Os nomes das opções do menu (Copiar, Recortar, Colar, Mover para) variam por sistema. O site não vê arquivos reais; a medição ocorre na simulação. Fora dela, depende de confirmação do aluno. Conferir se o comportamento de Recortar e Colar é igual nos sistemas usados no projeto.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d14.5",
-        "mouse-d14.8",
-        "mouse-d09.7",
-        "mouse-d16.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D14.6",
-        "D14.8",
-        "D09.7",
-        "D16.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d16.9",
@@ -8321,12 +7394,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D13.6",
-        "D16.4",
-        "D16.6",
-        "D16.8"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa organiza um conjunto de fotos ou documentos seguindo um critério dado, como uma tarefa real do dia a dia.",
       "teoria": [
         "Agora você junta tudo o que aprendeu em uma tarefa real: arrumar um conjunto de fotos ou documentos por um critério. Por exemplo, separar as fotos da viagem das fotos do aniversário.",
@@ -8384,18 +7452,8 @@
       },
       "nota_tecnica": "É a habilidade de integração da área. Depende de seleção múltipla (D13), criação de pastas (D16.4) e mover/copiar (D16.6). A medição é na simulação. Em arquivos reais, depende de o aluno relatar o resultado.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d13.6",
-        "mouse-d16.4",
-        "mouse-d16.6",
-        "mouse-d16.8"
-      ],
-      "preRequisitosHabilidades": [
-        "D13.6",
-        "D16.4",
-        "D16.6",
-        "D16.8"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.1",
@@ -8419,10 +7477,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.1",
-        "D20.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece o touchpad e suas áreas e move o cursor deslizando um dedo, sem pressionar demais.",
       "teoria": [
         "O touchpad é a superfície lisa que fica abaixo do teclado do notebook. Ele faz o trabalho do mouse, mas com os dedos. Em vez de segurar um objeto, você desliza o dedo sobre a superfície.",
@@ -8488,14 +7543,8 @@
       },
       "nota_tecnica": "Para o site, touchpad e mouse parecem iguais; a plataforma deve perguntar e guardar a resposta. Não tentar adivinhar o dispositivo pelos eventos, porque isso não é confiável. Conferir se a resposta fica salva no perfil do aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.1",
-        "mouse-d20.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.1",
-        "D20.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.3",
@@ -8513,11 +7562,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D17.2",
-        "D07.2",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica tocando de leve (tap) ou apertando fisicamente o touchpad, sem mover o cursor no momento do clique.",
       "teoria": [
         "No touchpad há dois jeitos de dar um clique. O primeiro é apertar fisicamente: você pressiona a superfície, ou o botão da parte de baixo, e solta. O segundo é tocar de leve com a ponta do dedo, como uma batidinha, e levantar logo.",
@@ -8579,15 +7624,8 @@
       },
       "nota_tecnica": "Para o site, um toque de leve e um clique físico chegam como o mesmo evento de clique. Cliques sem alvo, em sequência, podem sugerir toques acidentais, mas isso é só uma pista e deve ser confirmado por pergunta.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d17.1",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D17.2",
-        "D07.2",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.4",
@@ -8611,11 +7649,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D17.3",
-        "D09.1",
-        "D12.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica com dois dedos, o que equivale ao botão secundário, e rola a página deslizando dois dedos.",
       "teoria": [
         "No touchpad, usar dois dedos ao mesmo tempo muda a função. Dois dedos têm duas utilidades principais no dia a dia.",
@@ -8681,16 +7715,8 @@
       },
       "nota_tecnica": "Conferir como o navegador recebe o clique de dois dedos (normalmente como evento de menu secundário) e a rolagem de dois dedos (como rolagem comum). O site não distingue rolagem de touchpad de rolagem da roda do mouse com segurança. Os gestos variam entre notebooks, sistemas e configurações; descrever sempre em termos gerais e perguntar ao aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d17.3",
-        "mouse-d09.1",
-        "mouse-d12.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D17.3",
-        "D09.1",
-        "D12.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.6",
@@ -8708,12 +7734,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D17.3",
-        "D14.2",
-        "D14.4",
-        "D10.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa arrasta um objeto no touchpad, tocando e segurando, ou apertando e deslizando com outro dedo, sem soltar no meio do caminho.",
       "teoria": [
         "Arrastar no touchpad é mais difícil do que com o mouse, porque os dedos precisam fazer duas coisas ao mesmo tempo: manter o objeto «agarrado» e movê-lo.",
@@ -8776,18 +7797,8 @@
       },
       "nota_tecnica": "Os dois jeitos de arrastar dependem de configurações do touchpad (toque para clicar, arrastar com toque) e variam entre sistemas e modelos. O site vê apenas o resultado do arraste. Conferir a possibilidade de arrastar em cada ambiente antes de medir a habilidade.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d17.3",
-        "mouse-d14.1",
-        "mouse-d14.3",
-        "mouse-d10.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D17.3",
-        "D14.2",
-        "D14.4",
-        "D10.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.7",
@@ -8805,10 +7816,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D17.2",
-        "D17.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece os toques acidentais da palma ou do polegar e sabe como evitá-los ou pedir ajuda para ajustar.",
       "teoria": [
         "No notebook, o touchpad fica logo abaixo do teclado, e é comum a palma da mão ou o polegar encostarem nele enquanto você digita. Isso pode fazer o cursor pular ou clicar em um lugar diferente do que você queria.",
@@ -8865,14 +7873,8 @@
       },
       "nota_tecnica": "O site só consegue ver saltos do cursor e cliques sem alvo, que podem ter outras causas. Tratar como pista e confirmar por pergunta. Para quem usa mouse externo, esta lição pode ser pulada.",
       "observacao_equipe": "Habilidade avaliada por site e pergunta; o toque acidental também pode ser ajuste de configuração e não de técnica. Quem usa mouse externo pode pular a lição.",
-      "preRequisitosLicoes": [
-        "mouse-d17.1",
-        "mouse-d17.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D17.2",
-        "D17.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d17.8",
@@ -8890,11 +7892,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D17.4",
-        "D17.5",
-        "D15.6"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa conhece os gestos de vários dedos do seu notebook, como ampliar, alternar janelas e ir à área de trabalho, e sabe que cada modelo pode ter gestos diferentes.",
       "teoria": [
         "Muitos notebooks permitem gestos com três ou mais dedos no touchpad. Eles servem para tarefas que, de outro jeito, exigiriam vários cliques.",
@@ -8953,15 +7951,8 @@
       },
       "nota_tecnica": "O sistema captura gestos de três ou mais dedos antes do navegador, então o site não os vê (como diz o mapa). A confirmação precisa ser por pergunta ou por uma área de trabalho simulada. Gestos e número de dedos variam entre sistemas, modelos e versões; evitar descrever um gesto específico como se fosse universal.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d17.4",
-        "mouse-d15.6"
-      ],
-      "preRequisitosHabilidades": [
-        "D17.4",
-        "D17.5",
-        "D15.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.1",
@@ -8979,13 +7970,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.1",
-        "D07.2",
-        "D20.2",
-        "D20.3",
-        "D21.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece o que é clicável na tela (botões, links e ícones) e o que é só texto ou desenho.",
       "teoria": [
         "Quem já clica bem ainda pode travar por um motivo simples: não saber o que é clicável. Nem tudo o que aparece na tela responde ao clique, e nem tudo o que responde tem cara de botão.",
@@ -9048,19 +8033,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d20.2",
-        "mouse-d20.3",
-        "mouse-d21.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.1",
-        "D07.2",
-        "D20.2",
-        "D20.3",
-        "D21.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.2",
@@ -9084,11 +8058,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D07.2",
-        "D07.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa marca e desmarca caixas de seleção e escolhe uma única opção entre várias opções redondas.",
       "teoria": [
         "Em formulários e configurações, aparecem dois tipos de escolha. Elas se parecem, mas funcionam de jeito diferente.",
@@ -9150,15 +8120,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D07.2",
-        "D07.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.4",
@@ -9176,11 +8139,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D07.2",
-        "D20.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa clica em um campo de texto para posicionar o cursor de escrita antes de digitar.",
       "teoria": [
         "Um campo de texto é uma caixa em branco, em geral retangular, onde você escreve: nome, endereço, busca. Ele costuma ter uma borda e, às vezes, uma dica em letra clara dentro, como “Digite seu nome”.",
@@ -9242,16 +8201,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d07.1",
-        "mouse-d20.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D07.2",
-        "D20.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.1",
@@ -9269,12 +8220,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.2",
-        "D07.3",
-        "D04.5",
-        "D01.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa segura uma tecla (Ctrl ou Shift) enquanto clica, sem soltá-la antes do clique.",
       "teoria": [
         "Algumas ações combinam uma tecla com um clique. A ideia é sempre a mesma: segure a tecla, clique e só então solte a tecla.",
@@ -9334,17 +8280,8 @@
       },
       "nota_tecnica": "Usar os estados de tecla do próprio evento de clique para conferir se Ctrl ou Shift estavam apertados no momento. No macOS, o equivalente de Ctrl em muitos atalhos é Cmd, e Ctrl com clique costuma funcionar como botão direito; conferir antes de usar Ctrl como teste universal e permitir ao aluno informar o sistema que usa.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d04.5",
-        "mouse-d01.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.2",
-        "D07.3",
-        "D04.5",
-        "D01.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.5",
@@ -9362,12 +8299,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D07.2",
-        "D07.3",
-        "D09.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa abre um menu suspenso e escolhe um item sem que ele feche antes da escolha.",
       "teoria": [
         "Um menu suspenso é uma caixa com uma seta pequena, geralmente voltada para baixo. Ela mostra a opção atual, como “Brasil” ou “Dia 15”. Ao clicar, uma lista se abre embaixo e você escolhe um item.",
@@ -9429,17 +8361,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d07.1",
-        "mouse-d09.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D07.2",
-        "D07.3",
-        "D09.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.6",
@@ -9457,12 +8380,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D10.2",
-        "D10.4",
-        "D10.5",
-        "D22.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa move uma barra deslizante (como a do volume) segurando o botão e soltando no ponto desejado.",
       "teoria": [
         "A barra deslizante é uma linha com uma bolinha ou pequeno retângulo que anda sobre ela. Você a vê no controle de volume, no brilho da tela e em ajustes de tamanho.",
@@ -9524,18 +8442,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d10.1",
-        "mouse-d10.3",
-        "mouse-d10.5",
-        "mouse-d22.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D10.2",
-        "D10.4",
-        "D10.5",
-        "D22.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.7",
@@ -9553,11 +8461,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D22.5",
-        "D09.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa usa abas, menus de barra (Arquivo, Editar) e barras de ferramentas, reconhecendo ícones comuns.",
       "teoria": [
         "Programas e sites organizam muitas funções em poucos lugares. Três são muito comuns: abas, menus de barra e barra de ferramentas.",
@@ -9620,16 +8524,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d22.5",
-        "mouse-d09.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D22.5",
-        "D09.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.8",
@@ -9647,11 +8543,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D07.6",
-        "D09.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa lê a janelinha de aviso e escolhe entre OK, Cancelar, Sim e Não de acordo com o que quer.",
       "teoria": [
         "Às vezes o computador abre uma janelinha pequena no meio da tela, com uma mensagem e dois ou três botões. Ela quer que você decida algo antes de continuar.",
@@ -9713,16 +8605,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "O tempo curto de resposta é apenas uma pista. Não usar como único critério e nunca como motivo de aviso à pessoa.",
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d07.5",
-        "mouse-d09.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D07.6",
-        "D09.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.9",
@@ -9740,12 +8624,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.1",
-        "D22.7",
-        "D12.2",
-        "D07.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa navega em um site usando links, Voltar e Avançar, abre uma nova aba e fecha uma aba sem se perder.",
       "teoria": [
         "Navegar é ir de uma página para outra. O jeito mais comum é clicar em um link. O navegador abre a nova página e guarda o caminho que você percorreu.",
@@ -9806,18 +8685,8 @@
       },
       "nota_tecnica": "A área de navegação é simulada dentro da lição porque o site não enxerga abas e histórico reais do navegador do aluno. Confirmar com o aluno, por pergunta, se ele consegue repetir o gesto no navegador real.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.1",
-        "mouse-d22.7",
-        "mouse-d12.2",
-        "mouse-d07.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.1",
-        "D22.7",
-        "D12.2",
-        "D07.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.2",
@@ -9835,13 +8704,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D09.3",
-        "D09.4",
-        "D13.1",
-        "D13.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa copia, recorta e cola pelo menu do botão direito e por atalho, colando no lugar certo.",
       "teoria": [
         "Copiar, recortar e colar são três ações que permitem repetir ou mover um texto, uma imagem ou um arquivo sem refazer tudo.",
@@ -9904,20 +8767,8 @@
       },
       "nota_tecnica": "Atalhos de copiar, recortar e colar usam Ctrl no Windows e Linux e costumam usar Cmd no macOS. Descrever em termos gerais e perguntar o sistema ao aluno. Em navegadores, o acesso à área de transferência exige permissão; na simulação, controlar a cópia internamente.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d09.1",
-        "mouse-d09.4",
-        "mouse-d13.1",
-        "mouse-d13.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D09.3",
-        "D09.4",
-        "D13.1",
-        "D13.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.3",
@@ -9935,11 +8786,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D12.2",
-        "D12.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa aumenta e diminui o tamanho do conteúdo na tela segurando Ctrl e girando a roda, sem rolar a página por engano.",
       "teoria": [
         "Se as letras ou imagens estiverem pequenas, você pode aumentá-las. Em muitos programas e navegadores, o gesto é segurar a tecla Ctrl e girar a roda do mouse.",
@@ -10003,15 +8850,8 @@
       },
       "nota_tecnica": "O comportamento padrão do zoom depende do navegador e do sistema. Para medir com segurança, tratar o zoom dentro de um quadro simulado da lição (interceptando a roda com Ctrl) em vez de mudar o zoom real da página. No macOS, o equivalente costuma usar Cmd ou gestos do touchpad. Confirmar com testes antes de depender da leitura.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d12.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D12.2",
-        "D12.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.4",
@@ -10029,14 +8869,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D14.2",
-        "D14.3",
-        "D14.4",
-        "D14.8",
-        "D16.6"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa copia um arquivo para outra pasta arrastando com a tecla Ctrl apertada, em vez de movê-lo.",
       "teoria": [
         "Quando você arrasta um arquivo para outra pasta, o computador costuma mover o arquivo: ele sai do lugar de origem e fica só no destino. Muitas vezes, isso é o que você quer, mas às vezes você quer manter o original e ter uma cópia.",
@@ -10098,21 +8931,8 @@
       },
       "nota_tecnica": "O comportamento padrão de arrastar (mover ou copiar) varia conforme as pastas estejam no mesmo disco ou em discos diferentes, como o mapa indica em D14.8. No macOS a tecla costuma ser Option. A simulação deve deixar essa regra explícita e a lição real deve ser confirmada por pergunta ao aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d14.1",
-        "mouse-d14.3",
-        "mouse-d14.8",
-        "mouse-d16.6"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D14.2",
-        "D14.3",
-        "D14.4",
-        "D14.8",
-        "D16.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.5",
@@ -10130,11 +8950,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.1",
-        "D22.9",
-        "D02.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa abre um link em uma nova aba, segurando Ctrl e clicando, ou usando o clique da roda, sem perder a página anterior.",
       "teoria": [
         "Quando você clica em um link comum, a nova página substitui a atual na mesma aba. Para voltar, é preciso usar o botão Voltar. Às vezes você quer manter a página atual aberta e ver o link ao lado.",
@@ -10196,16 +9012,8 @@
       },
       "nota_tecnica": "O comportamento de Ctrl e clique para abrir em nova aba e do clique da roda depende do navegador e do sistema. No macOS, costuma-se usar Cmd e clique. Na simulação, tratar internamente e perguntar ao aluno qual sistema ele usa. O clique da roda não existe em todos os mouses e em touchpads exige outro gesto.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d23.1",
-        "mouse-d22.9",
-        "mouse-d02.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.1",
-        "D22.9",
-        "D02.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d23.6",
@@ -10223,11 +9031,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D23.2",
-        "D04.5",
-        "D13.7"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa escolhe entre mouse e teclado conforme a tarefa, usando o que for mais fácil em cada momento.",
       "teoria": [
         "Mouse e teclado se complementam. Cada um é melhor para algumas coisas. Saber quando trocar de ferramenta deixa o trabalho mais rápido e menos cansativo.",
@@ -10291,16 +9095,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "Habilidade ‘Site + pergunta’: o site vê o caminho usado, mas só a pergunta mostra a preferência e o conforto da pessoa.",
-      "preRequisitosLicoes": [
-        "mouse-d23.2",
-        "mouse-d04.5",
-        "mouse-d13.7"
-      ],
-      "preRequisitosHabilidades": [
-        "D23.2",
-        "D04.5",
-        "D13.7"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d22.10",
@@ -10318,15 +9114,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.2",
-        "D22.3",
-        "D22.4",
-        "D22.5",
-        "D22.8",
-        "D12.3",
-        "D13.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa preenche um formulário simples combinando clique, rolagem e seleção, sem esquecer campos nem passar do botão de enviar.",
       "teoria": [
         "Um formulário reúne vários elementos que você já conhece: campos de texto, caixas de marcar, opções redondas e menus suspensos. Preencher um é juntar tudo isso em ordem.",
@@ -10391,23 +9179,8 @@
       },
       "nota_tecnica": "Todo o formulário é simulado e não envia dados. Não pedir dados pessoais reais do aluno nessa lição: usar dados fictícios fornecidos pela própria atividade, por privacidade.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.2",
-        "mouse-d22.4",
-        "mouse-d22.5",
-        "mouse-d22.8",
-        "mouse-d12.2",
-        "mouse-d13.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.2",
-        "D22.3",
-        "D22.4",
-        "D22.5",
-        "D22.8",
-        "D12.3",
-        "D13.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.1",
@@ -10431,10 +9204,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.2",
-        "D14.4"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que quase toda ação pode ser desfeita (Ctrl e Z, ou o menu Editar) e que o que está em andamento pode ser cancelado (Esc, botão Cancelar ou soltando fora do alvo).",
       "teoria": [
         "Medo de “estragar o computador” é um dos maiores bloqueios de quem está começando. A boa notícia: na maioria dos programas, quase tudo que você faz pode ser desfeito.",
@@ -10497,14 +9267,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "O atalho Ctrl e Z é apenas apresentado aqui; a prática de segurar teclas fica em D23.1. A tarefa de cancelar arraste se conecta com D14.7, que aprofunda o caso específico do arraste.",
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d14.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.2",
-        "D14.4"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.3",
@@ -10522,11 +9286,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D24.1",
-        "D24.2",
-        "D14.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa corrige um clique ou arraste errado e sabe que um arquivo apagado costuma poder ser recuperado da Lixeira.",
       "teoria": [
         "Quando um clique ou um arraste dá errado, a primeira coisa é parar, olhar a tela e perguntar: o que mudou?",
@@ -10588,15 +9348,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "A Lixeira volta a ser tratada em D16.7 (apagar e recuperar), com a área de trabalho simulada completa. Aqui a introdução é curta, só o necessário para perder o medo cedo.",
-      "preRequisitosLicoes": [
-        "mouse-d24.1",
-        "mouse-d14.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D24.1",
-        "D24.2",
-        "D14.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d19.1",
@@ -10605,28 +9358,42 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "D19 Ajustar o mouse e o touchpad",
       "areaCodigo": "D19",
-      "titulo": "Achar as configurações do mouse e do touchpad",
+      "titulo": "Abrir configurações, velocidade do cursor e voltar atrás",
       "habilidades": [
         {
           "codigo": "D19.1",
           "descricao": "Achar as configurações do mouse e do touchpad no sistema que usa",
           "nivel": "Meio",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D19.2",
+          "descricao": "Ajustar a velocidade do cursor",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D19.9",
+          "descricao": "Voltar à configuração original",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D07.2",
-        "D15.2"
-      ],
-      "objetivo": "Ao final, a pessoa (com ajuda de alguém, se precisar) consegue abrir as configurações do sistema e chegar à parte do mouse e do touchpad.",
+      "preRequisitosRaw": [],
+      "objetivo": "Ao final, a pessoa (com ajuda de alguém, se precisar) consegue abrir as configurações do sistema e chegar à parte do mouse e do touchpad. Ao final, a pessoa ajusta a velocidade do cursor e sabe voltar à configuração original se não gostar do resultado.",
       "teoria": [
         "Algumas dificuldades com o mouse não são falta de jeito: podem ser a configuração do computador. Velocidade do cursor, tempo do duplo clique e botões trocados são ajustes que ficam no sistema, e podem ser mudados.",
         "Essas opções ficam em um lugar chamado Configurações ou Ajustes do sistema. Costuma haver um ícone parecido com uma engrenagem ou um item com esse nome no menu inicial do computador.",
         "Dentro das configurações, procure por uma área chamada Mouse ou Touchpad. Muitas vezes há um campo de busca no topo: escreva “mouse” e o sistema mostra o caminho. Também existe uma área chamada Acessibilidade, com ajustes para facilitar o uso.",
         "O nome e o caminho mudam de um sistema para outro (Windows, macOS, Linux) e até entre versões. Por isso, esta lição pede a ajuda de uma pessoa de apoio: ela mostra como é no seu computador e ajuda a anotar o caminho.",
-        "Abrir as configurações para olhar não estraga nada. Só mexer em um ajuste muda algo, e você aprenderá a voltar atrás na próxima lição."
+        "Abrir as configurações para olhar não estraga nada. Só mexer em um ajuste muda algo, e você aprenderá a voltar atrás na próxima lição.",
+        "Se o cursor corre demais e passa do alvo, ou anda tão devagar que você precisa mover o braço o tempo todo, o problema pode não ser a sua mão. A velocidade do cursor é um ajuste do computador.",
+        "Nas configurações do mouse, procure a opção de velocidade, que costuma ser uma barra com um marcador para mexer. Mova um pouco por vez e teste: se achar que o cursor está rápido demais, diminua; se estiver lento, aumente.",
+        "Teste depois de cada pequena mudança: leve o cursor de um canto da tela ao outro e tente parar sobre um botão grande. Uma velocidade boa é a que lhe permite chegar com calma e sem passar do ponto.",
+        "Você pode mexer sem medo, porque dá para voltar atrás. Muitas telas de ajuste têm um botão para restaurar ou voltar ao padrão. Se não houver, anote como estava antes de mexer e devolva o marcador ao mesmo lugar.",
+        "Antes de mudar qualquer ajuste, anote ou peça a quem está ajudando que anote o valor original. Assim, você sempre pode voltar."
       ],
-      "exemplo_dia_a_dia": "É como encontrar o painel de ajustes da televisão: o botão de menu está lá, e o caminho até o brilho ou o som depende do modelo. Quando você acha uma vez, anota e não esquece.",
+      "exemplo_dia_a_dia": "É como encontrar o painel de ajustes da televisão: o botão de menu está lá, e o caminho até o brilho ou o som depende do modelo. Quando você acha uma vez, anota e não esquece. É como regular o volume do rádio: se está alto demais, você abaixa um pouco, escuta, e ajusta de novo. E se quiser, volta ao ponto onde estava.",
       "falas_ceci": {
         "abertura": "Se algo no mouse estiver incomodando, às vezes basta mudar um ajuste. Vamos descobrir onde ficam essas opções.",
         "durante": "Pode pedir ajuda a quem estiver com você. Cada computador é um pouco diferente.",
@@ -10641,6 +9408,14 @@
         {
           "trava": "O caminho muda de sistema para sistema",
           "dica": "Pedir à pessoa de apoio que mostre o caminho no computador da pessoa e anote em uma folha com o nome do sistema, para guardar perto do computador."
+        },
+        {
+          "trava": "Cursor rápido ou lento demais e achar que o problema é da própria mão",
+          "dica": "Mostrar que o ajuste existe e que mexer nele não é trapaça: é preparar o equipamento. Reforçar que a mesma pessoa pode precisar de velocidades diferentes em dias ou mouses diferentes."
+        },
+        {
+          "trava": "Medo de mexer e não conseguir desfazer",
+          "dica": "Antes de mexer, anotar o valor original. Praticar primeiro o botão de voltar ao padrão ou a volta do marcador."
         }
       ],
       "demonstracao": "Vídeo curto e repetível, gravado para cada sistema que a equipe adotar: abrir Configurações, usar a busca, entrar na área de Mouse ou Touchpad e voltar sem alterar nada. A pessoa de apoio acompanha a tela do aluno.",
@@ -10676,108 +9451,8 @@
       },
       "nota_tecnica": "O site não vê as configurações do sistema. A equipe deve conferir, em cada sistema e versão adotados, os nomes dos menus e o caminho para as áreas de Mouse, Touchpad e Acessibilidade antes de publicar os passos. Não publicar caminhos de menu sem essa conferência.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d07.1",
-        "mouse-d15.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D07.2",
-        "D15.2"
-      ]
-    },
-    {
-      "id": "mouse-d19.2",
-      "ordem": 105,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "D19 Ajustar o mouse e o touchpad",
-      "areaCodigo": "D19",
-      "titulo": "Velocidade do cursor, e como voltar atrás",
-      "habilidades": [
-        {
-          "codigo": "D19.2",
-          "descricao": "Ajustar a velocidade do cursor",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        },
-        {
-          "codigo": "D19.9",
-          "descricao": "Voltar à configuração original",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D05.5"
-      ],
-      "objetivo": "Ao final, a pessoa ajusta a velocidade do cursor e sabe voltar à configuração original se não gostar do resultado.",
-      "teoria": [
-        "Se o cursor corre demais e passa do alvo, ou anda tão devagar que você precisa mover o braço o tempo todo, o problema pode não ser a sua mão. A velocidade do cursor é um ajuste do computador.",
-        "Nas configurações do mouse, procure a opção de velocidade, que costuma ser uma barra com um marcador para mexer. Mova um pouco por vez e teste: se achar que o cursor está rápido demais, diminua; se estiver lento, aumente.",
-        "Teste depois de cada pequena mudança: leve o cursor de um canto da tela ao outro e tente parar sobre um botão grande. Uma velocidade boa é a que lhe permite chegar com calma e sem passar do ponto.",
-        "Você pode mexer sem medo, porque dá para voltar atrás. Muitas telas de ajuste têm um botão para restaurar ou voltar ao padrão. Se não houver, anote como estava antes de mexer e devolva o marcador ao mesmo lugar.",
-        "Antes de mudar qualquer ajuste, anote ou peça a quem está ajudando que anote o valor original. Assim, você sempre pode voltar."
-      ],
-      "exemplo_dia_a_dia": "É como regular o volume do rádio: se está alto demais, você abaixa um pouco, escuta, e ajusta de novo. E se quiser, volta ao ponto onde estava.",
-      "falas_ceci": {
-        "abertura": "Se o cursor parece rápido ou lento demais, vamos ajustar. E eu vou ensinar a voltar ao jeito de antes, para você mexer sem medo.",
-        "durante": "Mude pouco de cada vez e teste. Se não gostar, voltamos.",
-        "acerto": "Ficou melhor para você. E já sabe como desfazer, se precisar.",
-        "travou": "Tudo bem se ainda não ficou bom. Podemos voltar ao padrão e tentar de novo com calma."
-      },
-      "travas": [
-        {
-          "trava": "Cursor rápido ou lento demais e achar que o problema é da própria mão",
-          "dica": "Mostrar que o ajuste existe e que mexer nele não é trapaça: é preparar o equipamento. Reforçar que a mesma pessoa pode precisar de velocidades diferentes em dias ou mouses diferentes."
-        },
-        {
-          "trava": "Medo de mexer e não conseguir desfazer",
-          "dica": "Antes de mexer, anotar o valor original. Praticar primeiro o botão de voltar ao padrão ou a volta do marcador."
-        }
-      ],
-      "demonstracao": "Vídeo curto e repetível mostrando a barra de velocidade: mover para um lado, testar levando o cursor a um botão grande, mover para o outro lado e testar de novo. No final, o botão de restaurar ou a volta do marcador ao ponto anotado.",
-      "jogo": {
-        "mecanica": "Simulação",
-        "status": "a criar (painel de exemplo dentro da Ceci, sem alterar o sistema real)",
-        "descricao": "Um painel de ajustes de exemplo, claramente identificado como treino, com botões Mais rápido, Mais devagar e Voltar ao padrão. A pessoa testa o cursor simulado em um alvo grande e escolhe uma velocidade. Depois, a Ceci pede “volte ao padrão”. Em seguida, o guia passo a passo é aplicado no computador real, com ajuda de uma pessoa.",
-        "parametros_adaptativos": {
-          "faixa_de_velocidade_do_painel": "3 posições no começo; mais posições depois",
-          "tamanho_do_alvo_de_teste": "grande",
-          "apoio_de_pessoa": "sugerir ajuda se a pessoa tiver dificuldade em mexer na barra real"
-        }
-      },
-      "componenteSugerido": "simulacao",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Em muitas atividades diferentes: cursor que passa do alvo (D05.6) ou trajetos muito longos e com muitas paradas, em dias diferentes",
-          "Autorrelato do ajuste e de ter voltado ao padrão"
-        ],
-        "confirmacao_pergunta": "Depois do ajuste, o cursor está mais confortável para você?",
-        "reforco_se_travar": "Repetir só o botão de voltar ao padrão no painel de treino. Se a barra for difícil de mover, pedir ajuda a uma pessoa; D22.6 pratica barras deslizantes.",
-        "avancar_quando": "A pessoa ajusta a velocidade (sozinha ou com ajuda) e demonstra que sabe voltar ao padrão.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "sim",
-            "label": "Sim, ficou mais confortável"
-          },
-          {
-            "valor": "nao_ajustei",
-            "label": "Ainda não precisei ajustar"
-          }
-        ]
-      },
-      "nota_tecnica": "O painel simulado é só treino: o site não muda nem lê as configurações do sistema. Conferir por sistema e versão o nome da opção de velocidade, onde fica o botão de restaurar o padrão e se há uma opção de aceleração do cursor, antes de publicar os passos reais. O mapa não detalha essas opções: não afirmar nada além do que a equipe verificar.",
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d05.4"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D05.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d19.3",
@@ -10786,27 +9461,46 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "D19 Ajustar o mouse e o touchpad",
       "areaCodigo": "D19",
-      "titulo": "Ajustar o tempo do duplo clique",
+      "titulo": "Ajustar cliques, botões e rolagem do mouse",
       "habilidades": [
         {
           "codigo": "D19.3",
           "descricao": "Ajustar a velocidade do duplo clique",
           "nivel": "Meio",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D19.4",
+          "descricao": "Trocar os botões principal e secundário (canhotos)",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D19.6",
+          "descricao": "Ajustar o sentido e a quantidade da rolagem",
+          "nivel": "Meio",
+          "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D08.2"
-      ],
-      "objetivo": "Ao final, a pessoa sabe que o tempo aceito para o duplo clique é uma configuração e consegue ajustá-lo, com ajuda se precisar.",
+      "preRequisitosRaw": [],
+      "objetivo": "Ao final, a pessoa sabe que o tempo aceito para o duplo clique é uma configuração e consegue ajustá-lo, com ajuda se precisar. Ao final, a pessoa sabe que os botões podem ser trocados no sistema e consegue fazer a troca, com ajuda, para quem usa o mouse com a mão esquerda. Ao final, a pessoa sabe que o sentido e a quantidade da rolagem podem ser ajustados e escolhe o que lhe parece mais natural.",
       "teoria": [
         "O duplo clique precisa de dois cliques rápidos, no mesmo lugar. Mas o que é “rápido” é decidido por uma configuração do computador. Se o tempo aceito for curto demais, até um duplo clique bem feito pode não funcionar.",
         "Por isso, se o duplo clique não funciona para você, mas o clique simples vai bem, vale olhar essa configuração antes de achar que o problema é a sua mão.",
         "Nas configurações do mouse, procure uma opção sobre duplo clique ou velocidade do duplo clique. Em geral há uma área para testar, onde você dá o duplo clique em um desenho e vê se ele reage.",
-        "Aumente um pouco o tempo permitido e teste de novo, até que o duplo clique funcione com calma. Se não gostar do resultado, volte ao valor anterior, como você aprendeu."
+        "Aumente um pouco o tempo permitido e teste de novo, até que o duplo clique funcione com calma. Se não gostar do resultado, volte ao valor anterior, como você aprendeu.",
+        "Quem usa o mouse com a mão esquerda pode achar mais confortável que o botão principal fique do lado direito do mouse. O computador permite essa troca.",
+        "Nas configurações do mouse, procure uma opção sobre o botão principal, em geral com escolhas “esquerdo” e “direito”. Ao trocar, o botão principal passa a ser o da direita, e o secundário (o que abre o menu) passa a ser o da esquerda.",
+        "Depois da troca, as instruções que falam “esquerdo” podem confundir. Por isso, a Ceci passa a falar em botão principal e botão secundário, que valem para qualquer configuração.",
+        "A troca vale para todo o computador e para quem usá-lo depois de você. Se outras pessoas usam o mesmo computador, combine com elas ou lembre-se de voltar ao padrão quando necessário.",
+        "A troca pode ser desfeita a qualquer momento, do mesmo jeito que foi feita.",
+        "Quando você gira a roda para a frente, a página sobe ou desce? Isso depende de uma configuração do sistema. Há quem prefira de um jeito, e há quem prefira do outro. Nenhum dos dois é errado.",
+        "Se a rolagem parece ao contrário do que você espera, ou se passa muito rápido por cada giro da roda, é possível ajustar o sentido e a quantidade.",
+        "Antes de mudar, pense em como você espera que a página se comporte. A Ceci vai perguntar isso primeiro, e só depois você decide se quer mudar.",
+        "No notebook, a rolagem do touchpad pode ter uma configuração separada da rolagem da roda do mouse.",
+        "Se mudar e não gostar, volte ao ajuste anterior."
       ],
-      "exemplo_dia_a_dia": "É como a porta automática de uma loja: se ela fecha rápido demais, ninguém consegue passar; se for ajustada para ficar aberta um pouco mais, todos passam sem pressa.",
+      "exemplo_dia_a_dia": "É como a porta automática de uma loja: se ela fecha rápido demais, ninguém consegue passar; se for ajustada para ficar aberta um pouco mais, todos passam sem pressa. É como trocar a mão da tesoura ou do abridor de latas: a ferramenta faz o mesmo trabalho, mas vira confortável para a mão que você usa. É como as duas formas de folhear um livro digital: puxar a página com o dedo para cima, ou empurrar a barra para baixo. As duas leem o mesmo texto, e cada pessoa tem o seu jeito.",
       "falas_ceci": {
         "abertura": "Se o duplo clique não funciona para você, o problema pode estar no ajuste do computador, e não nos seus dedos. Vamos olhar.",
         "durante": "Teste depois de cada mudança. Pode ir devagar.",
@@ -10821,6 +9515,14 @@
         {
           "trava": "Achar que o duplo clique é um clique mais forte ou mais demorado",
           "dica": "Retomar D08.1: dois cliques rápidos no mesmo ponto. Aumentar o tempo permitido não muda o gesto, só o torna mais tolerante."
+        },
+        {
+          "trava": "Instruções que não combinam com os botões trocados",
+          "dica": "Passar a usar principal e secundário em todas as lições; perguntar a mão de uso no começo e adaptar os textos."
+        },
+        {
+          "trava": "Rolagem “ao contrário” ou rápida demais",
+          "dica": "Perguntar primeiro o que a pessoa espera, sem corrigir de forma seca. Se ela preferir o outro sentido, ajustar o sistema, e não a pessoa."
         }
       ],
       "demonstracao": "Vídeo curto e repetível: abrir as configurações do mouse, achar o duplo clique, usar a área de teste, mudar o ajuste e testar de novo.",
@@ -10856,97 +9558,8 @@
       },
       "nota_tecnica": "O site vê se o duplo clique foi reconhecido e o intervalo entre os cliques, mas não vê o valor configurado. Conferir por sistema e versão onde fica a opção e se existe uma área de teste, antes de publicar os passos.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d08.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D08.2"
-      ]
-    },
-    {
-      "id": "mouse-d19.4",
-      "ordem": 107,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "D19 Ajustar o mouse e o touchpad",
-      "areaCodigo": "D19",
-      "titulo": "Trocar o botão principal e o secundário",
-      "habilidades": [
-        {
-          "codigo": "D19.4",
-          "descricao": "Trocar os botões principal e secundário (canhotos)",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D02.6"
-      ],
-      "objetivo": "Ao final, a pessoa sabe que os botões podem ser trocados no sistema e consegue fazer a troca, com ajuda, para quem usa o mouse com a mão esquerda.",
-      "teoria": [
-        "Quem usa o mouse com a mão esquerda pode achar mais confortável que o botão principal fique do lado direito do mouse. O computador permite essa troca.",
-        "Nas configurações do mouse, procure uma opção sobre o botão principal, em geral com escolhas “esquerdo” e “direito”. Ao trocar, o botão principal passa a ser o da direita, e o secundário (o que abre o menu) passa a ser o da esquerda.",
-        "Depois da troca, as instruções que falam “esquerdo” podem confundir. Por isso, a Ceci passa a falar em botão principal e botão secundário, que valem para qualquer configuração.",
-        "A troca vale para todo o computador e para quem usá-lo depois de você. Se outras pessoas usam o mesmo computador, combine com elas ou lembre-se de voltar ao padrão quando necessário.",
-        "A troca pode ser desfeita a qualquer momento, do mesmo jeito que foi feita."
-      ],
-      "exemplo_dia_a_dia": "É como trocar a mão da tesoura ou do abridor de latas: a ferramenta faz o mesmo trabalho, mas vira confortável para a mão que você usa.",
-      "falas_ceci": {
-        "abertura": "Se você usa o mouse com a mão esquerda, podemos trocar os botões para ficar mais confortável. E dá para desfazer quando quiser.",
-        "durante": "Depois de trocar, eu vou falar em botão principal e secundário. Fica mais fácil de seguir.",
-        "acerto": "Os botões agora combinam com a sua mão. Ótimo!",
-        "travou": "Tudo bem. Se ficar estranho, voltamos ao jeito de antes. Peça a quem está ajudando para conferir com você."
-      },
-      "travas": [
-        {
-          "trava": "Instruções que não combinam com os botões trocados",
-          "dica": "Passar a usar principal e secundário em todas as lições; perguntar a mão de uso no começo e adaptar os textos."
-        }
-      ],
-      "demonstracao": "Vídeo curto e repetível: abrir as configurações, achar a opção do botão principal, trocar, testar com um clique e depois voltar. Duas imagens ao lado mostram qual botão passa a ser o principal.",
-      "jogo": {
-        "mecanica": "Interação de confirmação (autorrelato) + guia passo a passo",
-        "status": "a criar",
-        "descricao": "Guia para a pessoa de apoio. Depois da troca, a pessoa refaz uma atividade de clique principal e secundário (ClicarAlvoGame, pronta, com vocabulário principal e secundário) e a Ceci pergunta se ficou confortável.",
-        "parametros_adaptativos": {
-          "vocabulario_das_instrucoes": "principal e secundário em destaque, com esquerdo e direito como apoio",
-          "atividade_de_conferencia": "clique em alvo grande com botão principal e depois com o secundário"
-        }
-      },
-      "componenteSugerido": "checklist",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Inversão consistente entre o botão pedido e o botão usado em D02.1, D02.2 e D02.6",
-          "Resposta à pergunta sobre a mão de uso"
-        ],
-        "confirmacao_pergunta": "Os botões do seu mouse estão do jeito que combina com a sua mão?",
-        "reforco_se_travar": "Voltar ao padrão com ajuda e treinar apenas com os termos principal e secundário.",
-        "avancar_quando": "A pessoa segue as instruções com o botão certo, com ou sem a troca. Quem usa o mouse com a mão direita pode pular esta lição.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "sim",
-            "label": "Sim, estão do meu jeito"
-          },
-          {
-            "valor": "ajustar",
-            "label": "Quero testar trocar os botões"
-          }
-        ]
-      },
-      "nota_tecnica": "Validar em Windows, macOS e Linux como o navegador reporta o botão quando o sistema está com botões trocados (mesma observação de D02.6). Conferir por sistema e versão onde fica a opção e como ela é chamada, antes de publicar os passos.",
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d02.6"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D02.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d19.5",
@@ -10955,27 +9568,34 @@
       "parteTitulo": "7. Usar no dia a dia",
       "area": "D19 Ajustar o mouse e o touchpad",
       "areaCodigo": "D19",
-      "titulo": "Cursor maior e mais visível",
+      "titulo": "Acessibilidade: cursor visível e apoio para tremor ou cansaço",
       "habilidades": [
         {
           "codigo": "D19.5",
           "descricao": "Aumentar o tamanho e mudar a cor do cursor",
           "nivel": "Meio",
           "como_saber": "Pessoa"
+        },
+        {
+          "codigo": "D19.8",
+          "descricao": "Conhecer os recursos de apoio: filtro de cliques repetidos por tremor, bloqueio de clique, controle do cursor pelo teclado",
+          "nivel": "Avançado",
+          "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D05.1"
-      ],
-      "objetivo": "Ao final, a pessoa sabe que o tamanho e a cor do cursor podem ser mudados e consegue deixá-lo mais fácil de ver, com ajuda se precisar.",
+      "preRequisitosRaw": [],
+      "objetivo": "Ao final, a pessoa sabe que o tamanho e a cor do cursor podem ser mudados e consegue deixá-lo mais fácil de ver, com ajuda se precisar. Ao final, a pessoa conhece recursos de apoio do sistema (filtro de cliques repetidos por tremor, bloqueio de clique, controle do cursor pelo teclado) e sabe que pode pedir ajuda para ligá-los.",
       "teoria": [
         "Se você perde o cursor com frequência, ou precisa se inclinar para enxergá-lo, ele pode estar pequeno ou claro demais para a sua tela. Isso se resolve com um ajuste.",
         "Nas configurações, geralmente na área de Acessibilidade ou de Mouse, existem opções para aumentar o tamanho do cursor e, em alguns sistemas, mudar a cor. Escolha um tamanho que você veja sem esforço.",
         "Um cursor maior não deixa o clique menos preciso: a ponta da seta continua sendo o lugar onde o clique acontece.",
-        "Se o cursor ainda for difícil de achar, o próximo passo é aprender a reencontrá-lo com movimentos amplos, que veremos na lição de autonomia."
+        "Se o cursor ainda for difícil de achar, o próximo passo é aprender a reencontrá-lo com movimentos amplos, que veremos na lição de autonomia.",
+        "Os computadores têm recursos pensados para facilitar o uso a quem tem a mão trêmula, cansa ao segurar o botão ou tem dificuldade com o mouse. Eles existem para qualquer pessoa que ache útil.",
+        "Alguns exemplos: um recurso que ignora cliques repetidos muito rápidos, que podem acontecer com o tremor; um recurso que permite arrastar sem manter o botão apertado, chamado bloqueio de clique; e um recurso que permite mexer o cursor usando o teclado.",
+        "Esses recursos costumam ficar na área de Acessibilidade das configurações. O nome e as opções variam de acordo com o sistema.",
+        "Você não precisa usá-los. A ideia é só saber que existem. Se algum fizer sentido para você, peça a uma pessoa para ligar com você, e volte ao padrão se não gostar."
       ],
-      "exemplo_dia_a_dia": "É como usar um marcador de texto de cor forte: o que antes passava despercebido na página fica fácil de achar.",
+      "exemplo_dia_a_dia": "É como usar um marcador de texto de cor forte: o que antes passava despercebido na página fica fácil de achar. É como uma bengala, uma lupa ou uma cadeira com apoio: ferramentas feitas para ajudar, que qualquer pessoa pode usar quando faz sentido, sem nenhum constrangimento.",
       "falas_ceci": {
         "abertura": "Se o cursor some de vista, podemos deixá-lo maior ou de outra cor. Ver bem facilita tudo.",
         "durante": "Escolha o tamanho que lhe parecer confortável. Não há tamanho certo.",
@@ -10986,6 +9606,10 @@
         {
           "trava": "Não achar o cursor na tela",
           "dica": "Oferecer o ajuste de tamanho logo que a pessoa disser que perde o cursor. Combinar com o ajuste de brilho e distância da tela (D03.5)."
+        },
+        {
+          "trava": "Não saber que os recursos existem",
+          "dica": "Apresentar os três recursos em linguagem simples e de forma opcional, sem sugerir que a pessoa precisa deles."
         }
       ],
       "demonstracao": "Vídeo curto e repetível: abrir a área de ajustes, mudar o tamanho do cursor em pequenos passos, ver o resultado e escolher um tamanho. Se o sistema tiver, mostrar também a mudança de cor.",
@@ -11021,97 +9645,8 @@
       },
       "nota_tecnica": "Conferir por sistema e versão onde ficam os ajustes de tamanho e de cor do cursor (em alguns sistemas, a cor pode não ser alterável) e quais tamanhos estão disponíveis, antes de publicar os passos.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d05.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D05.1"
-      ]
-    },
-    {
-      "id": "mouse-d19.6",
-      "ordem": 109,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "D19 Ajustar o mouse e o touchpad",
-      "areaCodigo": "D19",
-      "titulo": "Sentido e quantidade da rolagem",
-      "habilidades": [
-        {
-          "codigo": "D19.6",
-          "descricao": "Ajustar o sentido e a quantidade da rolagem",
-          "nivel": "Meio",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D12.2"
-      ],
-      "objetivo": "Ao final, a pessoa sabe que o sentido e a quantidade da rolagem podem ser ajustados e escolhe o que lhe parece mais natural.",
-      "teoria": [
-        "Quando você gira a roda para a frente, a página sobe ou desce? Isso depende de uma configuração do sistema. Há quem prefira de um jeito, e há quem prefira do outro. Nenhum dos dois é errado.",
-        "Se a rolagem parece ao contrário do que você espera, ou se passa muito rápido por cada giro da roda, é possível ajustar o sentido e a quantidade.",
-        "Antes de mudar, pense em como você espera que a página se comporte. A Ceci vai perguntar isso primeiro, e só depois você decide se quer mudar.",
-        "No notebook, a rolagem do touchpad pode ter uma configuração separada da rolagem da roda do mouse.",
-        "Se mudar e não gostar, volte ao ajuste anterior."
-      ],
-      "exemplo_dia_a_dia": "É como as duas formas de folhear um livro digital: puxar a página com o dedo para cima, ou empurrar a barra para baixo. As duas leem o mesmo texto, e cada pessoa tem o seu jeito.",
-      "falas_ceci": {
-        "abertura": "Para onde a página deve ir quando você gira a roda? Isso você escolhe. Vamos ver como você prefere.",
-        "durante": "Teste girando a roda um pouquinho e veja se parece natural.",
-        "acerto": "Agora a rolagem combina com o que você espera.",
-        "travou": "Tudo bem. Podemos voltar ao jeito de antes ou tentar outro ajuste."
-      },
-      "travas": [
-        {
-          "trava": "Rolagem “ao contrário” ou rápida demais",
-          "dica": "Perguntar primeiro o que a pessoa espera, sem corrigir de forma seca. Se ela preferir o outro sentido, ajustar o sistema, e não a pessoa."
-        }
-      ],
-      "demonstracao": "Vídeo curto e repetível: uma página longa que rola em um sentido e depois no outro, com a roda girando. Depois, a abertura do ajuste correspondente e o teste.",
-      "jogo": {
-        "mecanica": "Interação de confirmação (autorrelato) + guia passo a passo",
-        "status": "a criar (a conferência usa o ScrollGame, planejado)",
-        "descricao": "A Ceci pergunta primeiro qual sentido a pessoa espera. Em seguida, uma tela de teste com uma página longa permite girar a roda. A pessoa diz se está natural. Se não estiver, o guia mostra como mudar o sentido e a quantidade no sistema.",
-        "parametros_adaptativos": {
-          "pergunta_antes_de_corrigir": "sempre; a Ceci não assume que o sentido esteja errado",
-          "tamanho_da_pagina_de_teste": "curta no começo; mais longa depois"
-        }
-      },
-      "componenteSugerido": "checklist",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Giros da roda seguidos de movimento de volta (D12.2), repetidos em dias diferentes",
-          "Rolagem que passa do ponto mesmo com giros pequenos (D12.3)"
-        ],
-        "confirmacao_pergunta": "Quando você gira a roda para a frente, a página se move do jeito que você espera?",
-        "reforco_se_travar": "Treinar D12.2 e D12.3 com a rolagem no ajuste atual e, se ainda incomodar, ajustar com ajuda de uma pessoa.",
-        "avancar_quando": "A pessoa diz que a rolagem está natural, ou a pessoa de apoio confirma.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "sim",
-            "label": "Sim, se move como eu espero"
-          },
-          {
-            "valor": "ao_contrario",
-            "label": "Parece ir ao contrário do que espero"
-          }
-        ]
-      },
-      "nota_tecnica": "Conferir por sistema e versão onde ficam o sentido e a quantidade de rolagem para o mouse e para o touchpad (que podem ter opções separadas) e como as opções são chamadas, antes de publicar os passos.",
-      "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d12.2"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D12.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d19.7",
@@ -11129,10 +9664,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D17.3"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa sabe que a sensibilidade do touchpad e o toque para clicar podem ser ajustados, e consegue reduzir cliques sem querer.",
       "teoria": [
         "O touchpad reage ao toque dos dedos. Se ele for sensível demais, qualquer encostada vira um clique, e a tela muda sozinha.",
@@ -11191,14 +9723,8 @@
       },
       "nota_tecnica": "O site vê os cliques acidentais, mas não vê a configuração do touchpad nem distingue toque físico de toque leve. As opções variam muito por modelo, sistema e versão. Conferir nomes e caminhos antes de publicar os passos e perguntar à pessoa se usa mouse ou touchpad.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d17.3"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D17.3"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.4",
@@ -11216,10 +9742,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D15.2",
-        "D24.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa fecha janelas, abas e propagandas que abrem sem querer, procurando o botão de fechar no lugar certo.",
       "teoria": [
         "Às vezes algo abre sozinho: uma janela, uma aba nova, uma propaganda. Isso acontece com todo mundo e não significa que você fez algo errado.",
@@ -11278,14 +9801,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d15.1",
-        "mouse-d24.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D15.2",
-        "D24.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.6",
@@ -11303,10 +9820,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D22.8",
-        "D24.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa para e confere antes de excluir ou enviar, lendo a pergunta da janelinha antes de escolher.",
       "teoria": [
         "Algumas ações são difíceis de desfazer, como apagar de vez, enviar uma mensagem ou confirmar um pedido. Para essas, vale ter mais atenção.",
@@ -11363,14 +9877,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d22.8",
-        "mouse-d24.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D22.8",
-        "D24.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.1",
@@ -11394,10 +9902,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D01.4",
-        "D05.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa confere o básico quando o mouse não responde (conexão, pilha, superfície) e reencontra um cursor perdido com movimentos amplos.",
       "teoria": [
         "Quando o cursor não se mexe, a primeira reação costuma ser achar que o computador quebrou. Raramente é isso. Vale seguir um roteiro simples de três conferências.",
@@ -11460,14 +9965,8 @@
       },
       "nota_tecnica": "O cursor discreto é desenhado pelo site para o treino; o site não altera o cursor real do sistema. O recurso de aumentar o cursor ao balançar o mouse existe em alguns sistemas e pode estar ligado ou desligado: conferir por sistema e versão antes de mencionar nas instruções ao aluno.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d01.4",
-        "mouse-d05.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D01.4",
-        "D05.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.3",
@@ -11485,10 +9984,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D18.1",
-        "D19.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa consegue separar se uma dificuldade vem da técnica, da configuração ou do equipamento, e não se culpa por problemas que não são dela.",
       "teoria": [
         "Quando algo não funciona, é fácil achar que a culpa é sua. Muitas vezes, não é. Um problema com o mouse pode vir de três lugares: da técnica (prática ou entendimento), da configuração (os ajustes do computador) ou do equipamento (o mouse, a pilha, a superfície).",
@@ -11544,14 +10040,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d18.1",
-        "mouse-d19.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D18.1",
-        "D19.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.4",
@@ -11569,11 +10059,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D09.2",
-        "D14.2",
-        "D13.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa escolhe entre clicar, usar o botão direito ou arrastar, conforme a tarefa, em vez de usar sempre o mesmo gesto.",
       "teoria": [
         "Você já conhece vários gestos: clicar, dar duplo clique, usar o botão direito, arrastar. Cada um serve para uma coisa. Saber escolher o certo é o que torna você autônomo.",
@@ -11629,98 +10115,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d09.1",
-        "mouse-d14.1",
-        "mouse-d13.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D09.2",
-        "D14.2",
-        "D13.1"
-      ]
-    },
-    {
-      "id": "mouse-d19.8",
-      "ordem": 116,
-      "parteNumero": 7,
-      "parteTitulo": "7. Usar no dia a dia",
-      "area": "D19 Ajustar o mouse e o touchpad",
-      "areaCodigo": "D19",
-      "titulo": "Recursos de apoio: quando a mão treme ou cansa",
-      "habilidades": [
-        {
-          "codigo": "D19.8",
-          "descricao": "Conhecer os recursos de apoio: filtro de cliques repetidos por tremor, bloqueio de clique, controle do cursor pelo teclado",
-          "nivel": "Avançado",
-          "como_saber": "Pessoa"
-        }
-      ],
-      "preRequisitosRaw": [
-        "D19.1",
-        "D04.6"
-      ],
-      "objetivo": "Ao final, a pessoa conhece recursos de apoio do sistema (filtro de cliques repetidos por tremor, bloqueio de clique, controle do cursor pelo teclado) e sabe que pode pedir ajuda para ligá-los.",
-      "teoria": [
-        "Os computadores têm recursos pensados para facilitar o uso a quem tem a mão trêmula, cansa ao segurar o botão ou tem dificuldade com o mouse. Eles existem para qualquer pessoa que ache útil.",
-        "Alguns exemplos: um recurso que ignora cliques repetidos muito rápidos, que podem acontecer com o tremor; um recurso que permite arrastar sem manter o botão apertado, chamado bloqueio de clique; e um recurso que permite mexer o cursor usando o teclado.",
-        "Esses recursos costumam ficar na área de Acessibilidade das configurações. O nome e as opções variam de acordo com o sistema.",
-        "Você não precisa usá-los. A ideia é só saber que existem. Se algum fizer sentido para você, peça a uma pessoa para ligar com você, e volte ao padrão se não gostar."
-      ],
-      "exemplo_dia_a_dia": "É como uma bengala, uma lupa ou uma cadeira com apoio: ferramentas feitas para ajudar, que qualquer pessoa pode usar quando faz sentido, sem nenhum constrangimento.",
-      "falas_ceci": {
-        "abertura": "O computador tem recursos de apoio para facilitar o uso. Vale conhecer, mesmo que você não precise agora.",
-        "durante": "Se algum parecer útil, é só dizer. Você decide.",
-        "acerto": "Agora você sabe que existem. Se precisar, é só pedir ajuda.",
-        "travou": "Tudo bem. Não é preciso usar nada disso. Só queria que você soubesse que existe."
-      },
-      "travas": [
-        {
-          "trava": "Não saber que os recursos existem",
-          "dica": "Apresentar os três recursos em linguagem simples e de forma opcional, sem sugerir que a pessoa precisa deles."
-        }
-      ],
-      "demonstracao": "Imagens curtas e repetíveis, uma para cada recurso, mostrando o que ele faz na tela (cliques repetidos ignorados, arrastar sem segurar o botão, cursor movido pelo teclado), e o caminho geral até a área de Acessibilidade.",
-      "jogo": {
-        "mecanica": "Interação de confirmação (autorrelato) + guia passo a passo",
-        "status": "a criar",
-        "descricao": "Três cartões, um por recurso. A pessoa marca “quero conhecer melhor”, “não preciso agora” ou “já uso”. Os recursos escolhidos recebem um guia ilustrado para a pessoa de apoio. Não há pontuação e nenhuma resposta é errada.",
-        "parametros_adaptativos": {
-          "oferta_do_recurso": "só depois de a pessoa aceitar a pergunta opcional; nunca imposta",
-          "ajuda_de_pessoa": "sempre sugerida para ligar recursos de apoio"
-        }
-      },
-      "componenteSugerido": "checklist",
-      "modoAvaliacao": "pessoa",
-      "adaptativo": {
-        "sinais": [
-          "Dificuldade repetida em manter o cursor parado (D06.2) ou em segurar o botão (D10.2, D14.4), em dias diferentes, usada só para oferecer a lição como opção",
-          "Resposta à pergunta opcional sobre querer conhecer os recursos"
-        ],
-        "confirmacao_pergunta": "Quer conhecer recursos que ajudam quando a mão treme ou cansa?",
-        "reforco_se_travar": "Oferecer alvos maiores, séries mais curtas e pausas (D03.6), e caminhos alternativos para arrastar. Perguntar sem pressupor nada sobre a pessoa.",
-        "avancar_quando": "A pessoa viu os recursos e respondeu à pergunta. Não bloqueia a trilha.",
-        "confirmacao_opcoes": [
-          {
-            "valor": "sim",
-            "label": "Sim, quero conhecer quando precisar"
-          },
-          {
-            "valor": "agora_nao",
-            "label": "Estou bem por enquanto"
-          }
-        ]
-      },
-      "nota_tecnica": "Os nomes, a existência e o caminho de cada recurso variam por sistema e versão. Conferir, para cada sistema adotado, quais recursos estão disponíveis, como são chamados e como se desligam, antes de publicar os passos. O site não detecta tremor nem dor e nunca deve concluir isso a partir do movimento.",
-      "observacao_equipe": "Esta lição só entra como oferta opcional, por escolha da pessoa. Não usar o diagnóstico para rotular a pessoa, nem mencionar condições de saúde.",
-      "preRequisitosLicoes": [
-        "mouse-d19.1",
-        "mouse-d04.6"
-      ],
-      "preRequisitosHabilidades": [
-        "D19.1",
-        "D04.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.5",
@@ -11738,10 +10134,7 @@
           "como_saber": "Site"
         }
       ],
-      "preRequisitosRaw": [
-        "D24.4",
-        "D22.1"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa reconhece que algumas propagandas imitam botões de fechar e escolhe o caminho seguro sem se assustar.",
       "teoria": [
         "Algumas propagandas são feitas para parecer um botão de fechar, um aviso do computador ou um botão importante. Clicar neles não costuma estragar nada por si só, mas pode abrir outra página que você não queria.",
@@ -11800,14 +10193,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d24.4",
-        "mouse-d22.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D24.4",
-        "D22.1"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d24.7",
@@ -11825,10 +10212,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D24.3",
-        "D24.6"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa conhece um caminho para se recuperar de um erro (parar, olhar, escolher uma saída, pedir ajuda) e sente que pode tentar sem medo.",
       "teoria": [
         "Quando algo inesperado aparece na tela, a vontade pode ser clicar em tudo para fazer passar. Mas o que mais ajuda é fazer o contrário: parar.",
@@ -11886,14 +10270,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "Não inferir ansiedade, frustração ou pânico a partir de cliques rápidos ou repetidos. Usar apenas o que a pessoa disser, por pergunta opcional, e o resultado da tarefa.",
-      "preRequisitosLicoes": [
-        "mouse-d24.3",
-        "mouse-d24.6"
-      ],
-      "preRequisitosHabilidades": [
-        "D24.3",
-        "D24.6"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.5",
@@ -11911,10 +10289,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D18.4",
-        "D16.2"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa pensa no resultado que quer e organiza em ordem os passos para chegar lá, antes de começar.",
       "teoria": [
         "Diante de uma tarefa nova, muita gente começa a clicar sem saber aonde quer chegar. Um pequeno plano evita voltas.",
@@ -11972,14 +10347,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d18.4",
-        "mouse-d16.1"
-      ],
-      "preRequisitosHabilidades": [
-        "D18.4",
-        "D16.2"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.7",
@@ -11997,10 +10366,7 @@
           "como_saber": "Site + pergunta"
         }
       ],
-      "preRequisitosRaw": [
-        "D18.5",
-        "D22.9"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa aplica o que aprendeu na Ceci em telas diferentes das das lições, e reconhece que os mesmos gestos valem em outros lugares.",
       "teoria": [
         "Tudo que você praticou aqui vale fora daqui. Os botões, os menus, as janelas e os gestos são parecidos em quase todos os programas e sites.",
@@ -12060,14 +10426,8 @@
       },
       "nota_tecnica": "O site mede só as telas simuladas. O uso em programas e sites reais depende do autorrelato ou da observação de uma pessoa.",
       "observacao_equipe": null,
-      "preRequisitosLicoes": [
-        "mouse-d18.5",
-        "mouse-d22.9"
-      ],
-      "preRequisitosHabilidades": [
-        "D18.5",
-        "D22.9"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     },
     {
       "id": "mouse-d18.6",
@@ -12091,10 +10451,7 @@
           "como_saber": "Pessoa"
         }
       ],
-      "preRequisitosRaw": [
-        "D18.3",
-        "D18.5"
-      ],
+      "preRequisitosRaw": [],
       "objetivo": "Ao final, a pessoa descreve um problema com as palavras certas ao pedir ajuda e consegue avaliar a própria dificuldade para escolher uma atividade de reforço.",
       "teoria": [
         "Pedir ajuda é uma habilidade. Quem descreve bem o problema recebe uma ajuda mais rápida. Dizer só “não funciona” obriga o outro a adivinhar.",
@@ -12163,14 +10520,8 @@
       },
       "nota_tecnica": null,
       "observacao_equipe": "D18.8 pede que a pessoa escolha o reforço. Para conciliar com a trilha montada pelo algoritmo, sugere-se que o algoritmo ofereça 2 ou 3 opções e a pessoa escolha entre elas. Confirmar com a equipe se isso está de acordo com o desenho do produto.",
-      "preRequisitosLicoes": [
-        "mouse-d18.3",
-        "mouse-d18.5"
-      ],
-      "preRequisitosHabilidades": [
-        "D18.3",
-        "D18.5"
-      ]
+      "preRequisitosLicoes": [],
+      "preRequisitosHabilidades": []
     }
   ]
 }

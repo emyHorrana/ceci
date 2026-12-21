@@ -17,6 +17,11 @@ import { ScrollAteUmPontoGame } from '../components/Game/games/ScrollAteUmPontoG
 import { ArrastarSoltarGame } from '../components/Game/games/ArrastarSoltarGame';
 import { SelecionarArrastandoGame } from '../components/Game/games/SelecionarArrastandoGame';
 import { AlvoMovelGame } from '../components/Game/games/AlvoMovelGame';
+import { PressionarTeclaGame } from '../components/Game/games/PressionarTeclaGame';
+import { PressionarLetraGame } from '../components/Game/games/PressionarLetraGame';
+import { TeclaCaractereGame } from '../components/Game/games/TeclaCaractereGame';
+import { DigitarTextoGame } from '../components/Game/games/DigitarTextoGame';
+import { AtalhoTecladoGame } from '../components/Game/games/AtalhoTecladoGame';
 
 const iconeExplorador = '/imagens/explorador.png';
 const iconeLixeira = '/imagens/lixeira.png';
@@ -31,6 +36,11 @@ export const JOGOS_HABILIDADES = {
   arrastar: ArrastarSoltarGame,
   'selecionar-arrastando': SelecionarArrastandoGame,
   'alvo-movel': AlvoMovelGame,
+  pressionar: PressionarTeclaGame,
+  'pressionar-letra': PressionarLetraGame,
+  'tecla-caractere': TeclaCaractereGame,
+  digitar: DigitarTextoGame,
+  atalho: AtalhoTecladoGame,
 };
 
 /**
@@ -403,6 +413,232 @@ export const ATIVIDADES_POR_LICAO = {
           { id: 'fechar', label: '✕ Fechar janela', correto: true },
         ],
       },
+    },
+  },
+
+  // =========================================================================
+  // MÓDULO TECLADO — reaproveitamento de componentes existentes
+  //
+  // TODO (jogos teclado):
+  // - Criar/adaptar atividades interativas específicas para as demais lições de
+  //   teclado (ex.: mapa visual das 4 áreas do teclado, foco de campo/cursor de
+  //   texto, navegação com Tab entre campos, teclas F1–F12, simulação de
+  //   digitação de senha com olho de visualização, texto fluente com
+  //   DigitacaoTextoGame e ajustes de acessibilidade).
+  // - Lições sem entrada abaixo usam automaticamente o fallback
+  //   (ChecklistConfirmacaoGame / QuizGame) até receberem mecânica dedicada.
+  // =========================================================================
+  'teclado-t02.4': {
+    pratica: {
+      titulo: 'Prática: Barra de espaço',
+      instructions: 'Encontre e aperte a barra de espaço no seu teclado.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'espaco' },
+    },
+  },
+  'teclado-t02.6': {
+    pratica: {
+      titulo: 'Prática: Tecla de seta',
+      instructions: 'Encontre e aperte a seta para a direita no seu teclado.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'seta-direita' },
+    },
+  },
+  'teclado-t03.4': {
+    pratica: {
+      titulo: 'Prática: Letra minúscula',
+      instructions: 'Digite a letra "a" minúscula.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: 'a', dica: 'Aperte a tecla A sozinha, sem segurar Shift.' },
+    },
+  },
+  'teclado-t03.5': {
+    pratica: {
+      titulo: 'Prática: Segundo símbolo da tecla',
+      instructions: 'Digite o símbolo @ usando o Shift.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: '@', dica: 'Segure Shift e aperte o número 2.' },
+    },
+  },
+  'teclado-t05.1': {
+    pratica: {
+      titulo: 'Prática: Posição de descanso',
+      instructions: 'Use o dedo indicador esquerdo para apertar a tecla F.',
+      jogo: 'pressionar-letra',
+      jogoProps: { letra: 'f', dedo: 'indicador esquerdo (sinta o relevo)' },
+    },
+  },
+  'teclado-t06.1': {
+    pratica: {
+      titulo: 'Prática: Primeira sílaba',
+      instructions: 'Digite a sílaba indicada abaixo e confirme.',
+      jogo: 'digitar',
+      jogoProps: {
+        label: 'Digite a sílaba "ba"',
+        placeholder: 'Digite aqui',
+        validar: (valor) => valor.toLowerCase() === 'ba',
+        mensagemErro: 'Confira se digitou exatamente "ba".',
+      },
+    },
+  },
+  'teclado-t06.4': {
+    pratica: {
+      titulo: 'Prática: Primeira palavra',
+      instructions: 'Digite a palavra abaixo com calma.',
+      jogo: 'digitar',
+      jogoProps: {
+        label: 'Digite a palavra "casa"',
+        placeholder: 'Digite aqui',
+        validar: (valor) => valor.toLowerCase() === 'casa',
+        mensagemErro: 'Confira as letras da palavra "casa".',
+      },
+    },
+  },
+  'teclado-t06.6': {
+    pratica: {
+      titulo: 'Prática: Espaço entre palavras',
+      instructions: 'Digite duas palavras separadas por um espaço.',
+      jogo: 'digitar',
+      jogoProps: {
+        label: 'Digite "bom dia"',
+        placeholder: 'Digite aqui',
+        validar: (valor) => valor.toLowerCase() === 'bom dia',
+        mensagemErro: 'Lembre-se do espaço entre "bom" e "dia".',
+      },
+    },
+  },
+  'teclado-t07.2': {
+    pratica: {
+      titulo: 'Prática: Maiúscula com Shift',
+      instructions: 'Digite a letra A maiúscula segurando Shift.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: 'A', dica: 'Segure Shift e aperte a tecla A.' },
+    },
+  },
+  'teclado-t07.4': {
+    pratica: {
+      titulo: 'Prática: Caps Lock',
+      instructions: 'Encontre e aperte a tecla Caps Lock.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'capslock' },
+    },
+  },
+  'teclado-t08.1': {
+    pratica: {
+      titulo: 'Prática: Ponto final',
+      instructions: 'Digite o ponto final (.).',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: '.', dica: 'Aperte a tecla do ponto final.' },
+    },
+  },
+  'teclado-t08.2': {
+    pratica: {
+      titulo: 'Prática: Ponto de interrogação',
+      instructions: 'Digite o ponto de interrogação (?).',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: '?', dica: 'Segure Shift e aperte a tecla com o desenho ?.' },
+    },
+  },
+  'teclado-t09.1': {
+    pratica: {
+      titulo: 'Prática: Acento agudo',
+      instructions: 'Digite a letra "á" com acento agudo.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: 'á', dica: 'Aperte o acento agudo (´), solte e depois aperte a letra a.' },
+    },
+  },
+  'teclado-t09.3': {
+    pratica: {
+      titulo: 'Prática: Til (~)',
+      instructions: 'Digite a letra "ã" usando o til.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: 'ã', dica: 'Aperte o til (~), solte e depois aperte a letra a.' },
+    },
+  },
+  'teclado-t09.5': {
+    pratica: {
+      titulo: 'Prática: Cedilha (ç)',
+      instructions: 'Digite a letra "ç".',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: 'ç', dica: 'Aperte diretamente a tecla Ç.' },
+    },
+  },
+  'teclado-t10.1': {
+    pratica: {
+      titulo: 'Prática: Endereço de e-mail',
+      instructions: 'Digite um endereço de e-mail de exemplo.',
+      jogo: 'digitar',
+      jogoProps: {
+        label: 'Digite um e-mail (ex.: maria@email.com)',
+        placeholder: 'nome@exemplo.com',
+        tipo: 'email',
+        validar: (valor) => /\S+@\S+\.\S+/.test(valor),
+        mensagemErro: 'Confira se o e-mail tem @ e um ponto depois (ex.: maria@email.com).',
+      },
+    },
+  },
+  'teclado-t11.1': {
+    pratica: {
+      titulo: 'Prática: Número na fileira de cima',
+      instructions: 'Digite o número 5.',
+      jogo: 'tecla-caractere',
+      jogoProps: { alvo: '5', dica: 'Aperte o número 5 na fileira acima das letras.' },
+    },
+  },
+  'teclado-t13.1': {
+    pratica: {
+      titulo: 'Prática: Mudar de linha com Enter',
+      instructions: 'Encontre e aperte a tecla Enter.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'enter' },
+    },
+  },
+  'teclado-t13.2': {
+    pratica: {
+      titulo: 'Prática: Apagar com Backspace',
+      instructions: 'Encontre e aperte a tecla Backspace.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'backspace' },
+    },
+  },
+  'teclado-t15.2': {
+    pratica: {
+      titulo: 'Prática: Atalho Copiar (Ctrl + C)',
+      instructions: 'Segure Ctrl e aperte a letra C.',
+      jogo: 'atalho',
+      jogoProps: { letra: 'c' },
+    },
+  },
+  'teclado-t15.4': {
+    pratica: {
+      titulo: 'Prática: Atalho Desfazer (Ctrl + Z)',
+      instructions: 'Segure Ctrl e aperte a letra Z.',
+      jogo: 'atalho',
+      jogoProps: { letra: 'z' },
+    },
+  },
+  'teclado-t15.6': {
+    pratica: {
+      titulo: 'Prática: Atalho Salvar (Ctrl + S)',
+      instructions: 'Segure Ctrl e aperte a letra S.',
+      jogo: 'atalho',
+      jogoProps: { letra: 's' },
+    },
+  },
+  'teclado-t17.4': {
+    pratica: {
+      titulo: 'Prática: Sair com Esc',
+      instructions: 'Encontre e aperte a tecla Esc.',
+      jogo: 'pressionar',
+      jogoProps: { tecla: 'esc' },
+    },
+  },
+  'teclado-t21.4': {
+    pratica: {
+      titulo: 'Prática: Voltar atrás com Ctrl + Z',
+      instructions: 'Segure Ctrl e aperte a letra Z para desfazer.',
+      jogo: 'atalho',
+      jogoProps: { letra: 'z' },
     },
   },
 };

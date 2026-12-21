@@ -1,6 +1,6 @@
-# CECI – Mapa de Habilidades (Mouse e Teclado)
+# CECI – Mapa de Habilidades (Mouse, Teclado e Hardware)
 
-Índice de habilidades por módulo, parte e área. Cada habilidade tem um código fixo (D = Mouse, T = Teclado).
+Índice de habilidades por módulo, parte e área. Cada habilidade tem um código fixo (D = Mouse, T = Teclado, H = Hardware e periféricos).
 - **Nível:** Início (primeiros contatos), Meio (combinar em tarefas) e Avançado (precisão, fluência e autonomia).
 - **Como saber:** Site (medido pela plataforma), Site + pergunta (sinal do site + confirmação) e Pessoa (observação/autorrelato).
 
@@ -781,3 +781,429 @@ O ideal é ensinar cada habilidade já dentro de uma tarefa que o aluno quer faz
 | T23.7 | Descrever o problema com as palavras certas ao pedir ajuda | Dizer “não funciona” sem dizer o que tentou | Avançado | Pessoa |
 | T23.8 | Avaliar a própria dificuldade e escolher uma atividade de reforço | Desistir em vez de pedir reforço | Avançado | Pessoa |
 
+---
+
+## Hardware e periféricos (27 áreas · 191 habilidades)
+
+### Resumo das partes (Hardware e periféricos)
+
+| Parte | Áreas | O que a pessoa aprende |
+| --- | --- | --- |
+| 1. Entender o computador | H01 Hardware e software, H02 Como funciona, H03 Tipos de computador e partes externas, H04 Componentes internos | O que é cada coisa, em linhas gerais, sem abrir nada |
+| 2. Periféricos, cabos e portas | H05 Periféricos, H06 Cabos e conectores, H07 Portas USB, H08 Vídeo | Que equipamentos se ligam ao computador e como cada ponta se encaixa |
+| 3. Imagem, som, internet e impressão | H09 Monitor, H10 Som, microfone e câmera, H11 Internet e rede, H12 Impressoras e scanners, H13 Periféricos de apoio | Usar o que o computador mostra, fala, imprime e conecta, e adaptá-lo a quem usa |
+| 4. Energia, segurança, ligar e desligar | H14 Energia e bateria, H25 Segurança, H15 Botões e luzes, H16 Ligar, H17 Desligar, reiniciar e suspender | Tomada com segurança, ligar sem medo, desligar do jeito certo e saber o que é perigoso |
+| 5. Conectar e usar | H18 Conectar e desconectar, H19 Sem fio e Bluetooth, H20 Pen drives e HDs, H21 Dispositivos e drivers, H22 Configurar periféricos | Ligar um aparelho novo, guardar arquivos fora do computador e ajustar o que atrapalha |
+| 6. Montar, cuidar e resolver | H23 Montar a estação, H24 Conservação e limpeza, H26 Diagnóstico, H27 Autonomia | Montar tudo do zero, manter o equipamento em bom estado e resolver o que der para resolver sozinho |
+
+Quando algo não funciona, a primeira pergunta é sempre a mesma: é falta de conhecimento, dificuldade de ver ou de encaixar, aparelho incompatível, configuração ou defeito do equipamento? As áreas H21 (dispositivos e drivers), H22 (configuração) e H26 (diagnóstico) existem justamente para ajudar a responder isso.
+
+### Parte 1: entender o computador (H01 a H04)
+
+Antes de tocar em qualquer cabo, o aluno precisa de um mapa mental do que é um computador: o que se pode tocar, o que é programa, como as peças trabalham juntas. Boa parte do medo de “estragar alguma coisa” vem de não saber o que está diante dele. Tudo aqui pode ser ensinado com fotos, imagens clicáveis e perguntas.
+
+#### H01 Hardware e software
+
+Hardware é a parte física, que dá para tocar; software são os programas, que dão ordens ao hardware. A confusão mais comum é chamar de “computador” só a tela, ou achar que a internet e os programas fazem parte da máquina.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H01.1 | Dizer o que é hardware e dar exemplos que dá para tocar | Achar que o “computador” é só a tela | Início | Site |
+| H01.2 | Dizer o que é software e dar exemplos: programas, aplicativos, sistema | Achar que a internet faz parte do computador | Início | Site |
+| H01.3 | Classificar itens como hardware ou software | Confundir um arquivo ou um programa com uma peça | Início | Site |
+| H01.4 | Entender que hardware e software dependem um do outro | Achar que os programas funcionam sozinhos, sem a máquina | Meio | Site + pergunta |
+| H01.5 | Distinguir um problema de hardware (tela quebrada) de um de software (programa travado) | Culpar o computador inteiro por um programa que travou | Meio | Site + pergunta |
+| H01.6 | Reconhecer o sistema operacional (Windows, macOS, Linux) como o software que comanda o computador | Confundir o sistema com o navegador ou com o próprio computador | Meio | Site |
+
+#### H02 Como o computador funciona, em linhas gerais
+
+Não é preciso entender eletrônica. Basta a ideia de que o computador recebe algo (entrada), trabalha com isso (processamento) e mostra ou guarda o resultado (saída e armazenamento), e que o que não é salvo se perde.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H02.1 | Entender o caminho entrada, processamento e saída | Achar que o teclado escreve direto na tela, sem passar pelo computador | Início | Site + pergunta |
+| H02.2 | Saber que o processador é quem faz os cálculos e comanda o trabalho (o “cérebro”) | Confundir o processador com a memória ou com o disco | Meio | Site |
+| H02.3 | Distinguir memória (RAM) de armazenamento (HD ou SSD) | Achar que “memória” é onde as fotos ficam guardadas para sempre | Meio | Site |
+| H02.4 | Saber que o computador precisa de energia e de ventilação | Cobrir as saídas de ar ou colocá-lo em lugar fechado | Início | Site |
+| H02.5 | Entender que o que não foi salvo se perde ao desligar | Desligar sem salvar e achar que o trabalho “sumiu” | Início | Site + pergunta |
+
+#### H03 Tipos de computador e partes externas
+
+O computador pode ser um desktop (gabinete, monitor, teclado e mouse separados), um notebook (tudo dobrado em uma peça), um all-in-one (o computador dentro da tela) ou um tablet. O aluno precisa reconhecer o que tem em casa e saber que cada modelo tem as portas e os botões em lugares diferentes.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H03.1 | Reconhecer desktop, notebook e all-in-one | Chamar o gabinete (ou o computador inteiro) de “CPU” | Início | Site |
+| H03.2 | Identificar gabinete, monitor, teclado, mouse e caixas de som em um desktop | Apontar o monitor como “o computador” | Início | Site |
+| H03.3 | Identificar as partes externas de um notebook: tela, teclado, touchpad, portas, botão liga, dobradiça | Não notar que o notebook já traz teclado, câmera e alto-falantes | Início | Site |
+| H03.4 | Identificar as partes de um all-in-one | Procurar o gabinete que não existe | Meio | Site |
+| H03.5 | Reconhecer a frente, as costas e as laterais do computador | Procurar as portas do lado errado | Início | Site |
+| H03.6 | Entender que computadores diferentes têm portas e componentes diferentes | Esperar encontrar as mesmas portas em qualquer modelo | Meio | Site + pergunta |
+| H03.7 | Saber que celulares e tablets também são computadores, mas de outro tipo, e o que muda | Tentar usar o tablet como se fosse um notebook, ou o contrário | Meio | Site + pergunta |
+
+#### H04 Componentes internos (só para reconhecer)
+
+O aluno aprende o nome e a função dos componentes internos para entender o que está dentro da caixa, e não para abrir o computador. Abrir o gabinete, e principalmente a fonte de alimentação, não faz parte do que o iniciante deve fazer (ver H25).
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H04.1 | Saber que há componentes internos e que não é preciso abrir o computador para usá-lo | Curiosidade de abrir “para ver” | Início | Site + pergunta |
+| H04.2 | Reconhecer em imagens: processador, memória, placa-mãe, armazenamento e fonte | Confundir peças parecidas, como memória e placa | Meio | Site |
+| H04.3 | Associar cada componente à sua função, em linguagem simples | Decorar nomes sem entender para que servem | Meio | Site |
+| H04.4 | Distinguir HD de SSD | Achar que são a mesma coisa, ou não saber por que o computador é lento | Meio | Site |
+| H04.5 | Entender que a fonte de alimentação lida com eletricidade perigosa | Achar que, com o computador desligado, a fonte é inofensiva | Meio | Site |
+| H04.6 | Reconhecer o ventilador e saber que o computador esquenta | Achar que o ruído do ventilador é defeito | Meio | Site |
+
+### Parte 2: periféricos, cabos e portas (H05 a H08)
+
+Periférico é tudo o que se liga ao computador para dar ou receber informação. Esta parte ensina a reconhecer cada um e, principalmente, a ligar a ponta certa ao encaixe certo. Nem todo computador tem as mesmas portas, e nem todo cabo faz tudo; saber isso evita compras erradas e tentativas de forçar o encaixe.
+
+#### H05 Periféricos de entrada, saída e os dois
+
+Entrada é o que manda informação ao computador (teclado, mouse, microfone, câmera, scanner); saída é o que recebe e mostra (monitor, caixas de som, impressora); alguns fazem as duas coisas (pen drive, tela sensível ao toque, fone com microfone).
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H05.1 | Explicar o que é um periférico | Achar que só o mouse e o teclado são periféricos | Início | Site + pergunta |
+| H05.2 | Dar exemplos de periféricos de entrada: teclado, mouse, microfone, câmera, scanner | Esquecer o microfone e a câmera embutidos no notebook | Início | Site |
+| H05.3 | Dar exemplos de periféricos de saída: monitor, caixas de som, impressora, fones | Achar que a impressora é de entrada porque “está ligada ao computador” | Início | Site |
+| H05.4 | Dar exemplos dos que fazem entrada e saída: pen drive, HD externo, tela sensível ao toque, fone com microfone | Classificar só pelo uso mais comum | Meio | Site |
+| H05.5 | Classificar um periférico novo como entrada, saída ou os dois | Errar com a impressora multifuncional, que imprime e escaneia | Meio | Site |
+| H05.6 | Associar cada periférico à tarefa que se quer fazer | Não saber o que precisa para uma videochamada ou para imprimir | Início | Site |
+| H05.7 | Identificar o que já vem dentro de um notebook: câmera, microfone, alto-falantes | Comprar um item que o notebook já tem | Meio | Site |
+
+#### H06 Cabos, conectores e adaptadores
+
+Cabo é o fio, conector é a ponta e porta é o encaixe no computador. Os conectores só entram de um jeito; quando não entram, o certo é virar, trocar de porta ou conferir se o cabo é o correto, e nunca forçar. Existem versões e formatos diferentes do mesmo tipo de conector, e adaptadores ajudam a ligar o que não combina.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H06.1 | Distinguir cabo (o fio), conector (a ponta) e porta (o encaixe) | Chamar tudo de “entrada” ou de “plugue” | Início | Site |
+| H06.2 | Reconhecer por foto os conectores mais comuns: USB-A, USB-C, HDMI, VGA, DisplayPort, Ethernet, P2 (áudio) e o plugue de tomada | Confundir conectores parecidos, como HDMI e DisplayPort | Início | Site |
+| H06.3 | Distinguir conector macho de fêmea | Procurar a “entrada” no cabo, ou o “plugue” na porta | Início | Site |
+| H06.4 | Perceber que o conector só encaixa de um jeito e virar sem forçar | Forçar o conector e entortar os pinos | Início | Pessoa |
+| H06.5 | Escolher o cabo certo para ligar dois equipamentos | Comprar ou pegar um cabo que não combina com as portas | Meio | Site |
+| H06.6 | Perceber que há versões e formatos diferentes do mesmo conector (por exemplo, o HDMI grande e o mini) | Achar que “HDMI é tudo igual” | Meio | Site + pergunta |
+| H06.7 | Usar adaptadores e saber quando são necessários: USB-C para HDMI, USB-A para USB-C | Comprar um adaptador que não faz o que se espera | Avançado | Site + pergunta |
+| H06.8 | Saber que nem todo cabo faz tudo: alguns só carregam, outros também levam dados ou imagem | Usar um cabo só de carga e achar que o aparelho está com defeito | Avançado | Site + pergunta |
+
+#### H07 Portas USB
+
+O USB é a porta mais usada. A maioria dos aparelhos simples (mouse, teclado, pen drive) funciona em qualquer porta USB, e esse é o primeiro alívio para quem tem medo de errar. A diferença entre os formatos (o retangular USB-A e o pequeno e simétrico USB-C) é o que costuma confundir.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H07.1 | Reconhecer a porta USB e o seu símbolo | Não achar as portas no computador | Início | Site |
+| H07.2 | Distinguir USB-A, USB-C e os formatos pequenos (micro e mini) | Achar que “USB” é um formato só | Início | Site |
+| H07.3 | Perceber a posição correta do conector USB-A antes de encaixar | Tentar encaixar ao contrário e forçar | Início | Pessoa |
+| H07.4 | Saber que há portas de cores e velocidades diferentes e que, para o básico, qualquer porta serve | Ter medo de usar a porta “errada” | Meio | Site + pergunta |
+| H07.5 | Perceber que hubs e extensões podem limitar a energia e a velocidade | Ligar um HD externo em um hub fraco e achar que ele está quebrado | Avançado | Site + pergunta |
+| H07.6 | Saber que a porta USB-C pode servir para carregar, passar dados e levar imagem, dependendo do aparelho | Achar que toda porta USB-C faz tudo | Avançado | Site + pergunta |
+| H07.7 | Testar outra porta quando uma não funciona | Desistir do aparelho sem experimentar outra porta | Meio | Site |
+
+#### H08 Vídeo: HDMI, VGA e DisplayPort
+
+São os cabos que levam a imagem do computador ao monitor, à TV ou ao projetor. O VGA é mais antigo e leva só imagem; o HDMI leva imagem e som. O que vale é a porta que existe nos dois aparelhos.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H08.1 | Reconhecer HDMI, VGA e DisplayPort pela forma | Confundir HDMI e DisplayPort | Início | Site |
+| H08.2 | Saber que o VGA leva só imagem e o HDMI leva imagem e som | Ligar por VGA e não ouvir o som na TV | Meio | Site |
+| H08.3 | Escolher o cabo de vídeo que existe nos dois equipamentos | Comprar o cabo que serve para um lado só | Meio | Site |
+| H08.4 | Conectar o computador a um monitor ou TV pela porta de vídeo | Encaixar na porta de vídeo do computador e esquecer a do monitor | Meio | Pessoa |
+| H08.5 | Saber que monitores e TVs têm mais de uma entrada de vídeo, com nomes como HDMI 1 e HDMI 2 | Ligar no HDMI 1 e deixar a TV na entrada HDMI 2 | Meio | Site + pergunta |
+| H08.6 | Conectar um segundo monitor ou um projetor | Não saber que a imagem pode ser repetida ou estendida (ver H22.6) | Avançado | Pessoa |
+
+### Parte 3: imagem, som, internet e impressão (H09 a H13)
+
+Aqui o aluno aprende a usar o que o computador mostra, fala, imprime e conecta. É a parte onde aparecem os sustos do dia a dia (“a tela ficou preta”, “não tem som”, “sem internet”), e muitos deles se resolvem com uma conferência simples. As três primeiras áreas são novas no mapa.
+
+#### H09 Monitor e imagem
+
+Área nova. O monitor é um aparelho com botões, luz e menu próprios, separado do computador (exceto nos notebooks e all-in-one). “Sem sinal” quase sempre significa que o cabo está solto, que o monitor está na entrada errada ou que o computador está desligado.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H09.1 | Identificar o botão liga/desliga, a luz e o menu do monitor | Não achar os botões, que ficam atrás ou embaixo da tela | Início | Site |
+| H09.2 | Ligar o monitor e perceber a luz que mostra o estado dele | Achar que o monitor está desligado porque a tela está preta | Início | Site + pergunta |
+| H09.3 | Escolher a entrada de vídeo certa no monitor: HDMI, VGA, DisplayPort | O cabo está ligado, mas o monitor olha a entrada errada | Meio | Site |
+| H09.4 | Ajustar brilho e contraste no monitor ou no sistema | Tela escura ou clara demais, e achar que é defeito | Meio | Site + pergunta |
+| H09.5 | Ajustar o tamanho do texto e dos itens na tela | Esforçar a vista em vez de ampliar | Meio | Site + pergunta |
+| H09.6 | Entender “sem sinal” e conferir o cabo, a entrada e se o computador está ligado | Achar que o monitor quebrou | Meio | Site |
+| H09.7 | Reconhecer listras, manchas ou imagem tremendo como sinal de problema físico | Continuar usando e agravar o defeito | Avançado | Site |
+
+#### H10 Som, microfone e câmera
+
+Área ampliada. Para falar com a família em chamadas de vídeo, o aluno precisa de saída de som, microfone e câmera funcionando. Em notebooks, tudo já vem embutido; em desktops, costuma ser preciso ligar caixas, fone, microfone e câmera.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H10.1 | Reconhecer alto-falantes, fones, microfone e câmera | Confundir o microfone com a câmera | Início | Site |
+| H10.2 | Distinguir as entradas de áudio P2 (fone e microfone), em geral pela cor ou pelo desenho | Ligar o fone na entrada do microfone | Meio | Site + pergunta |
+| H10.3 | Conectar caixas de som ou fones e ouvir o som | Esquecer de ligar a caixa na tomada ou de ligar o botão | Meio | Pessoa |
+| H10.4 | Ajustar o volume no computador e na caixa de som | Mexer só em um dos dois e achar que não tem som | Início | Site + pergunta |
+| H10.5 | Escolher a saída de som quando há mais de uma: alto-falante, fone, TV | O som sai por um aparelho que não é o que o aluno espera | Meio | Site + pergunta |
+| H10.6 | Conectar e testar o microfone | Não ser ouvido por estar mudo ou na entrada errada | Meio | Pessoa |
+| H10.7 | Reconhecer a luz da câmera e saber cobri-la ou desligá-la quando não está em uso | Não notar que a câmera está ligada | Meio | Site + pergunta |
+| H10.8 | Usar fone com microfone em uma chamada de vídeo | Escutar eco por usar as caixas e o microfone abertos juntos | Avançado | Site + pergunta |
+
+#### H11 Internet e rede
+
+Área nova. Esta área trata só do lado físico e do básico para conectar: o aparelho que traz a internet (modem e roteador), os cabos e o Wi-Fi. “Sem internet” pode vir do computador, do roteador ou do provedor, e o aluno precisa saber separar as três coisas antes de pedir ajuda.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H11.1 | Reconhecer o modem e o roteador em casa | Não saber que aparelho “traz a internet” | Início | Site |
+| H11.2 | Entender as luzes do roteador em linhas gerais: energia, internet, Wi-Fi | As luzes variam entre modelos e o aluno não sabe qual consultar | Meio | Site + pergunta |
+| H11.3 | Reconhecer o cabo e a porta Ethernet | Confundir com o cabo de telefone | Início | Site |
+| H11.4 | Conectar o computador ao roteador por cabo de rede | Encaixar na porta errada do roteador | Meio | Pessoa |
+| H11.5 | Distinguir internet por cabo e por Wi-Fi e o que cada uma exige | Achar que Wi-Fi não precisa de nenhum aparelho | Início | Site |
+| H11.6 | Conectar-se a uma rede Wi-Fi com nome e senha | Escolher a rede do vizinho ou digitar a senha errada | Meio | Site + pergunta |
+| H11.7 | Perceber que “sem internet” pode vir do computador, do roteador ou do provedor | Culpar o computador quando o roteador está desligado | Avançado | Site + pergunta |
+| H11.8 | Reiniciar o roteador desligando-o da tomada, esperando e religando, quando orientado | Mexer em vários botões ou nos cabos do fundo sem necessidade | Avançado | Pessoa |
+
+#### H12 Impressoras e scanners
+
+Muitas impressoras também escaneiam (multifuncionais). O que mais trava o aluno não é imprimir, e sim colocar papel, entender as mensagens do aparelho e escolher a impressora certa.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H12.1 | Reconhecer impressora, scanner e multifuncional | Chamar o scanner de impressora | Início | Site |
+| H12.2 | Identificar a bandeja de papel, o painel e as luzes | Colocar o papel no lugar errado | Início | Site |
+| H12.3 | Colocar papel corretamente | Excesso de folhas, folhas tortas ou lado errado | Meio | Pessoa |
+| H12.4 | Reconhecer tinta ou toner e entender que acabam | Achar que a impressora está com defeito quando falta tinta | Início | Site + pergunta |
+| H12.5 | Conectar a impressora ao computador, por cabo USB ou Wi-Fi | Não saber qual modo a impressora usa | Meio | Pessoa |
+| H12.6 | Escolher a impressora certa na hora de imprimir | Mandar para uma impressora antiga ou desligada | Meio | Site + pergunta |
+| H12.7 | Entender mensagens simples: sem papel, sem tinta, papel atolado | Apertar tudo sem ler a mensagem | Meio | Site |
+| H12.8 | Colocar o documento no scanner, digitalizar e achar o arquivo gerado | Não saber onde o arquivo foi salvo | Avançado | Pessoa |
+
+#### H13 Periféricos de apoio
+
+Área nova. Existem equipamentos que facilitam o uso para quem enxerga, ouve ou se movimenta com mais dificuldade: teclado de letras grandes, mouse maior ou trackball, caixas amplificadas, apoios de punho. Conhecer essas opções é parte da autonomia, e o ajuste costuma ser feito com a ajuda de uma pessoa.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H13.1 | Saber que existem periféricos que facilitam o uso | Achar que a dificuldade é falta de capacidade e não de equipamento | Início | Site + pergunta |
+| H13.2 | Reconhecer teclado de letras grandes, mouse maior e trackball, e para quem servem | Não saber que são opções comuns | Meio | Site |
+| H13.3 | Reconhecer fones, caixas de som amplificadas e apoios ergonômicos | Não saber o que procurar na compra | Meio | Site |
+| H13.4 | Saber que o sistema também oferece ajudas (lupa, teclado na tela, leitor de tela) e onde procurar | Pensar que só se resolve comprando equipamento | Meio | Site + pergunta |
+| H13.5 | Escolher e testar um apoio com a ajuda de uma pessoa | Comprar sem experimentar | Avançado | Pessoa |
+
+### Parte 4: energia, segurança, ligar e desligar (H14, H25, H15, H16, H17)
+
+É aqui que o aluno encosta na eletricidade, e por isso a segurança (H25) vem logo depois da energia (H14), antes de ligar qualquer coisa. Depois vêm os botões e as luzes, e o ligar e o desligar do jeito certo. O medo de “queimar o computador” é muito comum, e ele diminui quando o aluno sabe exatamente o que é seguro fazer.
+
+#### H14 Energia elétrica, tomadas e bateria
+
+Todo equipamento precisa de energia, e o jeito de fornecê-la com segurança importa: plugue inteiro na tomada, sem adaptadores soltos e sem sobrecarregar. Em notebooks, a bateria e o carregador entram na conta. Confira sempre a etiqueta do aparelho para saber se ele aceita 110 V, 220 V ou os dois (bivolt) antes de ligá-lo; ligar um aparelho na tensão errada pode queimá-lo.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H14.1 | Reconhecer cabos de força, plugues de três pinos e tomadas | Confundir o cabo de força com o cabo de dados | Início | Site |
+| H14.2 | Saber que cada equipamento (computador, monitor, impressora) precisa ser ligado à energia | Esquecer de ligar o monitor ou a caixa de som na tomada | Início | Site |
+| H14.3 | Reconhecer o filtro de linha, o estabilizador e o nobreak e para que servem | Achar que são todos a mesma coisa | Meio | Site |
+| H14.4 | Ligar equipamentos à tomada com segurança: plugue completo, sem adaptadores soltos, sem sobrecarregar | Usar “benjamins” empilhados para ligar tudo em uma tomada | Meio | Pessoa |
+| H14.5 | Ler na etiqueta se o aparelho é 110 V, 220 V ou bivolt antes de ligar | Ligar sem conferir e danificar o aparelho | Meio | Site + pergunta |
+| H14.6 | Reconhecer o carregador do notebook e conectar o cabo na porta correta | Usar o carregador de outro aparelho | Início | Pessoa |
+| H14.7 | Entender os indicadores de bateria e de carga do notebook | Achar que está carregando quando não está | Meio | Site + pergunta |
+| H14.8 | Saber que a bateria exige cuidados, como evitar calor e seguir as recomendações do fabricante | Deixar o notebook em lugar muito quente | Avançado | Site + pergunta |
+
+#### H25 Segurança física e elétrica
+
+Área de segurança, presente em toda a formação. O foco não é decorar regras, e sim reconhecer um sinal de perigo e saber qual é o próximo passo. Em caso de fumaça ou fogo, a prioridade é se afastar e chamar o Corpo de Bombeiros (193), e não tentar apagar ou salvar o equipamento.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H25.1 | Reconhecer cabo danificado, plugue derretido ou muito quente e fios expostos | Achar que “ainda funciona” | Início | Site |
+| H25.2 | Não usar equipamento com cabo danificado | Remendar com fita e continuar usando | Início | Site |
+| H25.3 | Não sobrecarregar tomadas e filtros de linha | Ligar tudo na mesma tomada | Meio | Site |
+| H25.4 | Desligar da tomada antes de limpar ou mover o equipamento | Limpar com o aparelho ligado | Meio | Site |
+| H25.5 | Reconhecer sinais de perigo: cheiro de queimado, faísca, estalos, calor excessivo, fumaça | Ignorar o cheiro e continuar usando | Início | Site |
+| H25.6 | Saber o que fazer diante de um sinal de perigo: afastar-se, desligar da tomada só se for seguro e chamar ajuda | Tentar consertar ou apagar sozinho | Meio | Site + pergunta |
+| H25.7 | Reconhecer o limite do iniciante: não abrir a fonte nem o gabinete, não mexer em fios, não mexer em aparelho ligado | “Só uma olhadinha por dentro” | Início | Site |
+| H25.8 | Saber o que fazer se derramar líquido: desligar, tirar da tomada, não ligar de novo e procurar um técnico | Tentar ligar “para ver se funciona” | Meio | Site |
+
+##### O que o aluno pode fazer, o que pede orientação e o que é sempre para um técnico
+
+| Pode fazer sozinho | Faça com orientação | Chame a assistência técnica |
+| --- | --- | --- |
+| Conferir se o cabo de força e o de vídeo estão bem encaixados; trocar de porta USB; trocar pilhas de mouse e teclado; reiniciar pelo menu; limpar o exterior com tudo desligado e na tomada desligada; ejetar o pen drive; desligar o roteador da tomada e religar | Instalar uma impressora nova; trocar tinta ou toner; ajustar configurações do sistema; atualizar ou remover drivers; ligar um segundo monitor; trocar o cabo de força por outro | Abrir o gabinete ou a fonte; trocar peças internas; cheiro de queimado, faísca, estalo ou fumaça; líquido derramado; tela quebrada ou vazando; cabo ou plugue derretido; computador que não liga mesmo depois das conferências básicas; qualquer pedido de acesso remoto feito por desconhecido |
+
+#### H15 Botões e indicadores luminosos
+
+Os botões e as luzes são a linguagem do aparelho. O botão de ligar costuma ter o desenho de um círculo com um traço; as luzes mostram energia, atividade do disco e conexões. O que cada luz significa varia entre modelos, e o manual é a fonte certa.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H15.1 | Identificar o botão liga/desliga no gabinete, no notebook, no monitor e no all-in-one | Apertar o botão de reinício achando que liga | Início | Site |
+| H15.2 | Reconhecer o símbolo de liga/desliga | Não associar o desenho ao botão | Início | Site |
+| H15.3 | Identificar botões de reinício e de volume, quando existirem | Apertar o de reinício sem querer | Meio | Site |
+| H15.4 | Reconhecer as luzes de energia, de disco e de Wi-Fi no gabinete e no notebook | Não perceber que há luzes | Início | Site |
+| H15.5 | Interpretar uma luz acesa, piscando ou apagada, e a cor | Achar que luz piscando é sempre defeito | Meio | Site + pergunta |
+| H15.6 | Consultar o manual ou a etiqueta quando uma luz não é conhecida | Adivinhar o significado | Avançado | Site + pergunta |
+
+#### H16 Ligar o computador
+
+Ligar é apertar o botão uma vez e esperar. A tentação de apertar de novo (porque a tela demora) é a causa mais comum de desligamento forçado e de susto.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H16.1 | Conferir a energia antes de ligar: tomada, filtro de linha, cabo no gabinete, monitor ligado | Apertar o botão sem conferir se há energia | Início | Pessoa |
+| H16.2 | Apertar o botão do computador uma vez e esperar | Apertar várias vezes porque “não aconteceu nada” | Início | Site + pergunta |
+| H16.3 | Reconhecer os sinais de que o computador ligou: luzes, ventilador, logotipo na tela | Achar que não ligou porque a tela ainda está preta | Início | Site |
+| H16.4 | Esperar o sistema terminar de iniciar sem apertar o botão de novo | Apertar de novo e desligar o computador no meio do início | Início | Site |
+| H16.5 | Entrar no sistema: tela de início de sessão e senha | Esquecer a senha ou digitar com Caps Lock ligado | Meio | Site + pergunta |
+| H16.6 | Reconhecer que algo está errado ao ligar: nada acende, bipes, mensagem de erro | Apertar teclas ao acaso diante de uma mensagem | Meio | Site |
+
+#### H17 Desligar, reiniciar e suspender
+
+Desligar pelo menu e não pelo botão ou pela tomada dá ao sistema tempo de fechar tudo direito. Reiniciar desliga e liga de novo; suspender coloca o computador em repouso, com baixo consumo, e retoma depressa; hibernar guarda tudo e desliga. Essa diferença é uma das maiores confusões do público.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H17.1 | Salvar o trabalho antes de desligar | Desligar sem salvar | Início | Site |
+| H17.2 | Desligar pelo menu do sistema, e não pelo botão ou pela tomada | Tirar da tomada para desligar | Início | Site |
+| H17.3 | Distinguir desligar, reiniciar, suspender e hibernar | Achar que suspender é desligar | Meio | Site |
+| H17.4 | Escolher a opção certa para cada situação | Reiniciar quando bastaria suspender, ou o contrário | Meio | Site |
+| H17.5 | Retomar o computador depois da suspensão: mexer o mouse, apertar uma tecla ou o botão | Achar que o computador quebrou porque a tela está apagada | Meio | Site + pergunta |
+| H17.6 | Esperar o computador terminar de desligar antes de desligar o monitor e a tomada | Cortar a energia antes do fim | Meio | Site |
+| H17.7 | Saber que, se o computador travar por completo, existe o desligamento forçado, e que ele traz riscos | Forçar o desligamento em qualquer lentidão | Avançado | Site + pergunta |
+| H17.8 | Entender a diferença entre bloquear a tela e sair da conta | Sair da conta e perder o que estava aberto | Avançado | Site |
+
+### Parte 5: conectar e usar (H18 a H22)
+
+Agora o aluno põe a mão na massa: ligar um aparelho novo, usar um pen drive, entender por que o computador “reconheceu” ou não um aparelho e ajustar o que atrapalha. Várias habilidades aqui são físicas; o site ensina a ordem e os cuidados, e a execução é confirmada por pergunta ou por uma pessoa.
+
+#### H18 Conectar e desconectar periféricos
+
+O encaixe deve ser reto, firme e sem força. Na hora de tirar, puxa-se pelo conector, nunca pelo fio. Aparelhos que guardam arquivos (pen drive, HD externo) pedem um passo a mais antes de serem retirados (ver H20).
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H18.1 | Escolher a porta certa para cada periférico | Tentar encaixar um conector em uma porta de outro tipo | Início | Site |
+| H18.2 | Encaixar o conector reto, com firmeza e sem forçar | Forçar de lado e entortar os pinos | Início | Pessoa |
+| H18.3 | Conectar mouse, teclado e caixas de som | Esquecer de ligar a caixa na tomada | Início | Pessoa |
+| H18.4 | Conectar monitor, impressora e câmera | Conectar só a ponta do computador e esquecer a do aparelho | Meio | Pessoa |
+| H18.5 | Perceber o aviso do sistema quando um aparelho é conectado: som ou mensagem | Não notar o aviso e achar que nada aconteceu | Meio | Site |
+| H18.6 | Desconectar puxando pelo conector, nunca pelo fio | Puxar o fio e soltar o conector do cabo | Início | Site + pergunta |
+| H18.7 | Desconectar com segurança aparelhos que guardam arquivos | Arrancar o pen drive com o computador ainda trabalhando | Meio | Site |
+| H18.8 | Saber o que fazer quando o conector não encaixa: virar, trocar de porta, conferir o cabo, sem forçar | Forçar o encaixe | Meio | Site |
+
+#### H19 Dispositivos sem fio e Bluetooth
+
+Sem fio quer dizer sem cabo de dados, mas quase sempre com pilha, bateria ou carregador. Há dois jeitos de ligar: com um receptor USB pequeno (que acompanha o aparelho) ou por Bluetooth, que pede um pareamento. Muita “falha” é pilha fraca ou aparelho fora do alcance.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H19.1 | Reconhecer o que é sem fio e dar exemplos: mouse, teclado, fone, caixa de som | Achar que “sem fio” quer dizer “sem energia” | Início | Site |
+| H19.2 | Distinguir sem fio com receptor USB de Bluetooth | Perder o receptor e achar que o aparelho quebrou | Meio | Site |
+| H19.3 | Colocar as pilhas ou carregar o aparelho | Pilha na posição invertida | Início | Pessoa |
+| H19.4 | Ligar o aparelho e colocá-lo em modo de pareamento | Não achar o botão de pareamento | Meio | Pessoa |
+| H19.5 | Ligar o Bluetooth no computador e parear o aparelho | Parear com o aparelho de outra pessoa por perto | Meio | Site + pergunta |
+| H19.6 | Reconhecer sinais de pilha fraca ou de aparelho fora do alcance | Achar que o aparelho está com defeito | Meio | Site |
+| H19.7 | Remover um aparelho pareado e parear de novo | Insistir em reconectar sem remover o pareamento antigo | Avançado | Site + pergunta |
+
+#### H20 Armazenamento externo: pen drives e HDs
+
+Pen drive, HD externo e cartão de memória guardam arquivos fora do computador, e servem para levar fotos, documentos e cópias de segurança. O cuidado principal é o mesmo: avisar o computador antes de tirar o aparelho (ejetar), para os arquivos não se danificarem.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H20.1 | Distinguir pen drive, HD externo, SSD externo e cartão de memória | Achar que o cartão de memória da câmera é um pen drive | Início | Site |
+| H20.2 | Entender a capacidade (GB e TB) e quanto cabe | Achar que o tamanho físico indica quanto cabe | Meio | Site |
+| H20.3 | Conectar o aparelho e encontrá-lo no computador | Não saber onde procurar o pen drive na tela | Meio | Site + pergunta |
+| H20.4 | Copiar arquivos para o pen drive e do pen drive | Mover em vez de copiar e perder o original | Meio | Site |
+| H20.5 | Abrir arquivos que estão no pen drive | Tentar usar o pen drive sem copiar nada | Meio | Site |
+| H20.6 | Ejetar com segurança e esperar a confirmação antes de tirar | Tirar assim que termina de copiar, sem ejetar | Meio | Site |
+| H20.7 | Entender o risco de arrancar sem ejetar: arquivos que não abrem mais | Achar que só atrapalha de vez em quando | Meio | Site + pergunta |
+| H20.8 | Cuidar do pen drive: guardar bem, proteger de queda e calor e saber que ele pode perder os dados | Guardar as únicas cópias de fotos importantes em um pen drive | Meio | Site + pergunta |
+| H20.9 | Desconfiar de pen drives desconhecidos, que podem trazer vírus | Ligar um pen drive achado ou emprestado sem cuidado | Avançado | Site + pergunta |
+
+#### H21 Dispositivos reconhecidos e drivers
+
+Quando se liga um aparelho novo, o computador precisa “reconhecê-lo”. Quase sempre o sistema faz isso sozinho, usando um programa pequeno chamado driver. Alguns aparelhos (impressora, scanner) pedem um programa do próprio fabricante. O caminho para ver os dispositivos muda entre sistemas e versões.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H21.1 | Saber que o computador precisa “reconhecer” um aparelho novo | Achar que conectar basta e o aparelho já está pronto | Meio | Site |
+| H21.2 | Ver a lista de dispositivos conectados no sistema | Não saber onde fica essa lista, que varia por sistema | Avançado | Site + pergunta |
+| H21.3 | Perceber a diferença entre aparelho reconhecido e aparelho com aviso de problema | Ignorar o aviso e achar que está funcionando | Avançado | Site + pergunta |
+| H21.4 | Entender o que é um driver e que, em geral, o sistema o instala sozinho | Achar que precisa instalar um programa para tudo | Meio | Site |
+| H21.5 | Saber que impressoras e scanners podem pedir um programa do fabricante | Esperar que funcione sem nenhuma instalação | Meio | Site |
+| H21.6 | Baixar drivers só do site do fabricante ou pelo próprio sistema | Baixar de sites desconhecidos que prometem “driver grátis” | Avançado | Site + pergunta |
+| H21.7 | Saber que atualizar ou remover um driver só deve ser feito com orientação | Remover um driver por tentativa e deixar o aparelho sem funcionar | Avançado | Site + pergunta |
+
+#### H22 Configurar periféricos
+
+Volume, brilho, tamanho dos itens, impressora padrão e velocidade do mouse ficam nas configurações. Quase sempre existe um jeito de voltar ao padrão, e saber disso tira o medo de experimentar. Os ajustes do mouse e do teclado estão também nas áreas D19 e T22, e esta área trata dos demais.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H22.1 | Ajustar o volume e silenciar | Mexer só no volume da caixa e esquecer o do sistema | Início | Site + pergunta |
+| H22.2 | Escolher caixas de som ou fones como saída de som | O som sai por outro aparelho | Meio | Site + pergunta |
+| H22.3 | Ajustar brilho, tamanho dos itens e orientação da tela | Tela virada ou invertida sem saber voltar | Meio | Site + pergunta |
+| H22.4 | Definir a impressora padrão e escolher o tipo de papel | Imprimir na impressora errada | Meio | Site + pergunta |
+| H22.5 | Ajustar a velocidade e os botões do mouse e do teclado (ver D19 e T22) | Achar que o problema é a mão e não a configuração | Meio | Site + pergunta |
+| H22.6 | Configurar dois monitores: repetir ou estender a imagem | Não saber por que a imagem aparece nos dois ou só em um | Avançado | Site + pergunta |
+| H22.7 | Voltar ao padrão quando uma configuração atrapalha | Medo de mexer e não conseguir desfazer | Meio | Site + pergunta |
+
+### Parte 6: montar, cuidar e resolver (H23, H24, H26, H27)
+
+É o ponto de chegada: o aluno monta a estação sozinho, mantém o equipamento em bom estado, descobre o que está errado quando algo falha e sabe quando parar e pedir ajuda. Saber a hora de parar é tão importante quanto saber resolver.
+
+#### H23 Montar e organizar a estação de trabalho
+
+Área nova, que sustenta o jogo de montar uma estação do briefing. Reúne o lugar certo, a ordem das conexões e a organização dos cabos. A postura e a posição do teclado e do mouse são tratadas em T04 e D03.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H23.1 | Escolher um lugar firme, ventilado, longe de líquidos e do sol direto | Colocar o computador em lugar fechado ou perto de plantas e copos | Início | Site + pergunta |
+| H23.2 | Posicionar monitor, teclado e mouse de modo confortável | Monitor muito baixo ou muito de lado | Início | Pessoa |
+| H23.3 | Conectar todos os periféricos de um desktop (monitor, teclado, mouse, caixas, cabos de energia) | Esquecer um cabo ou ligar na porta errada | Meio | Pessoa |
+| H23.4 | Organizar os cabos sem esticar, dobrar demais ou deixar no caminho | Cabo esticado que alguém pode puxar ao passar | Meio | Pessoa |
+| H23.5 | Deixar o filtro de linha e a tomada longe de líquidos e fora de passagem | Filtro de linha no chão molhado ou atrás da cortina | Meio | Pessoa |
+| H23.6 | Deixar espaço livre para as saídas de ar | Encostar o computador na parede ou cobri-lo | Meio | Site + pergunta |
+| H23.7 | Montar a estação em uma simulação e conferir se está completa | Esquecer uma conexão, como o cabo de energia do monitor | Meio | Site |
+
+#### H24 Conservação e limpeza
+
+Na maior parte, é limpeza por fora, com tudo desligado e fora da tomada. Não se usa água em excesso nem produtos fortes, e ninguém abre o computador para limpar. As orientações exatas variam por fabricante, e o manual é a fonte final.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H24.1 | Limpar a tela com pano macio e seco, ou muito levemente úmido, sem borrifar direto nela | Borrifar produto na tela ou esfregar com força | Início | Site + pergunta |
+| H24.2 | Limpar o exterior de teclado, mouse e gabinete com tudo desligado e fora da tomada | Limpar com o aparelho ligado | Meio | Site + pergunta |
+| H24.3 | Evitar produtos errados: álcool puro em telas, água em excesso | Usar o produto de limpeza da casa | Meio | Site |
+| H24.4 | Evitar comer e beber ao lado do computador | Deixar a xícara perto do teclado | Início | Site + pergunta |
+| H24.5 | Evitar poeira, calor, umidade e movimentos bruscos ao transportar | Carregar o notebook ligado ou aberto pela tela | Meio | Site |
+| H24.6 | Cuidar da bateria e do carregador do notebook: guardar sem dobrar o cabo | Dobrar o cabo na junção e rompê-lo | Meio | Site + pergunta |
+| H24.7 | Descartar corretamente pilhas, baterias e equipamentos antigos | Jogar no lixo comum | Avançado | Site + pergunta |
+
+#### H26 Diagnóstico de problemas
+
+Diagnosticar é seguir uma ordem simples e descrever o que se vê, e não tentar consertar. A ordem é: energia, cabos, ligar e desligar, testar outra porta, testar outro cabo. Quando isso não resolve, o certo é parar e pedir ajuda, com a descrição do que foi tentado.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H26.1 | Descrever o que está acontecendo: o que vê, o que tentou | Dizer só “não funciona” | Meio | Site + pergunta |
+| H26.2 | Seguir uma ordem simples: energia, cabos, ligar e desligar, outra porta | Apertar tudo ao mesmo tempo | Meio | Site |
+| H26.3 | Distinguir “não liga”, “liga mas sem imagem” e “liga mas travou” | Usar a mesma palavra para os três | Meio | Site |
+| H26.4 | Distinguir problema do periférico, do cabo e do computador, trocando um item de cada vez | Trocar vários itens juntos e não saber o que resolveu | Avançado | Site |
+| H26.5 | Reconhecer problemas de energia: tomada sem energia, filtro de linha desligado, carregador solto | Achar que o computador quebrou quando só faltava energia | Início | Site |
+| H26.6 | Reconhecer sinais de falha de hardware: ruído estranho, aquecimento, tela com defeito | Ignorar os sinais e continuar usando | Avançado | Site |
+| H26.7 | Saber quando parar de tentar e chamar alguém | Insistir até piorar o problema | Meio | Site |
+| H26.8 | Registrar o que fez, para contar ao técnico | Esquecer o que já foi tentado | Avançado | Pessoa |
+
+#### H27 Autonomia e pedir ajuda
+
+É o ponto de chegada da formação: diante de uma situação nova, o aluno decide o que fazer, tenta o que é seguro e sabe a hora de pedir ajuda. Procurar um técnico de confiança e recusar “ajuda” que ninguém pediu fazem parte dessa autonomia.
+
+| Código | O que a pessoa consegue fazer | Onde costuma travar | Nível | Como saber |
+| --- | --- | --- | --- | --- |
+| H27.1 | Preparar o computador para o uso, do começo ao fim: conferir, ligar, conectar, usar e desligar | Pular uma etapa e se perder | Meio | Pessoa |
+| H27.2 | Resolver um problema cotidiano sem apoio | Pedir ajuda antes de tentar o que é seguro | Avançado | Pessoa |
+| H27.3 | Procurar assistência técnica de confiança e saber que existe garantia | Chamar qualquer pessoa que aparece, ou perder a garantia | Avançado | Site + pergunta |
+| H27.4 | Recusar acesso remoto e ligações de “suporte” que ninguém pediu | Seguir as instruções de quem liga dizendo ser do suporte | Avançado | Site + pergunta |
+| H27.5 | Ler o manual ou a etiqueta, ou pesquisar o modelo, para achar uma informação | Achar que o manual é só para técnicos | Avançado | Site + pergunta |
+| H27.6 | Avaliar a própria dificuldade e escolher uma lição de reforço | Desistir em vez de pedir reforço | Avançado | Pessoa |
+| H27.7 | Adaptar-se a um equipamento diferente do que aprendeu | Perder a segurança ao trocar de computador | Avançado | Site + pergunta |

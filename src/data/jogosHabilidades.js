@@ -22,6 +22,12 @@ import { PressionarLetraGame } from '../components/Game/games/PressionarLetraGam
 import { TeclaCaractereGame } from '../components/Game/games/TeclaCaractereGame';
 import { DigitarTextoGame } from '../components/Game/games/DigitarTextoGame';
 import { AtalhoTecladoGame } from '../components/Game/games/AtalhoTecladoGame';
+import { MonitorEGabineteGame } from '../components/Game/games/MonitorEGabineteGame';
+import { PortaTraseiraGame } from '../components/Game/games/PortaTraseiraGame';
+import { AjustarVolumeGame } from '../components/Game/games/AjustarVolumeGame';
+import { FoneGame } from '../components/Game/games/FoneGame';
+import { WebcamLuzGame } from '../components/Game/games/WebcamLuzGame';
+import { IdentificarCaboGame } from '../components/Game/games/IdentificarCaboGame';
 
 const iconeExplorador = '/imagens/explorador.png';
 const iconeLixeira = '/imagens/lixeira.png';
@@ -41,6 +47,12 @@ export const JOGOS_HABILIDADES = {
   'tecla-caractere': TeclaCaractereGame,
   digitar: DigitarTextoGame,
   atalho: AtalhoTecladoGame,
+  'monitor-gabinete': MonitorEGabineteGame,
+  'porta-traseira': PortaTraseiraGame,
+  volume: AjustarVolumeGame,
+  fone: FoneGame,
+  'webcam-luz': WebcamLuzGame,
+  'identificar-cabo': IdentificarCaboGame,
 };
 
 /**
@@ -58,7 +70,7 @@ export const JOGOS_HABILIDADES = {
  */
 export const ATIVIDADES_POR_LICAO = {
   // --- Identificação de partes e botões do mouse (1-1 antigo) ---
-  'mouse-d01.2': {
+  'mouse-d01.1': {
     demonstracao: {
       titulo: 'Demonstração: Conhecendo os comandos do mouse',
       instructions:
@@ -291,7 +303,7 @@ export const ATIVIDADES_POR_LICAO = {
   },
 
   // --- Scroll (1-4 antigo) ---
-  'mouse-d12.2': {
+  'mouse-d12.1': {
     demonstracao: {
       titulo: 'Demonstração: A roda (scroll)',
       instructions: 'Gire a rodinha (scroll) do seu mouse para cima ou para baixo.',
@@ -507,7 +519,7 @@ export const ATIVIDADES_POR_LICAO = {
       },
     },
   },
-  'teclado-t07.2': {
+  'teclado-t07.1': {
     pratica: {
       titulo: 'Prática: Maiúscula com Shift',
       instructions: 'Digite a letra A maiúscula segurando Shift.',
@@ -601,7 +613,7 @@ export const ATIVIDADES_POR_LICAO = {
       jogoProps: { tecla: 'backspace' },
     },
   },
-  'teclado-t15.2': {
+  'teclado-t15.1': {
     pratica: {
       titulo: 'Prática: Atalho Copiar (Ctrl + C)',
       instructions: 'Segure Ctrl e aperte a letra C.',
@@ -639,6 +651,116 @@ export const ATIVIDADES_POR_LICAO = {
       instructions: 'Segure Ctrl e aperte a letra Z para desfazer.',
       jogo: 'atalho',
       jogoProps: { letra: 'z' },
+    },
+  },
+
+  // --- Hardware: jogos e demonstrações reaproveitados de src/data/modulos.js ---
+  // TODO (próximas mecânicas de Hardware):
+  // - Simulações interativas de portas USB/vídeo (HDMI/VGA/DisplayPort),
+  //   pareamento Bluetooth, ejeção segura de pen drive e montagem da estação (H23-L2).
+  // - Lições não listadas abaixo usam o fallback (`QuizGame` / `ChecklistConfirmacaoGame`).
+  'H01-L1': {
+    pratica: {
+      titulo: 'Hardware ou software?',
+      instructions: 'Destas três opções, apenas uma é hardware (algo físico, que dá pra tocar). Clique nela.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'grade',
+        alvos: [
+          { id: 'navegador', label: '🌐 Navegador de internet', correto: false },
+          { id: 'impressora', label: '🖨️ Impressora', correto: true },
+          { id: 'aplicativo-fotos', label: '🖼️ Aplicativo de fotos', correto: false },
+        ],
+      },
+    },
+  },
+  'H06-L1': {
+    pratica: {
+      titulo: 'Reconhecendo cabos',
+      instructions: 'Clique no cabo USB entre as opções abaixo.',
+      jogo: 'identificar-cabo',
+      jogoProps: {},
+    },
+  },
+  'H09-L1': {
+    pratica: {
+      titulo: 'Encontre o botão de ligar do monitor',
+      instructions:
+        'Entre as duas peças abaixo, clique no botão que liga a TELA (o monitor) — repare que não é o pedestal, e não é o botão da outra peça ao lado.',
+      jogo: 'monitor-gabinete',
+      jogoProps: { alvoCorreto: 'monitor' },
+    },
+  },
+  'H10-L1': {
+    pratica: {
+      titulo: 'Encontre a entrada certa',
+      instructions:
+        'Arraste o plugue do fone até a entrada certa — repare no símbolo de fone de ouvido ao lado dela, bem parecido com a entrada de energia, que é redonda também.',
+      jogo: 'fone',
+      jogoProps: {},
+    },
+  },
+  'H10-L3': {
+    pratica: {
+      titulo: 'Ache a luz indicadora',
+      instructions: 'Clique na luzinha que indica que a webcam está ligada — não na lente da câmera.',
+      jogo: 'webcam-luz',
+      jogoProps: {},
+    },
+  },
+  'H15-L1': {
+    pratica: {
+      titulo: 'Encontre o botão de ligar do gabinete',
+      instructions:
+        'Clique no botão que liga o COMPUTADOR (o gabinete) — repare que é diferente do botão do monitor.',
+      jogo: 'monitor-gabinete',
+      jogoProps: { alvoCorreto: 'gabinete' },
+    },
+  },
+  'H17-L1': {
+    pratica: {
+      titulo: 'Qual é a forma certa?',
+      instructions: 'Escolha a forma correta de desligar o computador.',
+      jogo: 'clicar',
+      jogoProps: {
+        layout: 'grade',
+        alvos: [
+          { id: 'menu', label: '🖥️ Usar o menu Desligar do sistema', correto: true },
+          { id: 'tomada', label: '🔌 Tirar o cabo da tomada direto', correto: false },
+          { id: 'segurar', label: '⏻ Segurar o botão de ligar até apagar', correto: false },
+        ],
+      },
+    },
+  },
+  'H18-L1': {
+    pratica: {
+      titulo: 'Pratique a conexão',
+      instructions: 'Arraste o cabo do mouse até a porta certa — repare no formato de cada uma.',
+      jogo: 'porta-traseira',
+      jogoProps: {},
+    },
+  },
+  'H22-L1': {
+    pratica: {
+      titulo: 'Ajuste o volume',
+      instructions:
+        'Use os botões - e + até o volume chegar exatamente no nível 6. Se passar do ponto, é só usar o - pra voltar — não tem problema.',
+      jogo: 'volume',
+      jogoProps: { alvo: 6, min: 0, max: 10 },
+    },
+  },
+  'H24-L1': {
+    pratica: {
+      titulo: 'Esse hábito está certo?',
+      instructions: 'Arraste o hábito abaixo até o rótulo certo.',
+      jogo: 'arrastar',
+      jogoProps: {
+        item: { id: 'pano-seco', label: '🧽 Limpar com pano seco e macio' },
+        zonas: [
+          { id: 'certo', label: '✅ Jeito certo', correta: true },
+          { id: 'errado', label: '❌ Jeito errado', correta: false },
+        ],
+      },
     },
   },
 };

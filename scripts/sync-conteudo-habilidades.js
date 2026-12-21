@@ -25,11 +25,16 @@ const FONTES = [
     origem: path.join(ROOT, 'server', 'data', 'habilidades-teclado.json'),
     destino: path.join(ROOT, 'server', 'data', 'habilidades-teclado.json'),
   },
+  {
+    modulo: 'hardware',
+    origem: path.join(ROOT, 'server', 'data', 'habilidades-hardware.json'),
+    destino: path.join(ROOT, 'server', 'data', 'habilidades-hardware.json'),
+  },
 ];
 
 function extrairCodigoArea(areaStr) {
   if (!areaStr) return null;
-  const m = String(areaStr).match(/^([DT]\d+)/i);
+  const m = String(areaStr).match(/^([DTH]\d+)/i);
   return m ? m[1].toUpperCase() : null;
 }
 
@@ -119,10 +124,14 @@ function normalizarCatalogo(raw) {
         parteNumero: numeroParte,
         parteTitulo: tituloParte,
         area: licao.area || null,
-        areaCodigo: extrairCodigoArea(licao.area),
+        areaCodigo: licao.areaCodigo || extrairCodigoArea(licao.area),
         titulo: licao.titulo,
         habilidades,
-        preRequisitosRaw: Array.isArray(licao.pre_requisitos) ? licao.pre_requisitos : [],
+        preRequisitosRaw: Array.isArray(licao.pre_requisitos)
+          ? licao.pre_requisitos
+          : Array.isArray(licao.preRequisitosRaw)
+            ? licao.preRequisitosRaw
+            : [],
         objetivo: licao.objetivo || null,
         teoria: Array.isArray(licao.teoria) ? licao.teoria : [],
         exemplo_dia_a_dia: licao.exemplo_dia_a_dia || null,

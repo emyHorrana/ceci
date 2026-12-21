@@ -8,6 +8,7 @@ const path = require('path');
 const ARQUIVOS_POR_MODULO = {
   mouse: path.join(__dirname, '..', 'data', 'habilidades-mouse.json'),
   teclado: path.join(__dirname, '..', 'data', 'habilidades-teclado.json'),
+  hardware: path.join(__dirname, '..', 'data', 'habilidades-hardware.json'),
 };
 
 const cache = new Map();

@@ -92,6 +92,7 @@ export default function Dashboard() {
   const modulosHabilidadesPorId = {
     '1': isModuloHabilidadesAtivo('mouse') ? { chave: 'mouse', catalogo: getCatalogoModulo('mouse') } : null,
     '2': isModuloHabilidadesAtivo('teclado') ? { chave: 'teclado', catalogo: getCatalogoModulo('teclado') } : null,
+    '3': isModuloHabilidadesAtivo('hardware') ? { chave: 'hardware', catalogo: getCatalogoModulo('hardware') } : null,
   };
 
   const unidadesPorModulo = UNIDADES_POR_MODULO.map((grupo) => {

@@ -5,15 +5,17 @@
 // Para desativar temporariamente os novos módulos adaptativos, defina no .env:
 //   VITE_NOVO_MOUSE_ENABLED=false
 //   VITE_NOVO_TECLADO_ENABLED=false
+//   VITE_NOVO_HARDWARE_ENABLED=false
 
 export const NOVO_MOUSE_ENABLED = import.meta.env.VITE_NOVO_MOUSE_ENABLED !== 'false';
 export const NOVO_TECLADO_ENABLED = import.meta.env.VITE_NOVO_TECLADO_ENABLED !== 'false';
+export const NOVO_HARDWARE_ENABLED = import.meta.env.VITE_NOVO_HARDWARE_ENABLED !== 'false';
 
-// Mapa genérico por módulo (pronto para receber hardware no futuro)
+// Mapa genérico por módulo
 export const NOVO_MODULO_HABILIDADES_ENABLED = {
   mouse: NOVO_MOUSE_ENABLED,
   teclado: NOVO_TECLADO_ENABLED,
-  hardware: import.meta.env.VITE_NOVO_HARDWARE_ENABLED === 'true',
+  hardware: NOVO_HARDWARE_ENABLED,
 };
 
 export function isModuloHabilidadesAtivo(modulo) {

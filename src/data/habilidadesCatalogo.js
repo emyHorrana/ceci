@@ -9,6 +9,7 @@
 
 import mouseRaw from '../../server/data/habilidades-mouse.json';
 import tecladoRaw from '../../server/data/habilidades-teclado.json';
+import hardwareRaw from '../../server/data/habilidades-hardware.json';
 
 const FONTES_CATALOGO = {
   mouse: {
@@ -21,11 +22,16 @@ const FONTES_CATALOGO = {
     emoji: '⌨️',
     raw: tecladoRaw,
   },
+  hardware: {
+    titulo: 'Hardware',
+    emoji: '🖥️',
+    raw: hardwareRaw,
+  },
 };
 
 function extrairCodigoArea(areaStr) {
   if (!areaStr) return null;
-  const m = String(areaStr).match(/^([DT]\d+)/i);
+  const m = String(areaStr).match(/^([DTH]\d+)/i);
   return m ? m[1].toUpperCase() : null;
 }
 

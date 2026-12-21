@@ -118,7 +118,7 @@ export default function MiniModulo() {
   const unidade = getUnidadeByMiniModulo(miniModuloId);
 
   useEffect(() => {
-    const mapaTrilha = { '1': 'mouse', '2': 'teclado' };
+    const mapaTrilha = { '1': 'mouse', '2': 'teclado', '3': 'hardware' };
     const chave = mapaTrilha[resultado?.modulo?.id];
     if (chave && isModuloHabilidadesAtivo(chave)) {
       navigate(`/trilha/${chave}`, { replace: true });

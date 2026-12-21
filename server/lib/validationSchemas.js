@@ -223,6 +223,79 @@ const simularLicaoSchema = z.object({
   dadosEvento: dadosEventoSchema,
 });
 
+// ==========================================
+// 6. Rastreamento por Habilidade (Genérico por módulo)
+// ==========================================
+
+const sinaisMotoresSchema = z
+    .object({
+      botaoUsado: z.enum(['esquerdo', 'direito', 'meio', 'duplo', 'toque']).optional(),
+      deslocamentoCliquePx: z.number().min(0).max(5000).optional(),
+      intervaloDuploCliqueMs: z.number().min(0).max(10000).optional(),
+      soltouAntesDoAlvo: z.boolean().optional(),
+      hoverSemClique: z.boolean().optional(),
+      direcaoRoda: z.enum(['cima', 'baixo', 'esquerda', 'direita']).optional(),
+      teclaModificadora: z.enum(['ctrl', 'shift', 'alt', 'nenhuma']).optional(),
+      alvoEscolhido: z.string().trim().max(100).optional(),
+      opcaoMenu: z.string().trim().max(100).optional(),
+      motivo: z.string().trim().max(100).optional(),
+    })
+    .optional();
+
+const responderHabilidadeSchema = z.object({
+  modulo: z
+      .string({ required_error: 'modulo é obrigatório.' })
+      .trim()
+      .min(1)
+      .max(40),
+  licaoId: z
+      .string({ required_error: 'licaoId é obrigatório.' })
+      .trim()
+      .min(1)
+      .max(100),
+  habilidadesCodigos: z
+      .array(z.string().trim().min(1).max(30))
+      .max(10)
+      .optional(),
+  correto: z.boolean({ required_error: 'correto é obrigatório.' }),
+  tempoIdeal: z.number().min(500).max(120000).default(6000),
+  tentativas: z.number().int().min(1).max(50).default(1),
+  tentativasAposErro: z.number().int().min(0).max(50).default(0),
+  tipoErro: z.string().trim().max(100).nullable().optional(),
+  sinaisMotores: sinaisMotoresSchema,
+  dadosEvento: dadosEventoSchema,
+});
+
+const autorrelatoHabilidadeSchema = z.object({
+  modulo: z
+      .string({ required_error: 'modulo é obrigatório.' })
+      .trim()
+      .min(1)
+      .max(40),
+  licaoId: z
+      .string({ required_error: 'licaoId é obrigatório.' })
+      .trim()
+      .min(1)
+      .max(100),
+  habilidadeCodigo: z.string().trim().max(30).nullable().optional(),
+  resposta: z
+      .string({ required_error: 'resposta é obrigatória.' })
+      .trim()
+      .min(1)
+      .max(200),
+  contexto: z
+      .object({
+        itensMarcados: z.array(z.string().trim().max(120)).max(20).optional(),
+        usaNotebook: z.boolean().optional(),
+        maoUso: z.enum(['direita', 'esquerda', 'ambas']).optional(),
+        botoesTrocados: z.boolean().optional(),
+        tipoMouse: z.enum(['com_fio', 'sem_fio_usb', 'bluetooth', 'trackball', 'vertical', 'touchpad', 'nao_sei']).optional(),
+        precisaAjuda: z.boolean().optional(),
+      })
+      .optional()
+      .default({}),
+});
+
 module.exports = {
   salvarProgressoSchema,
   salvarConquistaSchema,
@@ -234,4 +307,7 @@ module.exports = {
   dadosEventoSchema,
   responderLicaoSchema,
   simularLicaoSchema,
+  sinaisMotoresSchema,
+  responderHabilidadeSchema,
+  autorrelatoHabilidadeSchema,
 };

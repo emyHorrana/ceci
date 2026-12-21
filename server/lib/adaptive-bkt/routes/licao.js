@@ -3,11 +3,26 @@ const router = express.Router();
 const { rateLimit, ipKeyGenerator } = require('express-rate-limit');
 const supabaseModule = require('../../supabaseClient');
 const supabase = supabaseModule.supabase || supabaseModule;
-const { BKTAdaptativo, FilaDePendencias, Classificador, Recomendacao } = require('../index');
+const {
+  BKTAdaptativo,
+  FilaDePendencias,
+  Classificador,
+  Recomendacao,
+  PerfilHabilidade,
+  atualizarRegistroEmMemoria,
+  DiagnosticadorHabilidades,
+  RecomendadorTrilha,
+} = require('../index');
 const unidades = require('../data/unidades');
+const { carregarCatalogo, buscarLicao } = require('../../conteudoHabilidades');
 const requireAuth = require('../../../middleware/auth');
 const { validate } = require('../../../middleware/validate');
-const { responderLicaoSchema, simularLicaoSchema } = require('../../validationSchemas');
+const {
+  responderLicaoSchema,
+  simularLicaoSchema,
+  responderHabilidadeSchema,
+  autorrelatoHabilidadeSchema,
+} = require('../../validationSchemas');
 
 // Rate limiting específico para envio de respostas no algoritmo adaptativo
 // Limita a no máximo 30 respostas por minuto por usuário autenticado (ou por IP de fallback)
@@ -316,6 +331,208 @@ router.get(['/proxima-unidade/:userId', '/proxima-unidade'], requireAuth, async 
   } catch (err) {
     console.error('[GET /api/licao/proxima-unidade]', err);
     res.status(500).json({ error: 'Erro ao calcular a próxima unidade.' });
+  }
+});
+
+// ==============================================================================
+// ROTAS ADITIVAS: RASTREAMENTO ADAPTATIVO POR HABILIDADE (genérico por módulo)
+// Não alteram o fluxo atual dos Módulos 1 (legado), 2 (Teclado) e 3 (Hardware).
+// ==============================================================================
+
+const AREAS_COM_RITMO = new Set(['D08']); // duplo clique: velocidade/ritmo importa um pouco mais
+
+router.post('/habilidade/responder', requireAuth, responderLimiter, validate({ body: responderHabilidadeSchema }), async (req, res) => {
+  try {
+    const userId = req.user.id;
+    const {
+      modulo,
+      licaoId,
+      habilidadesCodigos,
+      correto,
+      tempoIdeal,
+      tentativas,
+      tentativasAposErro,
+      tipoErro,
+      sinaisMotores,
+      dadosEvento,
+    } = req.body;
+
+    if (correto === true && !dadosEvento.abandonado && dadosEvento.tempoResposta < 250) {
+      return res.status(400).json({
+        error: 'Tempo de resposta inverossímil (abaixo do limiar fisiológico humano plausível).',
+      });
+    }
+    if (dadosEvento.tempoInativo > (dadosEvento.tempoResposta / 1000) + 0.5) {
+      return res.status(400).json({
+        error: 'Tempo inativo registrado não pode ser maior que o tempo total da resposta.',
+      });
+    }
+
+    const licao = buscarLicao(modulo, licaoId);
+    if (!licao) {
+      return res.status(404).json({ error: 'Lição não encontrada no catálogo informado.' });
+    }
+
+    const codigosDaLicao = (licao.habilidades || []).map((h) => h.codigo);
+    const codigosAlvo = Array.isArray(habilidadesCodigos) && habilidadesCodigos.length > 0
+      ? habilidadesCodigos.filter((c) => codigosDaLicao.includes(c))
+      : codigosDaLicao;
+
+    if (codigosAlvo.length === 0) {
+      return res.status(400).json({ error: 'Nenhuma habilidade válida informada para esta lição.' });
+    }
+
+    // Regra do mapa: velocidade nunca é o critério principal (peso reduzido fora de lições de ritmo)
+    const usaRitmo = AREAS_COM_RITMO.has(licao.areaCodigo);
+    const pesos = { velocidade: usaRitmo ? 0.3 : 0.1 };
+
+    const repo = new PerfilHabilidade(supabase, userId, modulo);
+    const perfisAtuais = await repo.listarTodos();
+    const erroEfetivo = tipoErro || sinaisMotores?.motivo || null;
+
+    const atualizados = {};
+    let ultimoCalculo = null;
+
+    for (const codigo of codigosAlvo) {
+      const atual = perfisAtuais[codigo] || null;
+      const calc = BKTAdaptativo.calcular({
+        correto,
+        dadosEvento,
+        tempoIdeal,
+        tentativas,
+        tentativasAposErro,
+        dominioAnterior: atual?.dominio ?? null,
+        questoesAnteriores: atual?.tentativas ?? 0,
+        pesos,
+        etapaId: `${modulo}:${licaoId}#${codigo}`,
+      });
+
+      const novoRegistro = atualizarRegistroEmMemoria(atual, {
+        correto,
+        novoDominio: calc.dominio,
+        tipoErro: erroEfetivo,
+      });
+
+      await repo.salvar(codigo, novoRegistro);
+      perfisAtuais[codigo] = novoRegistro;
+      atualizados[codigo] = {
+        dominio: novoRegistro.dominio,
+        estado: novoRegistro.estado,
+        diasDistintos: novoRegistro.dias_distintos,
+      };
+      ultimoCalculo = calc;
+    }
+
+    await repo.registrarAtividadeDetalhada({
+      etapaId: `${modulo}:${licaoId}`,
+      acerto: correto ? 1 : 0,
+      velocidade: ultimoCalculo?.indicadores?.velocidade ?? 0,
+      foco: ultimoCalculo?.indicadores?.foco ?? 0,
+      erros: correto ? 0 : 1,
+      scoreUsuario: ultimoCalculo?.score ?? 0,
+      scoreFinal: ultimoCalculo?.dominio ?? 0,
+      tempoReal: dadosEvento.tempoResposta,
+      detalhes: sinaisMotores || null,
+      habilidades: codigosAlvo,
+    });
+
+    const diagnostico = DiagnosticadorHabilidades.diagnosticarCausa({
+      modulo,
+      perfisPorHabilidade: perfisAtuais,
+      habilidadeAtual: codigosAlvo[0],
+      tipoErro: erroEfetivo,
+      sinaisMotores,
+      componente: licao.componenteSugerido,
+    });
+
+    res.json({
+      correto,
+      habilidades: atualizados,
+      diagnostico: {
+        causa: diagnostico.causa,
+        mensagemAmigavel: diagnostico.mensagemAmigavel,
+        licaoSugerida: diagnostico.licaoSugerida,
+        parametrosSugeridos: diagnostico.parametrosSugeridos,
+      },
+    });
+  } catch (err) {
+    console.error('[POST /api/licao/habilidade/responder]', err);
+    res.status(500).json({ error: 'Erro ao registrar resposta da habilidade.' });
+  }
+});
+
+router.post('/habilidade/autorrelato', requireAuth, responderLimiter, validate({ body: autorrelatoHabilidadeSchema }), async (req, res) => {
+  try {
+    const userId = req.user.id;
+    const { modulo, licaoId, habilidadeCodigo, resposta, contexto } = req.body;
+
+    const licao = buscarLicao(modulo, licaoId);
+    if (!licao) {
+      return res.status(404).json({ error: 'Lição não encontrada no catálogo informado.' });
+    }
+
+    const repo = new PerfilHabilidade(supabase, userId, modulo);
+    const registro = await repo.registrarAutorrelato({
+      licaoId,
+      habilidadeCodigo: habilidadeCodigo || licao.habilidades?.[0]?.codigo || null,
+      resposta,
+      contexto,
+    });
+
+    res.json({ ok: true, id: registro.id });
+  } catch (err) {
+    console.error('[POST /api/licao/habilidade/autorrelato]', err);
+    res.status(500).json({ error: 'Erro ao registrar confirmação.' });
+  }
+});
+
+router.get('/habilidade/proxima/:modulo', requireAuth, async (req, res) => {
+  try {
+    const userId = req.user.id;
+    const { modulo } = req.params;
+    const catalogo = carregarCatalogo(modulo);
+    if (!catalogo) {
+      return res.status(404).json({ error: 'Módulo de habilidades não encontrado.' });
+    }
+
+    const repo = new PerfilHabilidade(supabase, userId, modulo);
+    const [perfis, autorrelatos] = await Promise.all([
+      repo.listarTodos(),
+      repo.listarAutorrelatos(),
+    ]);
+
+    const decisao = RecomendadorTrilha.decidirProximaLicao(catalogo, perfis, autorrelatos);
+    res.json(decisao);
+  } catch (err) {
+    console.error('[GET /api/licao/habilidade/proxima/:modulo]', err);
+    res.status(500).json({ error: 'Erro ao calcular a próxima atividade.' });
+  }
+});
+
+router.get('/habilidade/resumo/:modulo', requireAuth, async (req, res) => {
+  try {
+    const userId = req.user.id;
+    const { modulo } = req.params;
+    const catalogo = carregarCatalogo(modulo);
+    if (!catalogo) {
+      return res.status(404).json({ error: 'Módulo de habilidades não encontrado.' });
+    }
+
+    const repo = new PerfilHabilidade(supabase, userId, modulo);
+    const [perfis, autorrelatos] = await Promise.all([
+      repo.listarTodos(),
+      repo.listarAutorrelatos(),
+    ]);
+
+    res.json({
+      modulo,
+      progresso: RecomendadorTrilha.resumoProgresso(catalogo, perfis, autorrelatos),
+      preferencias: RecomendadorTrilha.extrairPreferenciasAluno(autorrelatos),
+      perfisPorHabilidade: perfis,
+    });
+  } catch (err) {
+    console.error('[GET /api/licao/habilidade/resumo/:modulo]', err);
+    res.status(500).json({ error: 'Erro ao buscar resumo de habilidades.' });
   }
 });
 

@@ -11,6 +11,9 @@ const Classificador = require('./src/Classificador');
 const Recomendacao = require('./src/Recomendacao');
 const Indicadores = require('./src/Indicadores');
 const FilaDePendencias = require('./src/FilaDePendencias');
+const { PerfilHabilidade, calcularEstadoHabilidade, atualizarRegistroEmMemoria } = require('./src/PerfilHabilidade');
+const DiagnosticadorHabilidades = require('./src/DiagnosticadorHabilidades');
+const RecomendadorTrilha = require('./src/RecomendadorTrilha');
 
 module.exports = {
   BKTAdaptativo,
@@ -22,4 +25,9 @@ module.exports = {
   Recomendacao,
   Indicadores,
   FilaDePendencias,
+  PerfilHabilidade,
+  calcularEstadoHabilidade,
+  atualizarRegistroEmMemoria,
+  DiagnosticadorHabilidades,
+  RecomendadorTrilha,
 };

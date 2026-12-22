@@ -10,7 +10,7 @@
     "sync:habilidades": "node scripts/sync-conteudo-habilidades.js"
   },
   "dependencies": {
-    "@google/genai": "^2.7.0",
+    "@google/genai": "^3.11.1",
     "@supabase/supabase-js": "^2.107.0",
     "axios": "^1.15.2",
     "cors": "^2.8.6",
